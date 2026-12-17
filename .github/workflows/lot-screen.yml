@@ -1,0 +1,62 @@
+name: lot-screen
+
+# Runs the lot screen for each listed council and saves the results to
+# data/sites/. Also refreshes the simplified council boundaries.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "screen/lot_screen.py"
+      - "screen/councils.py"
+      - ".github/workflows/lot-screen.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  councils:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m screen.councils
+      - name: Save results to the repository
+        run: |
+          git config user.name "site-screen-bot"
+          git config user.email "site-screen-bot@users.noreply.github.com"
+          git add -A data/councils.json
+          git commit -m "Council boundaries [skip ci]" || echo "nothing to commit"
+          for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((RANDOM % 8 + 3)); done
+
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        council:
+          - CENTRAL COAST
+          - PORT MACQUARIE-HASTINGS
+          - COFFS HARBOUR
+          - MID-COAST
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install shapely
+      - name: Check the arithmetic
+        run: python -m unittest discover tests
+      - name: Screen ${{ matrix.council }}
+        run: python -m screen.lot_screen "${{ matrix.council }}"
+      - name: Save results to the repository
+        run: |
+          git config user.name "site-screen-bot"
+          git config user.email "site-screen-bot@users.noreply.github.com"
+          git add -A data/sites
+          git commit -m "Lot screen: ${{ matrix.council }} [skip ci]" || echo "nothing to commit"
+          for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((RANDOM % 8 + 3)); done
