@@ -1,0 +1,1185 @@
+council,instrument,instrument_ref,instrument_type,zone,zone_name,polygons,hectares
+,State Environmental Planning Policy (Industry and Employment) 2021,2021-723,SEPP,RE1,Public Recreation,7,34.3
+,State Environmental Planning Policy (Industry and Employment) 2021,2021-723,SEPP,RE2,Private Recreation,2,23.4
+,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,C3,Environmental Management,12,215.5
+,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,C4,Environmental Living,27,328.2
+,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,R1,General Residential,7,40.6
+,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,R2,Low Density Residential,61,2554.6
+,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,R3,Medium Density Residential,68,718.5
+,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,RE1,Public Recreation,185,632.9
+,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,RE2,Private Recreation,4,52.6
+,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,RU6,Transition,4,107.0
+,State Environmental Planning Policy (Precincts—Eastern Harbour City) 2021,2021-726,SEPP,R2,Low Density Residential,2,0.3
+,State Environmental Planning Policy (Precincts—Eastern Harbour City) 2021,2021-726,SEPP,RE1,Public Recreation,2,16.5
+,State Environmental Planning Policy (Precincts—Regional) 2021,2021-727,SEPP,C3,Environmental Management,29,81.3
+,State Environmental Planning Policy (Precincts—Regional) 2021,2021-727,SEPP,R1,General Residential,15,538.4
+,State Environmental Planning Policy (Precincts—Regional) 2021,2021-727,SEPP,R2,Low Density Residential,5,19.3
+,State Environmental Planning Policy (Precincts—Regional) 2021,2021-727,SEPP,R3,Medium Density Residential,1,1.3
+,State Environmental Planning Policy (Precincts—Regional) 2021,2021-727,SEPP,R5,Large Lot Residential,3,25.0
+,State Environmental Planning Policy (Precincts—Regional) 2021,2021-727,SEPP,RE1,Public Recreation,23,115.3
+,State Environmental Planning Policy (Precincts—Regional) 2021,2021-727,SEPP,RU2,Rural Landscape,1,16.7
+,State Environmental Planning Policy (Precincts—Regional) 2021,2021-727,SEPP,SP3,Tourist,2,211.7
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,LEP,R1,General Residential,1,261.8
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,LEP,R2,Low Density Residential,1,53.6
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,LEP,R3,Medium Density Residential,1,15.3
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,C3,Environmental Management,1,48.3
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,C4,Environmental Living,50,214.5
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,R1,General Residential,15,767.6
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,R2,Low Density Residential,43,1658.6
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,R3,Medium Density Residential,29,233.0
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,RE1,Public Recreation,108,253.9
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,RE2,Private Recreation,5,54.9
+,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,RU6,Transition,12,50.7
+,State Environmental Planning Policy (Transport and Infrastructure) 2021,2021-732,SEPP,RE1,Public Recreation,1,13.9
+ ,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,R2,Low Density Residential,9,104.6
+ ,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,R3,Medium Density Residential,3,66.7
+ ,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,RE1,Public Recreation,15,102.7
+ ,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,RE2,Private Recreation,2,28.2
+ ,State Environmental Planning Policy (Precincts—Central River City) 2021,2021-725,SEPP,RU6,Transition,21,578.7
+ ,State Environmental Planning Policy (Precincts—Eastern Harbour City) 2021,2021-726,SEPP,RE1,Public Recreation,5,1.1
+ ,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,C4,Environmental Living,5,293.8
+ ,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,R1,General Residential,2,111.4
+ ,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,R2,Low Density Residential,5,205.9
+ ,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,R3,Medium Density Residential,31,145.4
+ ,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,RE1,Public Recreation,29,123.0
+ ,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,RE2,Private Recreation,1,0.3
+ ,State Environmental Planning Policy (Precincts—Western Parkland City) 2021,2021-728,SEPP,RU2,Rural Landscape,13,13.1
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,C3,Environmental Management,47,7219.6
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,C4,Environmental Living,8,195.1
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,R1,General Residential,42,4448.2
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,R2,Low Density Residential,15,366.9
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,R3,Medium Density Residential,9,59.3
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,R5,Large Lot Residential,20,2415.7
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,RE1,Public Recreation,51,338.7
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,RE2,Private Recreation,26,290.7
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,RU1,Primary Production,12,2298.0
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,RU2,Rural Landscape,14,2185.5
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,RU4,Primary Production Small Lots,17,2687.7
+ALBURY CITY,Albury Local Environmental Plan 2010,2010-433,LEP,RU5,Village,2,144.4
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,C3,Environmental Management,22,2427.7
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,C4,Environmental Living,10,406.4
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,R1,General Residential,15,1804.5
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,R2,Low Density Residential,13,282.6
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,R5,Large Lot Residential,12,2613.2
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,RE1,Public Recreation,52,403.8
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,RE2,Private Recreation,4,106.1
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,RU1,Primary Production,12,581355.3
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,RU4,Primary Production Small Lots,3,20624.8
+ARMIDALE REGIONAL,Armidale Regional Local Environmental Plan 2012,2012-589,LEP,RU5,Village,7,294.1
+BALLINA,Ballina Local Environmental Plan 2012,2013-20,LEP,C3,Environmental Management,15,93.6
+BALLINA,Ballina Local Environmental Plan 2012,2013-20,LEP,R2,Low Density Residential,50,1139.7
+BALLINA,Ballina Local Environmental Plan 2012,2013-20,LEP,R3,Medium Density Residential,349,933.4
+BALLINA,Ballina Local Environmental Plan 2012,2013-20,LEP,RE1,Public Recreation,198,349.0
+BALLINA,Ballina Local Environmental Plan 2012,2013-20,LEP,RE2,Private Recreation,2,48.3
+BALLINA,Ballina Local Environmental Plan 2012,2013-20,LEP,RU1,Primary Production,58,24060.1
+BALLINA,Ballina Local Environmental Plan 2012,2013-20,LEP,RU2,Rural Landscape,94,5859.4
+BALRANALD,Balranald Local Environmental Plan 2010,2010-363,LEP,RU1,Primary Production,7,2108704.9
+BALRANALD,Balranald Local Environmental Plan 2010,2010-363,LEP,RU4,Primary Production Small Lots,1,862.4
+BALRANALD,Balranald Local Environmental Plan 2010,2010-363,LEP,RU5,Village,4,440.9
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,C4,Environmental Living,1,189.6
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,R1,General Residential,14,2157.7
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,R2,Low Density Residential,2,65.9
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,R3,Medium Density Residential,3,40.3
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,R5,Large Lot Residential,9,2397.2
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,RE1,Public Recreation,134,653.1
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,RE2,Private Recreation,4,17.7
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,RU1,Primary Production,37,339490.0
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,RU2,Rural Landscape,10,213.8
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,RU4,Primary Production Small Lots,7,2689.4
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,RU5,Village,25,481.7
+BATHURST REGIONAL,Bathurst Regional Local Environmental Plan 2014,2014-729,LEP,SP3,Tourist,1,473.2
+BAYSIDE,Bayside Local Environmental Plan 2021,2021-498,LEP,R2,Low Density Residential,63,1692.6
+BAYSIDE,Bayside Local Environmental Plan 2021,2021-498,LEP,R3,Medium Density Residential,85,354.2
+BAYSIDE,Bayside Local Environmental Plan 2021,2021-498,LEP,RE1,Public Recreation,185,387.2
+BAYSIDE,Bayside Local Environmental Plan 2021,2021-498,LEP,RE2,Private Recreation,6,10.0
+BAYSIDE,Bayside Local Environmental Plan 2021,2021-498,LEP,RU4,Primary Production Small Lots,2,10.9
+BAYSIDE,Bayside Local Environmental Plan 2021,2021-498,LEP,SP3,Tourist,2,1.5
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,C3,Environmental Management,126,21707.3
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,C4,Environmental Living,49,4046.0
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,R2,Low Density Residential,55,1399.2
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,R3,Medium Density Residential,50,470.4
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,R5,Large Lot Residential,26,1502.4
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,RE1,Public Recreation,139,574.0
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,RE2,Private Recreation,13,431.9
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,RU1,Primary Production,8,126083.8
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,RU2,Rural Landscape,90,44570.2
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,RU4,Primary Production Small Lots,5,1033.1
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,RU5,Village,11,701.7
+BEGA VALLEY,Bega Valley Local Environmental Plan 2013,2013-408,LEP,SP3,Tourist,24,185.3
+BELLINGEN,Bellingen Local Environmental Plan 2010,2010-418,LEP,C3,Environmental Management,95,10552.0
+BELLINGEN,Bellingen Local Environmental Plan 2010,2010-418,LEP,C4,Environmental Living,6,9474.8
+BELLINGEN,Bellingen Local Environmental Plan 2010,2010-418,LEP,R1,General Residential,18,822.0
+BELLINGEN,Bellingen Local Environmental Plan 2010,2010-418,LEP,R5,Large Lot Residential,25,1347.0
+BELLINGEN,Bellingen Local Environmental Plan 2010,2010-418,LEP,RE1,Public Recreation,99,208.6
+BELLINGEN,Bellingen Local Environmental Plan 2010,2010-418,LEP,RE2,Private Recreation,2,24.0
+BELLINGEN,Bellingen Local Environmental Plan 2010,2010-418,LEP,RU1,Primary Production,49,26394.3
+BELLINGEN,Bellingen Local Environmental Plan 2010,2010-418,LEP,RU2,Rural Landscape,110,21603.5
+BELLINGEN,Bellingen Local Environmental Plan 2010,2010-418,LEP,RU4,Primary Production Small Lots,14,1515.2
+BERRIGAN,Berrigan Local Environmental Plan 2013,2013-587,LEP,C3,Environmental Management,2,99.5
+BERRIGAN,Berrigan Local Environmental Plan 2013,2013-587,LEP,R1,General Residential,1,9.0
+BERRIGAN,Berrigan Local Environmental Plan 2013,2013-587,LEP,R5,Large Lot Residential,11,705.7
+BERRIGAN,Berrigan Local Environmental Plan 2013,2013-587,LEP,RE2,Private Recreation,2,257.2
+BERRIGAN,Berrigan Local Environmental Plan 2013,2013-587,LEP,RU1,Primary Production,7,197334.5
+BERRIGAN,Berrigan Local Environmental Plan 2013,2013-587,LEP,RU5,Village,16,1340.7
+BLACKTOWN,Blacktown Local Environmental Plan 2015,2015-239,LEP,C3,Environmental Management,3,11.1
+BLACKTOWN,Blacktown Local Environmental Plan 2015,2015-239,LEP,R1,General Residential,3,28.4
+BLACKTOWN,Blacktown Local Environmental Plan 2015,2015-239,LEP,R2,Low Density Residential,92,6905.3
+BLACKTOWN,Blacktown Local Environmental Plan 2015,2015-239,LEP,R3,Medium Density Residential,37,501.0
+BLACKTOWN,Blacktown Local Environmental Plan 2015,2015-239,LEP,RE1,Public Recreation,675,1163.4
+BLACKTOWN,Blacktown Local Environmental Plan 2015,2015-239,LEP,RE2,Private Recreation,19,158.0
+BLACKTOWN,Blacktown Local Environmental Plan 2015,2015-239,LEP,RU4,Primary Production Small Lots,7,311.9
+BLAND,Bland Local Environmental Plan 2011,2011-639,LEP,C3,Environmental Management,4,55.1
+BLAND,Bland Local Environmental Plan 2011,2011-639,LEP,R1,General Residential,6,358.3
+BLAND,Bland Local Environmental Plan 2011,2011-639,LEP,R5,Large Lot Residential,15,945.5
+BLAND,Bland Local Environmental Plan 2011,2011-639,LEP,RE1,Public Recreation,13,79.0
+BLAND,Bland Local Environmental Plan 2011,2011-639,LEP,RE2,Private Recreation,1,101.2
+BLAND,Bland Local Environmental Plan 2011,2011-639,LEP,RU1,Primary Production,15,840318.6
+BLAND,Bland Local Environmental Plan 2011,2011-639,LEP,RU5,Village,9,175.8
+BLAYNEY,Blayney Local Environmental Plan 2012,2012-573,LEP,R1,General Residential,3,348.1
+BLAYNEY,Blayney Local Environmental Plan 2012,2012-573,LEP,R5,Large Lot Residential,23,2185.5
+BLAYNEY,Blayney Local Environmental Plan 2012,2012-573,LEP,RE1,Public Recreation,12,71.6
+BLAYNEY,Blayney Local Environmental Plan 2012,2012-573,LEP,RU1,Primary Production,14,143074.8
+BLAYNEY,Blayney Local Environmental Plan 2012,2012-573,LEP,RU2,Rural Landscape,11,3847.0
+BLAYNEY,Blayney Local Environmental Plan 2012,2012-573,LEP,RU5,Village,8,186.5
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,C3,Environmental Management,170,2004.4
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,C4,Environmental Living,244,4089.3
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,R1,General Residential,11,67.2
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,R2,Low Density Residential,73,824.0
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,R3,Medium Density Residential,30,63.8
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,RE1,Public Recreation,229,538.9
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,RE2,Private Recreation,18,156.5
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,RU2,Rural Landscape,16,2207.3
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,RU4,Primary Production Small Lots,4,6373.3
+BLUE MOUNTAINS,Blue Mountains Local Environmental Plan 2015,2015-829,LEP,SP3,Tourist,3,16.0
+BOGAN,Bogan Local Environmental Plan 2011,2011-640,LEP,R1,General Residential,2,276.8
+BOGAN,Bogan Local Environmental Plan 2011,2011-640,LEP,R5,Large Lot Residential,7,298.0
+BOGAN,Bogan Local Environmental Plan 2011,2011-640,LEP,RE1,Public Recreation,12,74.9
+BOGAN,Bogan Local Environmental Plan 2011,2011-640,LEP,RE2,Private Recreation,5,105.9
+BOGAN,Bogan Local Environmental Plan 2011,2011-640,LEP,RU1,Primary Production,11,1418807.2
+BOGAN,Bogan Local Environmental Plan 2011,2011-640,LEP,RU5,Village,5,75.7
+BOURKE,Bourke Local Environmental Plan 2012,2013-21,LEP,R1,General Residential,2,285.8
+BOURKE,Bourke Local Environmental Plan 2012,2013-21,LEP,R5,Large Lot Residential,5,403.8
+BOURKE,Bourke Local Environmental Plan 2012,2013-21,LEP,RE1,Public Recreation,2,140.8
+BOURKE,Bourke Local Environmental Plan 2012,2013-21,LEP,RU1,Primary Production,6,3894717.4
+BOURKE,Bourke Local Environmental Plan 2012,2013-21,LEP,RU5,Village,8,107.4
+BOURKE,Bourke Local Environmental Plan 2012,2013-21,LEP,SP3,Tourist,2,31.5
+BREWARRINA,Brewarrina Local Environmental Plan 2012,2012-611,LEP,R5,Large Lot Residential,3,286.1
+BREWARRINA,Brewarrina Local Environmental Plan 2012,2012-611,LEP,RE1,Public Recreation,1,49.3
+BREWARRINA,Brewarrina Local Environmental Plan 2012,2012-611,LEP,RU1,Primary Production,1,1875380.3
+BREWARRINA,Brewarrina Local Environmental Plan 2012,2012-611,LEP,RU5,Village,11,305.3
+BROKEN HILL,Broken Hill Local Environmental Plan 2013,2013-506,LEP,C4,Environmental Living,17,413.5
+BROKEN HILL,Broken Hill Local Environmental Plan 2013,2013-506,LEP,R1,General Residential,4,1761.1
+BROKEN HILL,Broken Hill Local Environmental Plan 2013,2013-506,LEP,RE1,Public Recreation,15,49.2
+BROKEN HILL,Broken Hill Local Environmental Plan 2013,2013-506,LEP,RE2,Private Recreation,11,792.7
+BROKEN HILL,Broken Hill Local Environmental Plan 2013,2013-506,LEP,RU2,Rural Landscape,13,7042.3
+BROKEN HILL,Broken Hill Local Environmental Plan 2013,2013-506,LEP,SP3,Tourist,2,63.6
+BURWOOD,Burwood Local Environmental Plan 2012,2012-550,LEP,R1,General Residential,25,79.9
+BURWOOD,Burwood Local Environmental Plan 2012,2012-550,LEP,R2,Low Density Residential,5,460.3
+BURWOOD,Burwood Local Environmental Plan 2012,2012-550,LEP,R3,Medium Density Residential,12,32.8
+BURWOOD,Burwood Local Environmental Plan 2012,2012-550,LEP,RE1,Public Recreation,22,37.9
+BURWOOD,Burwood Local Environmental Plan 2012,2012-550,LEP,RE2,Private Recreation,2,1.1
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,C3,Environmental Management,455,1550.6
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,C4,Environmental Living,2,10.5
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,R1,General Residential,1,3.9
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,R2,Low Density Residential,39,1082.5
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,R3,Medium Density Residential,21,60.3
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,R5,Large Lot Residential,31,1622.5
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,RE1,Public Recreation,75,272.7
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,RE2,Private Recreation,9,147.1
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,RU1,Primary Production,113,12605.5
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,RU2,Rural Landscape,348,21895.9
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,RU5,Village,3,50.8
+BYRON,Byron Local Environmental Plan 2014,2014-297,LEP,SP3,Tourist,14,47.2
+CABONNE,Cabonne Local Environmental Plan 2012,2013-2,LEP,R1,General Residential,18,432.0
+CABONNE,Cabonne Local Environmental Plan 2012,2013-2,LEP,R5,Large Lot Residential,38,3432.3
+CABONNE,Cabonne Local Environmental Plan 2012,2013-2,LEP,RE1,Public Recreation,12,60.9
+CABONNE,Cabonne Local Environmental Plan 2012,2013-2,LEP,RE2,Private Recreation,16,371.3
+CABONNE,Cabonne Local Environmental Plan 2012,2013-2,LEP,RU1,Primary Production,57,529978.6
+CABONNE,Cabonne Local Environmental Plan 2012,2013-2,LEP,RU2,Rural Landscape,8,8510.7
+CABONNE,Cabonne Local Environmental Plan 2012,2013-2,LEP,RU5,Village,21,490.6
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,C4,Environmental Living,14,126.1
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,R1,General Residential,22,619.4
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,R2,Low Density Residential,18,1701.5
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,R3,Medium Density Residential,167,96.4
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,R5,Large Lot Residential,10,866.6
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,RE1,Public Recreation,70,356.8
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,RE2,Private Recreation,5,250.4
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,RU1,Primary Production,22,7470.0
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,RU2,Rural Landscape,7,239.1
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,RU4,Primary Production Small Lots,4,2270.1
+CAMDEN,Camden Local Environmental Plan 2010,2010-514,LEP,SP3,Tourist,1,10.8
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,C3,Environmental Management,23,3774.8
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,C4,Environmental Living,25,464.6
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,R2,Low Density Residential,52,4268.2
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,R3,Medium Density Residential,41,546.1
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,R5,Large Lot Residential,12,80.1
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,RE1,Public Recreation,394,3041.9
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,RE2,Private Recreation,17,266.2
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,RU2,Rural Landscape,22,1766.0
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,RU5,Village,1,14.2
+CAMPBELLTOWN,Campbelltown Local Environmental Plan 2015,2015-754,LEP,RU6,Transition,1,7.7
+CANADA BAY,Canada Bay Local Environmental Plan 2013,2013-389,LEP,R1,General Residential,1,21.9
+CANADA BAY,Canada Bay Local Environmental Plan 2013,2013-389,LEP,R2,Low Density Residential,27,888.2
+CANADA BAY,Canada Bay Local Environmental Plan 2013,2013-389,LEP,R3,Medium Density Residential,41,401.0
+CANADA BAY,Canada Bay Local Environmental Plan 2013,2013-389,LEP,RE1,Public Recreation,102,229.4
+CANADA BAY,Canada Bay Local Environmental Plan 2013,2013-389,LEP,RE2,Private Recreation,12,59.5
+CANTERBURY-BANKSTOWN,Canterbury-Bankstown Local Environmental Plan 2023,2023-336,LEP,R1,General Residential,1,15.3
+CANTERBURY-BANKSTOWN,Canterbury-Bankstown Local Environmental Plan 2023,2023-336,LEP,R2,Low Density Residential,35,4320.4
+CANTERBURY-BANKSTOWN,Canterbury-Bankstown Local Environmental Plan 2023,2023-336,LEP,R3,Medium Density Residential,81,1344.5
+CANTERBURY-BANKSTOWN,Canterbury-Bankstown Local Environmental Plan 2023,2023-336,LEP,RE1,Public Recreation,470,1153.2
+CANTERBURY-BANKSTOWN,Canterbury-Bankstown Local Environmental Plan 2023,2023-336,LEP,RE2,Private Recreation,10,154.3
+CANTERBURY-BANKSTOWN,Canterbury-Bankstown Local Environmental Plan 2023,2023-336,LEP,RU4,Primary Production Small Lots,1,8.0
+CARRATHOOL,Carrathool Local Environmental Plan 2012,2012-332,LEP,R5,Large Lot Residential,6,318.1
+CARRATHOOL,Carrathool Local Environmental Plan 2012,2012-332,LEP,RU1,Primary Production,17,1804969.8
+CARRATHOOL,Carrathool Local Environmental Plan 2012,2012-332,LEP,RU5,Village,8,355.8
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,C3,Environmental Management,577,15300.6
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,C4,Environmental Living,87,3825.9
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,R1,General Residential,137,2192.1
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,R2,Low Density Residential,241,8794.2
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,R3,Medium Density Residential,14,193.5
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,R5,Large Lot Residential,5,499.9
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,RE1,Public Recreation,1084,4909.9
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,RE2,Private Recreation,67,514.5
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,RU1,Primary Production,35,19201.5
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,RU2,Rural Landscape,28,3123.9
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,RU5,Village,14,103.9
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,RU6,Transition,24,2337.7
+CENTRAL COAST,Central Coast Local Environmental Plan 2022,2022-308,LEP,SP3,Tourist,3,64.9
+CENTRAL DARLING,Central Darling Local Environmental Plan 2012,2013-33,LEP,R1,General Residential,1,8.0
+CENTRAL DARLING,Central Darling Local Environmental Plan 2012,2013-33,LEP,R5,Large Lot Residential,4,928.2
+CENTRAL DARLING,Central Darling Local Environmental Plan 2012,2013-33,LEP,RE1,Public Recreation,1,4.9
+CENTRAL DARLING,Central Darling Local Environmental Plan 2012,2013-33,LEP,RE2,Private Recreation,3,18.3
+CENTRAL DARLING,Central Darling Local Environmental Plan 2012,2013-33,LEP,RU1,Primary Production,10,5092137.7
+CENTRAL DARLING,Central Darling Local Environmental Plan 2012,2013-33,LEP,RU5,Village,10,836.7
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,C3,Environmental Management,17,346.3
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,C4,Environmental Living,1,81.2
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,R1,General Residential,4,232.1
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,R2,Low Density Residential,45,2708.4
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,R3,Medium Density Residential,14,544.2
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,R5,Large Lot Residential,30,1386.7
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,RE1,Public Recreation,92,277.5
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,RE2,Private Recreation,18,229.5
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,RU2,Rural Landscape,116,88180.2
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,RU4,Primary Production Small Lots,3,13270.3
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,RU5,Village,13,500.7
+CESSNOCK,Cessnock Local Environmental Plan 2011,2011-702,LEP,SP3,Tourist,2,670.3
+CITY OF PARRAMATTA,Parramatta Local Environmental Plan 2023,2023-117,LEP,R2,Low Density Residential,50,3760.0
+CITY OF PARRAMATTA,Parramatta Local Environmental Plan 2023,2023-117,LEP,R3,Medium Density Residential,68,335.7
+CITY OF PARRAMATTA,Parramatta Local Environmental Plan 2023,2023-117,LEP,RE1,Public Recreation,452,529.6
+CITY OF PARRAMATTA,Parramatta Local Environmental Plan 2023,2023-117,LEP,RE2,Private Recreation,18,168.5
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,C3,Environmental Management,142,51615.8
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,R1,General Residential,14,1294.1
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,R2,Low Density Residential,55,1724.9
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,R3,Medium Density Residential,29,106.6
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,R5,Large Lot Residential,30,7487.9
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,RE1,Public Recreation,215,725.2
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,RE2,Private Recreation,13,243.3
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,RU1,Primary Production,160,115194.2
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,RU2,Rural Landscape,192,398927.4
+CLARENCE VALLEY,Clarence Valley Local Environmental Plan 2011,2011-701,LEP,SP3,Tourist,35,106.5
+COBAR,Cobar Local Environmental Plan 2012,2012-358,LEP,C3,Environmental Management,1,5194.4
+COBAR,Cobar Local Environmental Plan 2012,2012-358,LEP,R1,General Residential,1,29.6
+COBAR,Cobar Local Environmental Plan 2012,2012-358,LEP,R2,Low Density Residential,2,339.0
+COBAR,Cobar Local Environmental Plan 2012,2012-358,LEP,R5,Large Lot Residential,2,717.9
+COBAR,Cobar Local Environmental Plan 2012,2012-358,LEP,RE1,Public Recreation,8,60.8
+COBAR,Cobar Local Environmental Plan 2012,2012-358,LEP,RE2,Private Recreation,2,112.0
+COBAR,Cobar Local Environmental Plan 2012,2012-358,LEP,RU1,Primary Production,10,4279033.4
+COBAR,Cobar Local Environmental Plan 2012,2012-358,LEP,RU5,Village,4,123.1
+COFFS HARBOUR,Coffs Harbour Local Environmental Plan 2013,2013-564,LEP,C3,Environmental Management,7,23.5
+COFFS HARBOUR,Coffs Harbour Local Environmental Plan 2013,2013-564,LEP,R1,General Residential,37,250.4
+COFFS HARBOUR,Coffs Harbour Local Environmental Plan 2013,2013-564,LEP,R2,Low Density Residential,87,2793.6
+COFFS HARBOUR,Coffs Harbour Local Environmental Plan 2013,2013-564,LEP,R3,Medium Density Residential,15,313.5
+COFFS HARBOUR,Coffs Harbour Local Environmental Plan 2013,2013-564,LEP,R5,Large Lot Residential,57,2620.5
+COFFS HARBOUR,Coffs Harbour Local Environmental Plan 2013,2013-564,LEP,RE1,Public Recreation,213,1629.2
+COFFS HARBOUR,Coffs Harbour Local Environmental Plan 2013,2013-564,LEP,RE2,Private Recreation,40,465.7
+COFFS HARBOUR,Coffs Harbour Local Environmental Plan 2013,2013-564,LEP,RU2,Rural Landscape,192,43085.5
+COFFS HARBOUR,Coffs Harbour Local Environmental Plan 2013,2013-564,LEP,SP3,Tourist,3,2.5
+COOLAMON,Coolamon Local Environmental Plan 2011,2011-77,LEP,R5,Large Lot Residential,1,69.1
+COOLAMON,Coolamon Local Environmental Plan 2011,2011-77,LEP,RE1,Public Recreation,1,55.2
+COOLAMON,Coolamon Local Environmental Plan 2011,2011-77,LEP,RU1,Primary Production,5,234491.2
+COOLAMON,Coolamon Local Environmental Plan 2011,2011-77,LEP,RU4,Primary Production Small Lots,7,1877.7
+COOLAMON,Coolamon Local Environmental Plan 2011,2011-77,LEP,RU5,Village,11,765.8
+COONAMBLE,Coonamble Local Environmental Plan 2011,2011-506,LEP,R1,General Residential,7,405.0
+COONAMBLE,Coonamble Local Environmental Plan 2011,2011-506,LEP,R5,Large Lot Residential,2,560.2
+COONAMBLE,Coonamble Local Environmental Plan 2011,2011-506,LEP,RE1,Public Recreation,9,20.4
+COONAMBLE,Coonamble Local Environmental Plan 2011,2011-506,LEP,RE2,Private Recreation,3,105.1
+COONAMBLE,Coonamble Local Environmental Plan 2011,2011-506,LEP,RU1,Primary Production,3,942680.9
+COONAMBLE,Coonamble Local Environmental Plan 2011,2011-506,LEP,RU5,Village,3,162.8
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,C3,Environmental Management,79,7835.0
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,C4,Environmental Living,1,112.7
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,R1,General Residential,10,544.4
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,R3,Medium Density Residential,5,21.0
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,R5,Large Lot Residential,1,32.3
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,RE1,Public Recreation,17,190.3
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,RE2,Private Recreation,2,67.3
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,RU1,Primary Production,26,139350.9
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,RU2,Rural Landscape,4,21.7
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,RU4,Primary Production Small Lots,6,1247.2
+COOTAMUNDRA-GUNDAGAI REGIONAL,Cootamundra Local Environmental Plan 2013,2013-399,LEP,RU5,Village,5,142.9
+COOTAMUNDRA-GUNDAGAI REGIONAL,Gundagai Local Environmental Plan 2011,2011-507,LEP,R1,General Residential,3,306.0
+COOTAMUNDRA-GUNDAGAI REGIONAL,Gundagai Local Environmental Plan 2011,2011-507,LEP,R3,Medium Density Residential,1,8.7
+COOTAMUNDRA-GUNDAGAI REGIONAL,Gundagai Local Environmental Plan 2011,2011-507,LEP,R5,Large Lot Residential,3,195.6
+COOTAMUNDRA-GUNDAGAI REGIONAL,Gundagai Local Environmental Plan 2011,2011-507,LEP,RE1,Public Recreation,3,195.0
+COOTAMUNDRA-GUNDAGAI REGIONAL,Gundagai Local Environmental Plan 2011,2011-507,LEP,RE2,Private Recreation,1,28.6
+COOTAMUNDRA-GUNDAGAI REGIONAL,Gundagai Local Environmental Plan 2011,2011-507,LEP,RU1,Primary Production,6,226277.2
+COOTAMUNDRA-GUNDAGAI REGIONAL,Gundagai Local Environmental Plan 2011,2011-507,LEP,RU4,Primary Production Small Lots,1,161.8
+COOTAMUNDRA-GUNDAGAI REGIONAL,Gundagai Local Environmental Plan 2011,2011-507,LEP,RU5,Village,1,41.3
+COOTAMUNDRA-GUNDAGAI REGIONAL,Gundagai Local Environmental Plan 2011,2011-507,LEP,SP3,Tourist,4,67.7
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,C3,Environmental Management,99,914.7
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,R1,General Residential,11,668.9
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,R2,Low Density Residential,3,7.6
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,R5,Large Lot Residential,19,2103.6
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,RE1,Public Recreation,28,345.5
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,RE2,Private Recreation,10,184.4
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,RU1,Primary Production,32,256323.1
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,RU4,Primary Production Small Lots,3,247.6
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,RU5,Village,14,316.0
+COWRA,Cowra Local Environmental Plan 2012,2013-22,LEP,SP3,Tourist,1,104.8
+CUMBERLAND,Cumberland Local Environmental Plan 2021,2021-651,LEP,R2,Low Density Residential,39,2963.2
+CUMBERLAND,Cumberland Local Environmental Plan 2021,2021-651,LEP,R3,Medium Density Residential,70,741.0
+CUMBERLAND,Cumberland Local Environmental Plan 2021,2021-651,LEP,RE1,Public Recreation,236,642.6
+CUMBERLAND,Cumberland Local Environmental Plan 2021,2021-651,LEP,RE2,Private Recreation,11,58.3
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,C3,Environmental Management,39,33182.9
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,R1,General Residential,80,762.3
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,R2,Low Density Residential,23,2670.6
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,R5,Large Lot Residential,53,15827.5
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,RE1,Public Recreation,124,971.8
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,RE2,Private Recreation,28,1132.5
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,RU1,Primary Production,53,612936.5
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,RU2,Rural Landscape,18,12831.3
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,RU4,Primary Production Small Lots,12,6383.6
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,RU5,Village,13,497.2
+DUBBO REGIONAL,Dubbo Regional Local Environmental Plan 2022,2022-108,LEP,SP3,Tourist,20,1238.8
+DUNGOG,Dungog Local Environmental Plan 2014,2014-301,LEP,C3,Environmental Management,108,6660.6
+DUNGOG,Dungog Local Environmental Plan 2014,2014-301,LEP,C4,Environmental Living,4,328.5
+DUNGOG,Dungog Local Environmental Plan 2014,2014-301,LEP,R1,General Residential,6,382.3
+DUNGOG,Dungog Local Environmental Plan 2014,2014-301,LEP,R5,Large Lot Residential,40,3282.8
+DUNGOG,Dungog Local Environmental Plan 2014,2014-301,LEP,RE1,Public Recreation,55,285.0
+DUNGOG,Dungog Local Environmental Plan 2014,2014-301,LEP,RE2,Private Recreation,3,21.6
+DUNGOG,Dungog Local Environmental Plan 2014,2014-301,LEP,RU1,Primary Production,28,162302.7
+DUNGOG,Dungog Local Environmental Plan 2014,2014-301,LEP,RU5,Village,14,145.1
+EDWARD RIVER,Edward River Local Environmental Plan 2013,2013-462,LEP,C3,Environmental Management,5,73.2
+EDWARD RIVER,Edward River Local Environmental Plan 2013,2013-462,LEP,R1,General Residential,7,635.5
+EDWARD RIVER,Edward River Local Environmental Plan 2013,2013-462,LEP,R5,Large Lot Residential,10,1385.4
+EDWARD RIVER,Edward River Local Environmental Plan 2013,2013-462,LEP,RE1,Public Recreation,56,249.0
+EDWARD RIVER,Edward River Local Environmental Plan 2013,2013-462,LEP,RE2,Private Recreation,9,229.2
+EDWARD RIVER,Edward River Local Environmental Plan 2013,2013-462,LEP,RU1,Primary Production,13,877439.6
+EDWARD RIVER,Edward River Local Environmental Plan 2013,2013-462,LEP,RU5,Village,4,227.1
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,C4,Environmental Living,81,5576.0
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,R2,Low Density Residential,62,2651.8
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,R3,Medium Density Residential,38,245.4
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,R5,Large Lot Residential,23,1399.6
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,RE1,Public Recreation,83,312.9
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,RE2,Private Recreation,48,431.2
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,RU1,Primary Production,287,63785.6
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,RU4,Primary Production Small Lots,61,5927.6
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,RU5,Village,5,93.5
+EUROBODALLA,Eurobodalla Local Environmental Plan 2012,2012-333,LEP,SP3,Tourist,7,105.9
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,C3,Environmental Management,1,29.1
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,R1,General Residential,1,74.1
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,R2,Low Density Residential,29,3809.6
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,R3,Medium Density Residential,35,336.6
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,RE1,Public Recreation,275,427.5
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,RE2,Private Recreation,25,134.5
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,RU1,Primary Production,4,51.9
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,RU2,Rural Landscape,1,16.9
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,RU4,Primary Production Small Lots,9,1428.8
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,RU5,Village,1,2.6
+FAIRFIELD,Fairfield Local Environmental Plan 2013,2013-213,LEP,SP3,Tourist,1,3.3
+FEDERATION,Corowa Local Environmental Plan 2012,2012-303,LEP,C3,Environmental Management,22,9755.1
+FEDERATION,Corowa Local Environmental Plan 2012,2012-303,LEP,R1,General Residential,18,948.4
+FEDERATION,Corowa Local Environmental Plan 2012,2012-303,LEP,R2,Low Density Residential,16,1175.8
+FEDERATION,Corowa Local Environmental Plan 2012,2012-303,LEP,R5,Large Lot Residential,1,665.1
+FEDERATION,Corowa Local Environmental Plan 2012,2012-303,LEP,RE1,Public Recreation,16,222.9
+FEDERATION,Corowa Local Environmental Plan 2012,2012-303,LEP,RE2,Private Recreation,6,370.3
+FEDERATION,Corowa Local Environmental Plan 2012,2012-303,LEP,RU1,Primary Production,8,210621.4
+FEDERATION,Corowa Local Environmental Plan 2012,2012-303,LEP,RU5,Village,2,57.7
+FEDERATION,Urana Local Environmental Plan 2011,2011-508,LEP,R5,Large Lot Residential,2,164.7
+FEDERATION,Urana Local Environmental Plan 2011,2011-508,LEP,RU1,Primary Production,3,316058.5
+FEDERATION,Urana Local Environmental Plan 2011,2011-508,LEP,RU5,Village,5,884.5
+FORBES,Forbes Local Environmental Plan 2013,2013-428,LEP,C3,Environmental Management,6,33.1
+FORBES,Forbes Local Environmental Plan 2013,2013-428,LEP,R1,General Residential,11,616.6
+FORBES,Forbes Local Environmental Plan 2013,2013-428,LEP,R5,Large Lot Residential,8,1712.1
+FORBES,Forbes Local Environmental Plan 2013,2013-428,LEP,RE1,Public Recreation,9,111.4
+FORBES,Forbes Local Environmental Plan 2013,2013-428,LEP,RE2,Private Recreation,4,118.7
+FORBES,Forbes Local Environmental Plan 2013,2013-428,LEP,RU1,Primary Production,11,456006.4
+FORBES,Forbes Local Environmental Plan 2013,2013-428,LEP,RU4,Primary Production Small Lots,7,214.4
+FORBES,Forbes Local Environmental Plan 2013,2013-428,LEP,RU5,Village,1,3.8
+FORBES,Forbes Local Environmental Plan 2013,2013-428,LEP,SP3,Tourist,2,9.5
+GEORGES RIVER,Georges River Local Environmental Plan 2021,2021-587,LEP,R2,Low Density Residential,21,2517.7
+GEORGES RIVER,Georges River Local Environmental Plan 2021,2021-587,LEP,R3,Medium Density Residential,14,56.9
+GEORGES RIVER,Georges River Local Environmental Plan 2021,2021-587,LEP,RE1,Public Recreation,238,465.0
+GEORGES RIVER,Georges River Local Environmental Plan 2021,2021-587,LEP,RE2,Private Recreation,1,1.1
+GILGANDRA,Gilgandra Local Environmental Plan 2011,2011-641,LEP,C3,Environmental Management,1,33.4
+GILGANDRA,Gilgandra Local Environmental Plan 2011,2011-641,LEP,R1,General Residential,8,373.1
+GILGANDRA,Gilgandra Local Environmental Plan 2011,2011-641,LEP,R5,Large Lot Residential,5,1258.3
+GILGANDRA,Gilgandra Local Environmental Plan 2011,2011-641,LEP,RE1,Public Recreation,8,57.7
+GILGANDRA,Gilgandra Local Environmental Plan 2011,2011-641,LEP,RE2,Private Recreation,2,35.1
+GILGANDRA,Gilgandra Local Environmental Plan 2011,2011-641,LEP,RU1,Primary Production,11,450802.0
+GILGANDRA,Gilgandra Local Environmental Plan 2011,2011-641,LEP,RU5,Village,3,80.2
+GLEN INNES SEVERN,Glen Innes Severn Local Environmental Plan 2012,2012-467,LEP,C3,Environmental Management,247,12954.9
+GLEN INNES SEVERN,Glen Innes Severn Local Environmental Plan 2012,2012-467,LEP,R1,General Residential,2,541.0
+GLEN INNES SEVERN,Glen Innes Severn Local Environmental Plan 2012,2012-467,LEP,R2,Low Density Residential,1,21.2
+GLEN INNES SEVERN,Glen Innes Severn Local Environmental Plan 2012,2012-467,LEP,R5,Large Lot Residential,2,308.2
+GLEN INNES SEVERN,Glen Innes Severn Local Environmental Plan 2012,2012-467,LEP,RE1,Public Recreation,10,132.7
+GLEN INNES SEVERN,Glen Innes Severn Local Environmental Plan 2012,2012-467,LEP,RE2,Private Recreation,4,79.0
+GLEN INNES SEVERN,Glen Innes Severn Local Environmental Plan 2012,2012-467,LEP,RU1,Primary Production,22,391659.5
+GLEN INNES SEVERN,Glen Innes Severn Local Environmental Plan 2012,2012-467,LEP,RU5,Village,9,495.9
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,C3,Environmental Management,26,73760.9
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,C4,Environmental Living,3,99.8
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,R1,General Residential,7,840.3
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,R2,Low Density Residential,6,652.4
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,R3,Medium Density Residential,1,2.3
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,R5,Large Lot Residential,25,1488.2
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,RE1,Public Recreation,67,1252.6
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,RE2,Private Recreation,6,137.5
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,RU1,Primary Production,8,71862.2
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,RU2,Rural Landscape,20,130743.8
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,RU5,Village,6,292.7
+GOULBURN MULWAREE,Goulburn Mulwaree Local Environmental Plan 2009,2009-56,LEP,RU6,Transition,16,9399.1
+GREATER HUME SHIRE,Greater Hume Local Environmental Plan 2012,2012-522,LEP,R2,Low Density Residential,5,214.6
+GREATER HUME SHIRE,Greater Hume Local Environmental Plan 2012,2012-522,LEP,R5,Large Lot Residential,19,1585.4
+GREATER HUME SHIRE,Greater Hume Local Environmental Plan 2012,2012-522,LEP,RE2,Private Recreation,3,102.6
+GREATER HUME SHIRE,Greater Hume Local Environmental Plan 2012,2012-522,LEP,RU1,Primary Production,18,501708.3
+GREATER HUME SHIRE,Greater Hume Local Environmental Plan 2012,2012-522,LEP,RU4,Primary Production Small Lots,7,4897.8
+GREATER HUME SHIRE,Greater Hume Local Environmental Plan 2012,2012-522,LEP,RU5,Village,17,1493.2
+GREATER HUME SHIRE,Greater Hume Local Environmental Plan 2012,2012-522,LEP,SP3,Tourist,1,47.4
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,C3,Environmental Management,4,1101.1
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,C4,Environmental Living,6,273.5
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,R1,General Residential,2,1080.0
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,R3,Medium Density Residential,1,36.7
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,R5,Large Lot Residential,12,889.3
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,RE1,Public Recreation,90,142.6
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,RE2,Private Recreation,13,518.2
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,RU1,Primary Production,3,146959.0
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,RU2,Rural Landscape,2,705.7
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,RU4,Primary Production Small Lots,7,2112.1
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,RU5,Village,11,557.1
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,RU6,Transition,1,144.7
+GRIFFITH,Griffith Local Environmental Plan 2014,2014-137,LEP,SP3,Tourist,1,17.1
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,C3,Environmental Management,54,1436.0
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,R2,Low Density Residential,6,491.8
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,R3,Medium Density Residential,6,73.6
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,R5,Large Lot Residential,6,1251.7
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,RE1,Public Recreation,25,326.3
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,RE2,Private Recreation,3,68.4
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,RU1,Primary Production,9,468004.4
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,RU4,Primary Production Small Lots,4,1979.7
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,RU5,Village,5,471.1
+GUNNEDAH,Gunnedah Local Environmental Plan 2012,2012-304,LEP,RU6,Transition,2,168.8
+GWYDIR,Gwydir Local Environmental Plan 2013,2013-507,LEP,R5,Large Lot Residential,4,1705.1
+GWYDIR,Gwydir Local Environmental Plan 2013,2013-507,LEP,RE1,Public Recreation,9,167.9
+GWYDIR,Gwydir Local Environmental Plan 2013,2013-507,LEP,RE2,Private Recreation,2,43.1
+GWYDIR,Gwydir Local Environmental Plan 2013,2013-507,LEP,RU1,Primary Production,1,918736.0
+GWYDIR,Gwydir Local Environmental Plan 2013,2013-507,LEP,RU5,Village,10,1283.3
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,C3,Environmental Management,1,490.1
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,C4,Environmental Living,55,20976.6
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,R1,General Residential,12,20.9
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,R2,Low Density Residential,51,1570.1
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,R3,Medium Density Residential,16,287.1
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,R5,Large Lot Residential,13,882.3
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,RE1,Public Recreation,139,436.4
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,RE2,Private Recreation,10,207.2
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,RU1,Primary Production,43,21395.1
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,RU2,Rural Landscape,22,11453.3
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,RU4,Primary Production Small Lots,23,13556.1
+HAWKESBURY,Hawkesbury Local Environmental Plan 2012,2012-470,LEP,RU5,Village,14,223.7
+HAY,Hay Local Environmental Plan 2011,2011-642,LEP,R2,Low Density Residential,1,26.0
+HAY,Hay Local Environmental Plan 2011,2011-642,LEP,RE1,Public Recreation,12,165.2
+HAY,Hay Local Environmental Plan 2011,2011-642,LEP,RE2,Private Recreation,1,38.2
+HAY,Hay Local Environmental Plan 2011,2011-642,LEP,RU1,Primary Production,18,1097230.5
+HAY,Hay Local Environmental Plan 2011,2011-642,LEP,RU4,Primary Production Small Lots,4,1233.4
+HAY,Hay Local Environmental Plan 2011,2011-642,LEP,RU5,Village,7,373.3
+HAY,Hay Local Environmental Plan 2011,2011-642,LEP,SP3,Tourist,1,16.6
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,C3,Environmental Management,7,7681.6
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,R1,General Residential,12,1692.9
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,R2,Low Density Residential,1,221.9
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,R5,Large Lot Residential,14,1456.7
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,RE1,Public Recreation,40,258.2
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,RE2,Private Recreation,7,190.4
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,RU1,Primary Production,27,678577.6
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,RU4,Primary Production Small Lots,12,10067.6
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,RU5,Village,19,1776.6
+HILLTOPS,Hilltops Local Environmental Plan 2022,2022-874,LEP,SP3,Tourist,1,17.4
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,C3,Environmental Management,159,7842.1
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,C4,Environmental Living,16,104.3
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,R2,Low Density Residential,63,4192.7
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,R3,Medium Density Residential,17,48.7
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,RE1,Public Recreation,302,2165.8
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,RE2,Private Recreation,18,304.0
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,RU1,Primary Production,22,2611.2
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,RU2,Rural Landscape,4,1375.5
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,RU4,Primary Production Small Lots,6,2360.0
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,RU5,Village,1,3.0
+HORNSBY,Hornsby Local Environmental Plan 2013,2013-569,LEP,SP3,Tourist,2,14.5
+HUNTERS HILL,Hunters Hill Local Environmental Plan 2012,2013-34,LEP,R2,Low Density Residential,6,334.7
+HUNTERS HILL,Hunters Hill Local Environmental Plan 2012,2013-34,LEP,R3,Medium Density Residential,10,36.0
+HUNTERS HILL,Hunters Hill Local Environmental Plan 2012,2013-34,LEP,RE1,Public Recreation,33,43.8
+HUNTERS HILL,Hunters Hill Local Environmental Plan 2012,2013-34,LEP,RE2,Private Recreation,5,11.0
+INNER WEST,Inner West Local Environmental Plan 2022,2022-457,LEP,R1,General Residential,128,717.0
+INNER WEST,Inner West Local Environmental Plan 2022,2022-457,LEP,R2,Low Density Residential,45,1357.3
+INNER WEST,Inner West Local Environmental Plan 2022,2022-457,LEP,R3,Medium Density Residential,58,97.1
+INNER WEST,Inner West Local Environmental Plan 2022,2022-457,LEP,RE1,Public Recreation,225,327.0
+INNER WEST,Inner West Local Environmental Plan 2022,2022-457,LEP,RE2,Private Recreation,33,11.3
+INVERELL,Guyra Local Environmental Plan 2012,2012-591,LEP,R5,Large Lot Residential,1,16.4
+INVERELL,Guyra Local Environmental Plan 2012,2012-591,LEP,RU1,Primary Production,3,78187.0
+INVERELL,Guyra Local Environmental Plan 2012,2012-591,LEP,RU5,Village,4,195.5
+INVERELL,Inverell Local Environmental Plan 2012,2012-614,LEP,C3,Environmental Management,12,5649.9
+INVERELL,Inverell Local Environmental Plan 2012,2012-614,LEP,C4,Environmental Living,1,12.6
+INVERELL,Inverell Local Environmental Plan 2012,2012-614,LEP,R1,General Residential,4,840.5
+INVERELL,Inverell Local Environmental Plan 2012,2012-614,LEP,R5,Large Lot Residential,4,4946.4
+INVERELL,Inverell Local Environmental Plan 2012,2012-614,LEP,RE1,Public Recreation,16,209.3
+INVERELL,Inverell Local Environmental Plan 2012,2012-614,LEP,RE2,Private Recreation,5,138.0
+INVERELL,Inverell Local Environmental Plan 2012,2012-614,LEP,RU1,Primary Production,9,781142.3
+INVERELL,Inverell Local Environmental Plan 2012,2012-614,LEP,RU5,Village,15,710.0
+JUNEE,Junee Local Environmental Plan 2012,2012-674,LEP,R5,Large Lot Residential,6,828.7
+JUNEE,Junee Local Environmental Plan 2012,2012-674,LEP,RE1,Public Recreation,13,130.1
+JUNEE,Junee Local Environmental Plan 2012,2012-674,LEP,RE2,Private Recreation,1,39.9
+JUNEE,Junee Local Environmental Plan 2012,2012-674,LEP,RU1,Primary Production,7,197404.6
+JUNEE,Junee Local Environmental Plan 2012,2012-674,LEP,RU5,Village,8,540.6
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,C3,Environmental Management,69,5126.4
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,C4,Environmental Living,5,581.7
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,R1,General Residential,29,821.2
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,R3,Medium Density Residential,7,165.3
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,R5,Large Lot Residential,18,3073.8
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,RE1,Public Recreation,47,406.9
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,RE2,Private Recreation,5,91.3
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,RU1,Primary Production,531,49239.9
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,RU2,Rural Landscape,336,136772.9
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,RU4,Primary Production Small Lots,6,3445.4
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,RU5,Village,20,677.9
+KEMPSEY,Kempsey Local Environmental Plan 2013,2013-712,LEP,SP3,Tourist,1,13.7
+KIAMA,Kiama Local Environmental Plan 2011,2011-680,LEP,C3,Environmental Management,475,4119.9
+KIAMA,Kiama Local Environmental Plan 2011,2011-680,LEP,R2,Low Density Residential,28,767.6
+KIAMA,Kiama Local Environmental Plan 2011,2011-680,LEP,R3,Medium Density Residential,27,73.8
+KIAMA,Kiama Local Environmental Plan 2011,2011-680,LEP,R5,Large Lot Residential,5,38.0
+KIAMA,Kiama Local Environmental Plan 2011,2011-680,LEP,RE1,Public Recreation,63,357.0
+KIAMA,Kiama Local Environmental Plan 2011,2011-680,LEP,RE2,Private Recreation,3,27.1
+KIAMA,Kiama Local Environmental Plan 2011,2011-680,LEP,RU1,Primary Production,14,2384.3
+KIAMA,Kiama Local Environmental Plan 2011,2011-680,LEP,RU2,Rural Landscape,31,6746.3
+KU-RING-GAI,Ku-ring-gai Local Environmental Plan 2015,2015-134,LEP,C3,Environmental Management,2,5.9
+KU-RING-GAI,Ku-ring-gai Local Environmental Plan 2015,2015-134,LEP,C4,Environmental Living,229,862.6
+KU-RING-GAI,Ku-ring-gai Local Environmental Plan 2015,2015-134,LEP,R1,General Residential,2,13.6
+KU-RING-GAI,Ku-ring-gai Local Environmental Plan 2015,2015-134,LEP,R2,Low Density Residential,31,3370.8
+KU-RING-GAI,Ku-ring-gai Local Environmental Plan 2015,2015-134,LEP,R3,Medium Density Residential,34,35.0
+KU-RING-GAI,Ku-ring-gai Local Environmental Plan 2015,2015-134,LEP,R5,Large Lot Residential,1,21.5
+KU-RING-GAI,Ku-ring-gai Local Environmental Plan 2015,2015-134,LEP,RE1,Public Recreation,212,352.9
+KU-RING-GAI,Ku-ring-gai Local Environmental Plan 2015,2015-134,LEP,RE2,Private Recreation,12,176.0
+KYOGLE,Kyogle Local Environmental Plan 2012,2013-25,LEP,R1,General Residential,4,341.0
+KYOGLE,Kyogle Local Environmental Plan 2012,2013-25,LEP,R3,Medium Density Residential,2,2.3
+KYOGLE,Kyogle Local Environmental Plan 2012,2013-25,LEP,R5,Large Lot Residential,26,660.7
+KYOGLE,Kyogle Local Environmental Plan 2012,2013-25,LEP,RE1,Public Recreation,94,575.6
+KYOGLE,Kyogle Local Environmental Plan 2012,2013-25,LEP,RE2,Private Recreation,8,26.1
+KYOGLE,Kyogle Local Environmental Plan 2012,2013-25,LEP,RU1,Primary Production,33,238700.1
+KYOGLE,Kyogle Local Environmental Plan 2012,2013-25,LEP,RU4,Primary Production Small Lots,18,435.5
+KYOGLE,Kyogle Local Environmental Plan 2012,2013-25,LEP,RU5,Village,8,224.3
+LACHLAN,Lachlan Local Environmental Plan 2013,2013-429,LEP,R5,Large Lot Residential,10,1388.0
+LACHLAN,Lachlan Local Environmental Plan 2013,2013-429,LEP,RE1,Public Recreation,13,6.7
+LACHLAN,Lachlan Local Environmental Plan 2013,2013-429,LEP,RU1,Primary Production,5,1459120.3
+LACHLAN,Lachlan Local Environmental Plan 2013,2013-429,LEP,RU5,Village,12,1630.2
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,C3,Environmental Management,135,4257.3
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,C4,Environmental Living,43,711.8
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,R1,General Residential,7,473.2
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,R2,Low Density Residential,174,7908.0
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,R3,Medium Density Residential,102,1385.1
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,RE1,Public Recreation,630,1527.3
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,RE2,Private Recreation,46,417.9
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,RU2,Rural Landscape,106,4160.2
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,RU4,Primary Production Small Lots,47,1097.3
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,RU6,Transition,51,1089.6
+LAKE MACQUARIE,Lake Macquarie Local Environmental Plan 2014,2014-605,LEP,SP3,Tourist,22,111.5
+LANE COVE,Lane Cove Local Environmental Plan 2009,2010-49,LEP,C4,Environmental Living,2,3.7
+LANE COVE,Lane Cove Local Environmental Plan 2009,2010-49,LEP,R2,Low Density Residential,24,570.8
+LANE COVE,Lane Cove Local Environmental Plan 2009,2010-49,LEP,R3,Medium Density Residential,13,24.1
+LANE COVE,Lane Cove Local Environmental Plan 2009,2010-49,LEP,RE1,Public Recreation,82,64.0
+LEETON,Leeton Local Environmental Plan 2014,2014-353,LEP,C4,Environmental Living,1,81.1
+LEETON,Leeton Local Environmental Plan 2014,2014-353,LEP,R1,General Residential,4,227.6
+LEETON,Leeton Local Environmental Plan 2014,2014-353,LEP,R2,Low Density Residential,6,821.1
+LEETON,Leeton Local Environmental Plan 2014,2014-353,LEP,R3,Medium Density Residential,3,105.4
+LEETON,Leeton Local Environmental Plan 2014,2014-353,LEP,R5,Large Lot Residential,3,673.6
+LEETON,Leeton Local Environmental Plan 2014,2014-353,LEP,RE1,Public Recreation,29,219.9
+LEETON,Leeton Local Environmental Plan 2014,2014-353,LEP,RE2,Private Recreation,5,21.0
+LEETON,Leeton Local Environmental Plan 2014,2014-353,LEP,RU1,Primary Production,2,104037.1
+LEETON,Leeton Local Environmental Plan 2014,2014-353,LEP,RU5,Village,4,116.2
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,C3,Environmental Management,40,259.7
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,R1,General Residential,15,1706.7
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,R2,Low Density Residential,16,101.7
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,R3,Medium Density Residential,2,27.0
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,R5,Large Lot Residential,27,1076.0
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,RE1,Public Recreation,96,381.7
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,RE2,Private Recreation,16,86.9
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,RU1,Primary Production,23,110736.6
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,RU2,Rural Landscape,12,89.1
+LISMORE,Lismore Local Environmental Plan 2012,2013-66,LEP,RU5,Village,11,397.8
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,C3,Environmental Management,27,9335.7
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,C4,Environmental Living,6,1210.9
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,R1,General Residential,23,1016.6
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,R2,Low Density Residential,11,617.0
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,R5,Large Lot Residential,25,3545.8
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,RE1,Public Recreation,46,187.3
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,RE2,Private Recreation,12,144.7
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,RU1,Primary Production,60,103688.5
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,RU2,Rural Landscape,99,76643.7
+LITHGOW CITY,Lithgow Local Environmental Plan 2014,2014-824,LEP,RU5,Village,8,75.8
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,C3,Environmental Management,10,98.5
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,R1,General Residential,13,509.6
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,R2,Low Density Residential,68,2680.0
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,R3,Medium Density Residential,44,1193.0
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,R5,Large Lot Residential,5,556.4
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,RE1,Public Recreation,294,1194.7
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,RE2,Private Recreation,11,217.7
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,RU1,Primary Production,6,2923.7
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,RU2,Rural Landscape,1,205.3
+LIVERPOOL,Liverpool Local Environmental Plan 2008,2008-403,LEP,RU4,Primary Production Small Lots,6,2909.8
+LIVERPOOL PLAINS,Liverpool Plains Local Environmental Plan 2011,2011-644,LEP,C3,Environmental Management,2,142.4
+LIVERPOOL PLAINS,Liverpool Plains Local Environmental Plan 2011,2011-644,LEP,C4,Environmental Living,2,200.7
+LIVERPOOL PLAINS,Liverpool Plains Local Environmental Plan 2011,2011-644,LEP,R1,General Residential,4,874.7
+LIVERPOOL PLAINS,Liverpool Plains Local Environmental Plan 2011,2011-644,LEP,R5,Large Lot Residential,17,2655.1
+LIVERPOOL PLAINS,Liverpool Plains Local Environmental Plan 2011,2011-644,LEP,RE1,Public Recreation,4,48.9
+LIVERPOOL PLAINS,Liverpool Plains Local Environmental Plan 2011,2011-644,LEP,RE2,Private Recreation,3,90.1
+LIVERPOOL PLAINS,Liverpool Plains Local Environmental Plan 2011,2011-644,LEP,RU1,Primary Production,1,493996.0
+LIVERPOOL PLAINS,Liverpool Plains Local Environmental Plan 2011,2011-644,LEP,RU5,Village,9,379.5
+LIVERPOOL PLAINS,Liverpool Plains Local Environmental Plan 2011,2011-644,LEP,RU6,Transition,1,155.1
+LOCKHART,Lockhart Local Environmental Plan 2012,2012-676,LEP,R5,Large Lot Residential,5,499.5
+LOCKHART,Lockhart Local Environmental Plan 2012,2012-676,LEP,RE2,Private Recreation,2,127.3
+LOCKHART,Lockhart Local Environmental Plan 2012,2012-676,LEP,RU1,Primary Production,4,286461.1
+LOCKHART,Lockhart Local Environmental Plan 2012,2012-676,LEP,RU5,Village,11,614.5
+MAITLAND,Maitland Local Environmental Plan 2011,2011-681,LEP,C3,Environmental Management,28,721.3
+MAITLAND,Maitland Local Environmental Plan 2011,2011-681,LEP,C4,Environmental Living,13,355.8
+MAITLAND,Maitland Local Environmental Plan 2011,2011-681,LEP,R1,General Residential,32,4926.9
+MAITLAND,Maitland Local Environmental Plan 2011,2011-681,LEP,R5,Large Lot Residential,16,870.3
+MAITLAND,Maitland Local Environmental Plan 2011,2011-681,LEP,RE1,Public Recreation,189,540.7
+MAITLAND,Maitland Local Environmental Plan 2011,2011-681,LEP,RE2,Private Recreation,14,197.0
+MAITLAND,Maitland Local Environmental Plan 2011,2011-681,LEP,RU1,Primary Production,27,13362.1
+MAITLAND,Maitland Local Environmental Plan 2011,2011-681,LEP,RU2,Rural Landscape,49,14034.5
+MAITLAND,Maitland Local Environmental Plan 2011,2011-681,LEP,SP3,Tourist,1,2.3
+MID-COAST,Gloucester Local Environmental Plan 2010,2010-241,LEP,C3,Environmental Management,25,19847.4
+MID-COAST,Gloucester Local Environmental Plan 2010,2010-241,LEP,R2,Low Density Residential,2,182.2
+MID-COAST,Gloucester Local Environmental Plan 2010,2010-241,LEP,R3,Medium Density Residential,2,6.3
+MID-COAST,Gloucester Local Environmental Plan 2010,2010-241,LEP,R5,Large Lot Residential,5,619.3
+MID-COAST,Gloucester Local Environmental Plan 2010,2010-241,LEP,RE1,Public Recreation,19,58.2
+MID-COAST,Gloucester Local Environmental Plan 2010,2010-241,LEP,RE2,Private Recreation,3,53.5
+MID-COAST,Gloucester Local Environmental Plan 2010,2010-241,LEP,RU1,Primary Production,9,166334.9
+MID-COAST,Gloucester Local Environmental Plan 2010,2010-241,LEP,RU5,Village,2,41.4
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,C3,Environmental Management,149,6572.8
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,C4,Environmental Living,4,1816.0
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,R1,General Residential,1,181.7
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,R2,Low Density Residential,27,1446.8
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,R3,Medium Density Residential,34,148.7
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,R5,Large Lot Residential,36,1560.3
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,RE1,Public Recreation,156,386.0
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,RE2,Private Recreation,12,204.6
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,RU2,Rural Landscape,67,183217.1
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,RU5,Village,35,1057.5
+MID-COAST,Great Lakes Local Environmental Plan 2014,2014-176,LEP,SP3,Tourist,5,16.3
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,C3,Environmental Management,32,5736.0
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,C4,Environmental Living,1,724.7
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,R1,General Residential,27,3593.6
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,R5,Large Lot Residential,35,2860.1
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,RE1,Public Recreation,155,612.5
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,RE2,Private Recreation,32,299.8
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,RU1,Primary Production,97,245532.3
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,RU4,Primary Production Small Lots,10,12803.2
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,RU5,Village,30,233.2
+MID-COAST,Greater Taree Local Environmental Plan 2010,2010-287,LEP,SP3,Tourist,3,36.8
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,C3,Environmental Management,89,85151.0
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,R1,General Residential,15,1016.6
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,R2,Low Density Residential,22,1063.1
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,R3,Medium Density Residential,4,163.7
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,R5,Large Lot Residential,69,28901.0
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,RE1,Public Recreation,46,486.4
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,RE2,Private Recreation,4,75.7
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,RU1,Primary Production,65,622409.3
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,RU4,Primary Production Small Lots,14,14817.0
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,RU5,Village,25,914.0
+MID-WESTERN REGIONAL,Mid-Western Regional Local Environmental Plan 2012,2012-374,LEP,SP3,Tourist,3,12.1
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,C3,Environmental Management,2,155.0
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,C4,Environmental Living,2,9.4
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,R1,General Residential,11,841.3
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,R2,Low Density Residential,2,231.5
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,R5,Large Lot Residential,8,1274.4
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,RE1,Public Recreation,20,191.4
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,RE2,Private Recreation,4,67.4
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,RU1,Primary Production,3,1758796.3
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,RU4,Primary Production Small Lots,3,1438.7
+MOREE PLAINS,Moree Plains Local Environmental Plan 2011,2011-646,LEP,RU5,Village,10,786.8
+MOSMAN,Mosman Local Environmental Plan 2012,2011-647,LEP,C4,Environmental Living,5,215.5
+MOSMAN,Mosman Local Environmental Plan 2012,2011-647,LEP,R2,Low Density Residential,11,159.0
+MOSMAN,Mosman Local Environmental Plan 2012,2011-647,LEP,R3,Medium Density Residential,23,163.2
+MOSMAN,Mosman Local Environmental Plan 2012,2011-647,LEP,RE1,Public Recreation,106,44.9
+MOSMAN,Mosman Local Environmental Plan 2012,2011-647,LEP,RE2,Private Recreation,7,1.7
+MURRAY RIVER,Murray Local Environmental Plan 2011,2011-682,LEP,C3,Environmental Management,6,1686.9
+MURRAY RIVER,Murray Local Environmental Plan 2011,2011-682,LEP,R1,General Residential,6,601.1
+MURRAY RIVER,Murray Local Environmental Plan 2011,2011-682,LEP,R2,Low Density Residential,4,174.1
+MURRAY RIVER,Murray Local Environmental Plan 2011,2011-682,LEP,R5,Large Lot Residential,9,258.7
+MURRAY RIVER,Murray Local Environmental Plan 2011,2011-682,LEP,RE1,Public Recreation,2,46.7
+MURRAY RIVER,Murray Local Environmental Plan 2011,2011-682,LEP,RE2,Private Recreation,5,136.5
+MURRAY RIVER,Murray Local Environmental Plan 2011,2011-682,LEP,RU1,Primary Production,11,362273.5
+MURRAY RIVER,Murray Local Environmental Plan 2011,2011-682,LEP,RU5,Village,7,266.5
+MURRAY RIVER,Murray Local Environmental Plan 2011,2011-682,LEP,SP3,Tourist,6,115.2
+MURRAY RIVER,Wakool Local Environmental Plan 2013,2013-655,LEP,R1,General Residential,5,277.3
+MURRAY RIVER,Wakool Local Environmental Plan 2013,2013-655,LEP,R5,Large Lot Residential,9,217.9
+MURRAY RIVER,Wakool Local Environmental Plan 2013,2013-655,LEP,RE1,Public Recreation,15,71.1
+MURRAY RIVER,Wakool Local Environmental Plan 2013,2013-655,LEP,RE2,Private Recreation,11,259.9
+MURRAY RIVER,Wakool Local Environmental Plan 2013,2013-655,LEP,RU1,Primary Production,15,645955.5
+MURRAY RIVER,Wakool Local Environmental Plan 2013,2013-655,LEP,RU5,Village,7,230.1
+MURRUMBIDGEE,Jerilderie Local Environmental Plan 2012,2012-263,LEP,R5,Large Lot Residential,4,164.8
+MURRUMBIDGEE,Jerilderie Local Environmental Plan 2012,2012-263,LEP,RE1,Public Recreation,6,119.6
+MURRUMBIDGEE,Jerilderie Local Environmental Plan 2012,2012-263,LEP,RE2,Private Recreation,1,1.9
+MURRUMBIDGEE,Jerilderie Local Environmental Plan 2012,2012-263,LEP,RU1,Primary Production,4,334126.4
+MURRUMBIDGEE,Jerilderie Local Environmental Plan 2012,2012-263,LEP,RU5,Village,5,106.0
+MURRUMBIDGEE,Murrumbidgee Local Environmental Plan 2013,2013-471,LEP,C3,Environmental Management,2,30.8
+MURRUMBIDGEE,Murrumbidgee Local Environmental Plan 2013,2013-471,LEP,R5,Large Lot Residential,6,199.5
+MURRUMBIDGEE,Murrumbidgee Local Environmental Plan 2013,2013-471,LEP,RE1,Public Recreation,7,28.2
+MURRUMBIDGEE,Murrumbidgee Local Environmental Plan 2013,2013-471,LEP,RE2,Private Recreation,1,1.7
+MURRUMBIDGEE,Murrumbidgee Local Environmental Plan 2013,2013-471,LEP,RU1,Primary Production,19,321659.1
+MURRUMBIDGEE,Murrumbidgee Local Environmental Plan 2013,2013-471,LEP,RU5,Village,8,306.2
+MUSWELLBROOK,Muswellbrook Local Environmental Plan 2009,2009-129,LEP,C3,Environmental Management,101,50108.3
+MUSWELLBROOK,Muswellbrook Local Environmental Plan 2009,2009-129,LEP,R1,General Residential,6,1009.3
+MUSWELLBROOK,Muswellbrook Local Environmental Plan 2009,2009-129,LEP,R5,Large Lot Residential,9,551.1
+MUSWELLBROOK,Muswellbrook Local Environmental Plan 2009,2009-129,LEP,RE1,Public Recreation,45,525.1
+MUSWELLBROOK,Muswellbrook Local Environmental Plan 2009,2009-129,LEP,RE2,Private Recreation,6,188.5
+MUSWELLBROOK,Muswellbrook Local Environmental Plan 2009,2009-129,LEP,RU1,Primary Production,55,130019.0
+MUSWELLBROOK,Muswellbrook Local Environmental Plan 2009,2009-129,LEP,RU5,Village,4,379.3
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,C3,Environmental Management,177,714.3
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,C4,Environmental Living,3,17.5
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,R1,General Residential,28,867.6
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,R2,Low Density Residential,1,14.8
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,R3,Medium Density Residential,10,133.9
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,R5,Large Lot Residential,59,3483.1
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,RE1,Public Recreation,116,378.1
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,RE2,Private Recreation,15,105.1
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,RU1,Primary Production,67,21289.9
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,RU2,Rural Landscape,101,56262.7
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,RU5,Village,9,210.2
+NAMBUCCA VALLEY,Nambucca Local Environmental Plan 2010,2010-401,LEP,SP3,Tourist,2,10.7
+NARRABRI,Narrabri Local Environmental Plan 2012,2012-636,LEP,C3,Environmental Management,2,76.7
+NARRABRI,Narrabri Local Environmental Plan 2012,2012-636,LEP,R1,General Residential,21,1228.8
+NARRABRI,Narrabri Local Environmental Plan 2012,2012-636,LEP,R5,Large Lot Residential,9,3665.6
+NARRABRI,Narrabri Local Environmental Plan 2012,2012-636,LEP,RE1,Public Recreation,21,407.6
+NARRABRI,Narrabri Local Environmental Plan 2012,2012-636,LEP,RE2,Private Recreation,4,46.1
+NARRABRI,Narrabri Local Environmental Plan 2012,2012-636,LEP,RU1,Primary Production,8,938079.2
+NARRABRI,Narrabri Local Environmental Plan 2012,2012-636,LEP,RU4,Primary Production Small Lots,2,2851.9
+NARRABRI,Narrabri Local Environmental Plan 2012,2012-636,LEP,RU5,Village,5,224.7
+NARRANDERA,Narrandera Local Environmental Plan 2013,2013-357,LEP,C4,Environmental Living,16,211.3
+NARRANDERA,Narrandera Local Environmental Plan 2013,2013-357,LEP,R5,Large Lot Residential,4,496.8
+NARRANDERA,Narrandera Local Environmental Plan 2013,2013-357,LEP,RE1,Public Recreation,2,726.4
+NARRANDERA,Narrandera Local Environmental Plan 2013,2013-357,LEP,RU1,Primary Production,3,317998.6
+NARRANDERA,Narrandera Local Environmental Plan 2013,2013-357,LEP,RU4,Primary Production Small Lots,5,79593.1
+NARRANDERA,Narrandera Local Environmental Plan 2013,2013-357,LEP,RU5,Village,6,1973.3
+NARROMINE,Narromine Local Environmental Plan 2011,2011-648,LEP,C3,Environmental Management,3,7089.7
+NARROMINE,Narromine Local Environmental Plan 2011,2011-648,LEP,R1,General Residential,14,556.8
+NARROMINE,Narromine Local Environmental Plan 2011,2011-648,LEP,R5,Large Lot Residential,14,1228.6
+NARROMINE,Narromine Local Environmental Plan 2011,2011-648,LEP,RE1,Public Recreation,11,28.4
+NARROMINE,Narromine Local Environmental Plan 2011,2011-648,LEP,RE2,Private Recreation,2,74.6
+NARROMINE,Narromine Local Environmental Plan 2011,2011-648,LEP,RU1,Primary Production,18,508920.9
+NARROMINE,Narromine Local Environmental Plan 2011,2011-648,LEP,RU5,Village,2,26.0
+NEWCASTLE,Newcastle Local Environmental Plan 2012,2012-255,LEP,C3,Environmental Management,44,698.5
+NEWCASTLE,Newcastle Local Environmental Plan 2012,2012-255,LEP,C4,Environmental Living,13,1224.1
+NEWCASTLE,Newcastle Local Environmental Plan 2012,2012-255,LEP,R2,Low Density Residential,68,4064.6
+NEWCASTLE,Newcastle Local Environmental Plan 2012,2012-255,LEP,R3,Medium Density Residential,52,716.4
+NEWCASTLE,Newcastle Local Environmental Plan 2012,2012-255,LEP,RE1,Public Recreation,252,935.5
+NEWCASTLE,Newcastle Local Environmental Plan 2012,2012-255,LEP,RE2,Private Recreation,32,207.0
+NEWCASTLE,Newcastle Local Environmental Plan 2012,2012-255,LEP,SP3,Tourist,2,1.3
+NORTH SYDNEY,North Sydney Local Environmental Plan 2013,2013-411,LEP,C4,Environmental Living,5,36.5
+NORTH SYDNEY,North Sydney Local Environmental Plan 2013,2013-411,LEP,R2,Low Density Residential,40,286.5
+NORTH SYDNEY,North Sydney Local Environmental Plan 2013,2013-411,LEP,R3,Medium Density Residential,81,124.3
+NORTH SYDNEY,North Sydney Local Environmental Plan 2013,2013-411,LEP,RE1,Public Recreation,199,99.8
+NORTH SYDNEY,North Sydney Local Environmental Plan 2013,2013-411,LEP,RE2,Private Recreation,6,4.6
+NORTHERN BEACHES,Manly Local Environmental Plan 2013,2013-140,LEP,C3,Environmental Management,35,36.6
+NORTHERN BEACHES,Manly Local Environmental Plan 2013,2013-140,LEP,C4,Environmental Living,13,18.0
+NORTHERN BEACHES,Manly Local Environmental Plan 2013,2013-140,LEP,R1,General Residential,9,292.9
+NORTHERN BEACHES,Manly Local Environmental Plan 2013,2013-140,LEP,R2,Low Density Residential,11,363.7
+NORTHERN BEACHES,Manly Local Environmental Plan 2013,2013-140,LEP,R3,Medium Density Residential,2,21.7
+NORTHERN BEACHES,Manly Local Environmental Plan 2013,2013-140,LEP,RE1,Public Recreation,65,131.2
+NORTHERN BEACHES,Manly Local Environmental Plan 2013,2013-140,LEP,RE2,Private Recreation,8,44.3
+NORTHERN BEACHES,Manly Local Environmental Plan 2013,2013-140,LEP,SP3,Tourist,3,0.6
+NORTHERN BEACHES,Pittwater Local Environmental Plan 2014,2014-320,LEP,C3,Environmental Management,18,83.3
+NORTHERN BEACHES,Pittwater Local Environmental Plan 2014,2014-320,LEP,C4,Environmental Living,44,1059.0
+NORTHERN BEACHES,Pittwater Local Environmental Plan 2014,2014-320,LEP,R2,Low Density Residential,45,697.9
+NORTHERN BEACHES,Pittwater Local Environmental Plan 2014,2014-320,LEP,R3,Medium Density Residential,18,189.5
+NORTHERN BEACHES,Pittwater Local Environmental Plan 2014,2014-320,LEP,R5,Large Lot Residential,2,205.4
+NORTHERN BEACHES,Pittwater Local Environmental Plan 2014,2014-320,LEP,RE1,Public Recreation,190,391.9
+NORTHERN BEACHES,Pittwater Local Environmental Plan 2014,2014-320,LEP,RE2,Private Recreation,6,186.8
+NORTHERN BEACHES,Pittwater Local Environmental Plan 2014,2014-320,LEP,RU2,Rural Landscape,7,719.2
+NORTHERN BEACHES,Pittwater Local Environmental Plan 2014,2014-320,LEP,SP3,Tourist,1,13.0
+NORTHERN BEACHES,Warringah Local Environmental Plan 2011,2011-649,LEP,C3,Environmental Management,12,106.9
+NORTHERN BEACHES,Warringah Local Environmental Plan 2011,2011-649,LEP,C4,Environmental Living,1,7.3
+NORTHERN BEACHES,Warringah Local Environmental Plan 2011,2011-649,LEP,R2,Low Density Residential,35,3187.1
+NORTHERN BEACHES,Warringah Local Environmental Plan 2011,2011-649,LEP,R3,Medium Density Residential,26,205.6
+NORTHERN BEACHES,Warringah Local Environmental Plan 2011,2011-649,LEP,RE1,Public Recreation,389,1643.3
+NORTHERN BEACHES,Warringah Local Environmental Plan 2011,2011-649,LEP,RE2,Private Recreation,10,51.0
+NORTHERN BEACHES,Warringah Local Environmental Plan 2011,2011-649,LEP,RU4,Primary Production Small Lots,3,837.2
+OBERON,Oberon Local Environmental Plan 2013,2013-713,LEP,R1,General Residential,1,361.9
+OBERON,Oberon Local Environmental Plan 2013,2013-713,LEP,R5,Large Lot Residential,11,2672.3
+OBERON,Oberon Local Environmental Plan 2013,2013-713,LEP,RE1,Public Recreation,13,84.2
+OBERON,Oberon Local Environmental Plan 2013,2013-713,LEP,RE2,Private Recreation,1,77.1
+OBERON,Oberon Local Environmental Plan 2013,2013-713,LEP,RU1,Primary Production,18,203513.5
+OBERON,Oberon Local Environmental Plan 2013,2013-713,LEP,RU5,Village,3,98.1
+OBERON,Oberon Local Environmental Plan 2013,2013-713,LEP,RU6,Transition,1,32.0
+OBERON,Oberon Local Environmental Plan 2013,2013-713,LEP,SP3,Tourist,1,2495.1
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,C3,Environmental Management,17,15566.7
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,C4,Environmental Living,3,241.6
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,R1,General Residential,43,1573.5
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,R2,Low Density Residential,37,1023.7
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,R3,Medium Density Residential,2,0.8
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,R5,Large Lot Residential,16,1866.6
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,RE1,Public Recreation,194,618.1
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,RE2,Private Recreation,18,329.9
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,RU1,Primary Production,27,4410.9
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,RU5,Village,4,67.5
+ORANGE,Orange Local Environmental Plan 2011,2012-55,LEP,SP3,Tourist,4,10.2
+PARKES,Parkes Local Environmental Plan 2012,2012-615,LEP,R1,General Residential,13,709.2
+PARKES,Parkes Local Environmental Plan 2012,2012-615,LEP,R5,Large Lot Residential,12,2799.8
+PARKES,Parkes Local Environmental Plan 2012,2012-615,LEP,RE1,Public Recreation,38,208.2
+PARKES,Parkes Local Environmental Plan 2012,2012-615,LEP,RE2,Private Recreation,9,211.1
+PARKES,Parkes Local Environmental Plan 2012,2012-615,LEP,RU1,Primary Production,4,558998.6
+PARKES,Parkes Local Environmental Plan 2012,2012-615,LEP,RU5,Village,10,322.4
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,C3,Environmental Management,27,3274.5
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,C4,Environmental Living,22,1335.0
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,R1,General Residential,11,390.6
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,R2,Low Density Residential,45,4307.6
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,R3,Medium Density Residential,40,633.0
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,R5,Large Lot Residential,5,145.9
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,RE1,Public Recreation,419,1688.1
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,RE2,Private Recreation,18,280.5
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,RU1,Primary Production,7,1225.3
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,RU2,Rural Landscape,14,1701.5
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,RU4,Primary Production Small Lots,32,6420.1
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,RU5,Village,6,160.7
+PENRITH,Penrith Local Environmental Plan 2010,2010-540,LEP,SP3,Tourist,4,95.6
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,C3,Environmental Management,65,547.7
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,C4,Environmental Living,13,83.8
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,R1,General Residential,50,3745.2
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,R2,Low Density Residential,8,162.4
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,R3,Medium Density Residential,19,96.3
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,R5,Large Lot Residential,44,2919.5
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,RE1,Public Recreation,214,505.5
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,RE2,Private Recreation,18,280.0
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,RU1,Primary Production,112,62351.9
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,RU2,Rural Landscape,12,118314.5
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,RU5,Village,8,100.3
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,RU6,Transition,5,16.8
+PORT MACQUARIE-HASTINGS,Port Macquarie-Hastings Local Environmental Plan 2011,2011-84,LEP,SP3,Tourist,7,79.5
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,C3,Environmental Management,41,4143.6
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,C4,Environmental Living,6,115.2
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,R1,General Residential,11,409.4
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,R2,Low Density Residential,54,2534.6
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,R3,Medium Density Residential,12,186.4
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,R5,Large Lot Residential,15,1918.5
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,RE1,Public Recreation,203,904.1
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,RE2,Private Recreation,29,387.5
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,RU1,Primary Production,8,11529.8
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,RU2,Rural Landscape,80,21367.9
+PORT STEPHENS,Port Stephens Local Environmental Plan 2013,2013-755,LEP,RU5,Village,1,78.8
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,C3,Environmental Management,17,22412.9
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,C4,Environmental Living,31,26409.3
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,R1,General Residential,9,610.0
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,R2,Low Density Residential,29,1426.8
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,R3,Medium Density Residential,61,183.6
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,R5,Large Lot Residential,6,205.3
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,RE1,Public Recreation,191,736.3
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,RE2,Private Recreation,14,146.1
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,RU1,Primary Production,37,356539.2
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,RU2,Rural Landscape,12,2014.6
+QUEANBEYAN-PALERANG REGIONAL,Queanbeyan-Palerang Regional Local Environmental Plan 2022,2022-600,LEP,RU5,Village,7,424.3
+RANDWICK,Randwick Local Environmental Plan 2012,2013-36,LEP,R1,General Residential,5,78.6
+RANDWICK,Randwick Local Environmental Plan 2012,2013-36,LEP,R2,Low Density Residential,21,1141.7
+RANDWICK,Randwick Local Environmental Plan 2012,2013-36,LEP,R3,Medium Density Residential,53,574.4
+RANDWICK,Randwick Local Environmental Plan 2012,2013-36,LEP,RE1,Public Recreation,150,769.8
+RANDWICK,Randwick Local Environmental Plan 2012,2013-36,LEP,RE2,Private Recreation,8,155.5
+RANDWICK,Randwick Local Environmental Plan 2012,2013-36,LEP,RU4,Primary Production Small Lots,2,11.9
+RICHMOND VALLEY,Richmond Valley Local Environmental Plan 2012,2012-98,LEP,C3,Environmental Management,21,682.1
+RICHMOND VALLEY,Richmond Valley Local Environmental Plan 2012,2012-98,LEP,R1,General Residential,4,785.8
+RICHMOND VALLEY,Richmond Valley Local Environmental Plan 2012,2012-98,LEP,R5,Large Lot Residential,11,873.3
+RICHMOND VALLEY,Richmond Valley Local Environmental Plan 2012,2012-98,LEP,RE1,Public Recreation,46,292.4
+RICHMOND VALLEY,Richmond Valley Local Environmental Plan 2012,2012-98,LEP,RE2,Private Recreation,6,192.7
+RICHMOND VALLEY,Richmond Valley Local Environmental Plan 2012,2012-98,LEP,RU1,Primary Production,39,209651.6
+RICHMOND VALLEY,Richmond Valley Local Environmental Plan 2012,2012-98,LEP,RU5,Village,18,353.0
+RYDE,Ryde Local Environmental Plan 2014,2014-608,LEP,R1,General Residential,2,10.9
+RYDE,Ryde Local Environmental Plan 2014,2014-608,LEP,R2,Low Density Residential,21,2084.5
+RYDE,Ryde Local Environmental Plan 2014,2014-608,LEP,R3,Medium Density Residential,12,18.1
+RYDE,Ryde Local Environmental Plan 2014,2014-608,LEP,RE1,Public Recreation,185,262.1
+RYDE,Ryde Local Environmental Plan 2014,2014-608,LEP,RE2,Private Recreation,9,74.9
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,C3,Environmental Management,30,3865.7
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,C4,Environmental Living,11,92.8
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,R2,Low Density Residential,32,2045.3
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,R3,Medium Density Residential,14,248.5
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,R5,Large Lot Residential,9,37.8
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,RE1,Public Recreation,260,706.8
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,RE2,Private Recreation,10,222.4
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,RU1,Primary Production,13,2149.7
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,RU2,Rural Landscape,11,1644.8
+SHELLHARBOUR,Shellharbour Local Environmental Plan 2013,2013-141,LEP,RU6,Transition,6,29.1
+SHOALHAVEN,Shoalhaven Local Environmental Plan (Jerberra Estate) 2014,2014-51,LEP,C3,Environmental Management,1,27.9
+SHOALHAVEN,Shoalhaven Local Environmental Plan (Jerberra Estate) 2014,2014-51,LEP,C4,Environmental Living,2,32.5
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,C3,Environmental Management,169,24291.0
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,C4,Environmental Living,10,578.0
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,R1,General Residential,117,1510.4
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,R2,Low Density Residential,141,4040.7
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,R3,Medium Density Residential,94,238.4
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,R5,Large Lot Residential,61,2994.7
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,RE1,Public Recreation,626,2590.1
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,RE2,Private Recreation,24,246.7
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,RU1,Primary Production,94,32502.7
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,RU2,Rural Landscape,247,54578.7
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,RU4,Primary Production Small Lots,8,2237.6
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,RU5,Village,32,552.8
+SHOALHAVEN,Shoalhaven Local Environmental Plan 2014,2014-179,LEP,SP3,Tourist,52,193.2
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,C3,Environmental Management,21,1310.1
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,C4,Environmental Living,14,2087.7
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,R1,General Residential,11,1234.7
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,R2,Low Density Residential,10,50.4
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,R5,Large Lot Residential,14,852.9
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,RE1,Public Recreation,63,263.0
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,RE2,Private Recreation,8,52.3
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,RU1,Primary Production,20,183614.1
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,RU2,Rural Landscape,19,57228.2
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,RU4,Primary Production Small Lots,4,18215.5
+SINGLETON,Singleton Local Environmental Plan 2013,2013-524,LEP,RU5,Village,2,20.3
+SNOWY MONARO REGIONAL,Bombala Local Environmental Plan 2012,2012-302,LEP,R1,General Residential,3,208.8
+SNOWY MONARO REGIONAL,Bombala Local Environmental Plan 2012,2012-302,LEP,R5,Large Lot Residential,3,832.5
+SNOWY MONARO REGIONAL,Bombala Local Environmental Plan 2012,2012-302,LEP,RE1,Public Recreation,9,209.3
+SNOWY MONARO REGIONAL,Bombala Local Environmental Plan 2012,2012-302,LEP,RU1,Primary Production,15,253444.3
+SNOWY MONARO REGIONAL,Bombala Local Environmental Plan 2012,2012-302,LEP,RU5,Village,4,393.4
+SNOWY MONARO REGIONAL,Bombala Local Environmental Plan 2012,2012-302,LEP,SP3,Tourist,2,12.8
+SNOWY MONARO REGIONAL,Cooma-Monaro Local Environmental Plan 2013,2013-614,LEP,C3,Environmental Management,1,12992.3
+SNOWY MONARO REGIONAL,Cooma-Monaro Local Environmental Plan 2013,2013-614,LEP,C4,Environmental Living,8,2091.6
+SNOWY MONARO REGIONAL,Cooma-Monaro Local Environmental Plan 2013,2013-614,LEP,R1,General Residential,9,68.2
+SNOWY MONARO REGIONAL,Cooma-Monaro Local Environmental Plan 2013,2013-614,LEP,R2,Low Density Residential,9,638.7
+SNOWY MONARO REGIONAL,Cooma-Monaro Local Environmental Plan 2013,2013-614,LEP,R5,Large Lot Residential,23,8847.0
+SNOWY MONARO REGIONAL,Cooma-Monaro Local Environmental Plan 2013,2013-614,LEP,RE1,Public Recreation,63,369.9
+SNOWY MONARO REGIONAL,Cooma-Monaro Local Environmental Plan 2013,2013-614,LEP,RE2,Private Recreation,5,51.1
+SNOWY MONARO REGIONAL,Cooma-Monaro Local Environmental Plan 2013,2013-614,LEP,RU1,Primary Production,20,389932.3
+SNOWY MONARO REGIONAL,Cooma-Monaro Local Environmental Plan 2013,2013-614,LEP,RU5,Village,10,329.0
+SNOWY MONARO REGIONAL,Snowy River Local Environmental Plan 2013,2013-700,LEP,C3,Environmental Management,11,8286.9
+SNOWY MONARO REGIONAL,Snowy River Local Environmental Plan 2013,2013-700,LEP,R1,General Residential,7,275.5
+SNOWY MONARO REGIONAL,Snowy River Local Environmental Plan 2013,2013-700,LEP,R2,Low Density Residential,2,39.0
+SNOWY MONARO REGIONAL,Snowy River Local Environmental Plan 2013,2013-700,LEP,R5,Large Lot Residential,9,23278.0
+SNOWY MONARO REGIONAL,Snowy River Local Environmental Plan 2013,2013-700,LEP,RE1,Public Recreation,19,74.0
+SNOWY MONARO REGIONAL,Snowy River Local Environmental Plan 2013,2013-700,LEP,RE2,Private Recreation,4,62.3
+SNOWY MONARO REGIONAL,Snowy River Local Environmental Plan 2013,2013-700,LEP,RU1,Primary Production,8,323093.6
+SNOWY MONARO REGIONAL,Snowy River Local Environmental Plan 2013,2013-700,LEP,RU5,Village,10,610.8
+SNOWY MONARO REGIONAL,Snowy River Local Environmental Plan 2013,2013-700,LEP,SP3,Tourist,7,450.0
+SNOWY VALLEYS,Tumbarumba Local Environmental Plan 2010,2010-317,LEP,C3,Environmental Management,45,23365.1
+SNOWY VALLEYS,Tumbarumba Local Environmental Plan 2010,2010-317,LEP,R1,General Residential,2,244.5
+SNOWY VALLEYS,Tumbarumba Local Environmental Plan 2010,2010-317,LEP,R3,Medium Density Residential,1,9.6
+SNOWY VALLEYS,Tumbarumba Local Environmental Plan 2010,2010-317,LEP,R5,Large Lot Residential,2,173.0
+SNOWY VALLEYS,Tumbarumba Local Environmental Plan 2010,2010-317,LEP,RE1,Public Recreation,8,95.3
+SNOWY VALLEYS,Tumbarumba Local Environmental Plan 2010,2010-317,LEP,RE2,Private Recreation,1,1.7
+SNOWY VALLEYS,Tumbarumba Local Environmental Plan 2010,2010-317,LEP,RU1,Primary Production,8,135634.8
+SNOWY VALLEYS,Tumbarumba Local Environmental Plan 2010,2010-317,LEP,RU4,Primary Production Small Lots,11,399.2
+SNOWY VALLEYS,Tumbarumba Local Environmental Plan 2010,2010-317,LEP,RU5,Village,3,143.4
+SNOWY VALLEYS,Tumut Local Environmental Plan 2012,2012-637,LEP,R2,Low Density Residential,3,296.0
+SNOWY VALLEYS,Tumut Local Environmental Plan 2012,2012-637,LEP,R3,Medium Density Residential,14,303.5
+SNOWY VALLEYS,Tumut Local Environmental Plan 2012,2012-637,LEP,R5,Large Lot Residential,9,833.4
+SNOWY VALLEYS,Tumut Local Environmental Plan 2012,2012-637,LEP,RE1,Public Recreation,25,308.8
+SNOWY VALLEYS,Tumut Local Environmental Plan 2012,2012-637,LEP,RE2,Private Recreation,1,3.7
+SNOWY VALLEYS,Tumut Local Environmental Plan 2012,2012-637,LEP,RU1,Primary Production,26,169314.1
+SNOWY VALLEYS,Tumut Local Environmental Plan 2012,2012-637,LEP,RU4,Primary Production Small Lots,1,130.4
+SNOWY VALLEYS,Tumut Local Environmental Plan 2012,2012-637,LEP,RU5,Village,5,371.9
+STRATHFIELD,Strathfield Local Environmental Plan 2012,2013-115,LEP,R2,Low Density Residential,9,551.5
+STRATHFIELD,Strathfield Local Environmental Plan 2012,2013-115,LEP,R3,Medium Density Residential,29,116.3
+STRATHFIELD,Strathfield Local Environmental Plan 2012,2013-115,LEP,RE1,Public Recreation,54,101.3
+STRATHFIELD,Strathfield Local Environmental Plan 2012,2013-115,LEP,RE2,Private Recreation,3,25.1
+SUTHERLAND SHIRE,Sutherland Shire Local Environmental Plan 2006,2006-669,LEP,R2,Low Density Residential,6,22.6
+SUTHERLAND SHIRE,Sutherland Shire Local Environmental Plan 2015,2015-319,LEP,C3,Environmental Management,31,862.4
+SUTHERLAND SHIRE,Sutherland Shire Local Environmental Plan 2015,2015-319,LEP,C4,Environmental Living,70,2158.7
+SUTHERLAND SHIRE,Sutherland Shire Local Environmental Plan 2015,2015-319,LEP,R2,Low Density Residential,46,2381.5
+SUTHERLAND SHIRE,Sutherland Shire Local Environmental Plan 2015,2015-319,LEP,R3,Medium Density Residential,41,244.8
+SUTHERLAND SHIRE,Sutherland Shire Local Environmental Plan 2015,2015-319,LEP,RE1,Public Recreation,565,902.3
+SUTHERLAND SHIRE,Sutherland Shire Local Environmental Plan 2015,2015-319,LEP,RE2,Private Recreation,24,65.5
+SUTHERLAND SHIRE,Sutherland Shire Local Environmental Plan 2015,2015-319,LEP,SP3,Tourist,1,1.3
+SYDNEY,Sydney Local Environmental Plan (Glebe Affordable Housing Project) 2011,2011-335,LEP,R1,General Residential,1,1.5
+SYDNEY,Sydney Local Environmental Plan 2012,2012-628,LEP,R1,General Residential,69,595.6
+SYDNEY,Sydney Local Environmental Plan 2012,2012-628,LEP,R2,Low Density Residential,3,71.4
+SYDNEY,Sydney Local Environmental Plan 2012,2012-628,LEP,RE1,Public Recreation,296,362.3
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,C3,Environmental Management,27,7572.6
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,R1,General Residential,18,3231.0
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,R2,Low Density Residential,6,1136.1
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,R5,Large Lot Residential,18,9617.4
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,RE1,Public Recreation,141,929.9
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,RE2,Private Recreation,19,183.1
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,RU1,Primary Production,8,881947.2
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,RU4,Primary Production Small Lots,18,38692.3
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,RU5,Village,11,961.7
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,RU6,Transition,1,213.4
+TAMWORTH REGIONAL,Tamworth Regional Local Environmental Plan 2010,2011-27,LEP,SP3,Tourist,3,187.9
+TEMORA,Temora Local Environmental Plan 2010,2010-243,LEP,R1,General Residential,3,380.4
+TEMORA,Temora Local Environmental Plan 2010,2010-243,LEP,R5,Large Lot Residential,5,526.6
+TEMORA,Temora Local Environmental Plan 2010,2010-243,LEP,RE1,Public Recreation,16,44.1
+TEMORA,Temora Local Environmental Plan 2010,2010-243,LEP,RE2,Private Recreation,5,93.1
+TEMORA,Temora Local Environmental Plan 2010,2010-243,LEP,RU1,Primary Production,3,270892.0
+TEMORA,Temora Local Environmental Plan 2010,2010-243,LEP,RU5,Village,4,160.8
+TENTERFIELD,Tenterfield Local Environmental Plan 2013,2013-152,LEP,RU1,Primary Production,11,633435.0
+TENTERFIELD,Tenterfield Local Environmental Plan 2013,2013-152,LEP,RU5,Village,16,1279.9
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,C3,Environmental Management,1,3.7
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,C4,Environmental Living,34,403.7
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,R1,General Residential,18,63.3
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,R2,Low Density Residential,26,3450.2
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,R3,Medium Density Residential,48,1109.2
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,RE1,Public Recreation,333,960.5
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,RE2,Private Recreation,8,319.6
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,RU1,Primary Production,1,1138.7
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,RU2,Rural Landscape,3,18170.0
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,RU5,Village,6,5.3
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,RU6,Transition,4,8168.1
+THE HILLS SHIRE,The Hills Local Environmental Plan 2019,2019-596,LEP,SP3,Tourist,1,6.9
+TWEED,Tweed City Centre Local Environmental Plan 2012,2013-14,LEP,R2,Low Density Residential,2,23.5
+TWEED,Tweed City Centre Local Environmental Plan 2012,2013-14,LEP,R3,Medium Density Residential,4,80.0
+TWEED,Tweed City Centre Local Environmental Plan 2012,2013-14,LEP,RE1,Public Recreation,14,31.5
+TWEED,Tweed City Centre Local Environmental Plan 2012,2013-14,LEP,RE2,Private Recreation,3,3.6
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,C3,Environmental Management,3,13.4
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,R1,General Residential,71,1022.3
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,R2,Low Density Residential,54,2259.1
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,R3,Medium Density Residential,37,235.8
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,R5,Large Lot Residential,27,1414.6
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,RE1,Public Recreation,431,655.3
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,RE2,Private Recreation,57,595.8
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,RU1,Primary Production,44,12994.2
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,RU2,Rural Landscape,122,69942.9
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,RU5,Village,31,495.6
+TWEED,Tweed Local Environmental Plan 2014,2014-177,LEP,SP3,Tourist,2,31.5
+UPPER HUNTER,Upper Hunter Local Environmental Plan 2013,2013-756,LEP,C3,Environmental Management,27,12865.3
+UPPER HUNTER,Upper Hunter Local Environmental Plan 2013,2013-756,LEP,R1,General Residential,15,1248.1
+UPPER HUNTER,Upper Hunter Local Environmental Plan 2013,2013-756,LEP,R5,Large Lot Residential,17,2024.7
+UPPER HUNTER,Upper Hunter Local Environmental Plan 2013,2013-756,LEP,RE1,Public Recreation,29,810.4
+UPPER HUNTER,Upper Hunter Local Environmental Plan 2013,2013-756,LEP,RE2,Private Recreation,13,153.3
+UPPER HUNTER,Upper Hunter Local Environmental Plan 2013,2013-756,LEP,RU1,Primary Production,27,642011.8
+UPPER HUNTER,Upper Hunter Local Environmental Plan 2013,2013-756,LEP,RU4,Primary Production Small Lots,13,68058.9
+UPPER HUNTER,Upper Hunter Local Environmental Plan 2013,2013-756,LEP,RU5,Village,8,335.4
+UPPER LACHLAN SHIRE,Upper Lachlan Local Environmental Plan 2010,2010-368,LEP,C3,Environmental Management,14,17791.0
+UPPER LACHLAN SHIRE,Upper Lachlan Local Environmental Plan 2010,2010-368,LEP,R2,Low Density Residential,5,450.5
+UPPER LACHLAN SHIRE,Upper Lachlan Local Environmental Plan 2010,2010-368,LEP,R5,Large Lot Residential,7,642.0
+UPPER LACHLAN SHIRE,Upper Lachlan Local Environmental Plan 2010,2010-368,LEP,RE1,Public Recreation,23,772.5
+UPPER LACHLAN SHIRE,Upper Lachlan Local Environmental Plan 2010,2010-368,LEP,RU1,Primary Production,8,71686.6
+UPPER LACHLAN SHIRE,Upper Lachlan Local Environmental Plan 2010,2010-368,LEP,RU2,Rural Landscape,28,567267.1
+UPPER LACHLAN SHIRE,Upper Lachlan Local Environmental Plan 2010,2010-368,LEP,RU4,Primary Production Small Lots,3,1375.9
+UPPER LACHLAN SHIRE,Upper Lachlan Local Environmental Plan 2010,2010-368,LEP,RU5,Village,14,706.7
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,C3,Environmental Management,2,141.2
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,C4,Environmental Living,4,544.0
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,R1,General Residential,2,346.5
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,R2,Low Density Residential,4,107.9
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,R5,Large Lot Residential,5,3180.4
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,RE1,Public Recreation,11,45.5
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,RE2,Private Recreation,3,44.4
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,RU1,Primary Production,3,156562.3
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,RU2,Rural Landscape,2,159912.0
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,RU4,Primary Production Small Lots,1,79.4
+URALLA,Uralla Local Environmental Plan 2012,2012-119,LEP,RU5,Village,2,96.5
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,C4,Environmental Living,6,35.5
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,R1,General Residential,38,2869.3
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,R3,Medium Density Residential,40,211.5
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,R5,Large Lot Residential,16,2695.0
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,RE1,Public Recreation,176,1707.8
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,RE2,Private Recreation,9,141.0
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,RU1,Primary Production,46,435290.7
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,RU2,Rural Landscape,2,9187.5
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,RU4,Primary Production Small Lots,5,907.0
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,RU5,Village,16,530.2
+WAGGA WAGGA,Wagga Wagga Local Environmental Plan 2010,2010-378,LEP,RU6,Transition,5,254.4
+WALCHA,Walcha Local Environmental Plan 2012,2012-525,LEP,C4,Environmental Living,2,78.7
+WALCHA,Walcha Local Environmental Plan 2012,2012-525,LEP,R1,General Residential,2,275.8
+WALCHA,Walcha Local Environmental Plan 2012,2012-525,LEP,R5,Large Lot Residential,3,539.8
+WALCHA,Walcha Local Environmental Plan 2012,2012-525,LEP,RE1,Public Recreation,6,29.5
+WALCHA,Walcha Local Environmental Plan 2012,2012-525,LEP,RU1,Primary Production,4,541030.2
+WALCHA,Walcha Local Environmental Plan 2012,2012-525,LEP,RU4,Primary Production Small Lots,2,1129.0
+WALCHA,Walcha Local Environmental Plan 2012,2012-525,LEP,RU5,Village,4,93.5
+WALGETT,Walgett Local Environmental Plan 2013,2013-373,LEP,C4,Environmental Living,3,17.8
+WALGETT,Walgett Local Environmental Plan 2013,2013-373,LEP,R1,General Residential,3,348.5
+WALGETT,Walgett Local Environmental Plan 2013,2013-373,LEP,R5,Large Lot Residential,1,21.8
+WALGETT,Walgett Local Environmental Plan 2013,2013-373,LEP,RE1,Public Recreation,7,284.8
+WALGETT,Walgett Local Environmental Plan 2013,2013-373,LEP,RU1,Primary Production,2,2160183.8
+WALGETT,Walgett Local Environmental Plan 2013,2013-373,LEP,RU5,Village,5,295.0
+WALGETT,Walgett Local Environmental Plan 2013,2013-373,LEP,SP3,Tourist,1,46.0
+WARREN,Warren Local Environmental Plan 2012,2012-678,LEP,R1,General Residential,1,144.2
+WARREN,Warren Local Environmental Plan 2012,2012-678,LEP,R5,Large Lot Residential,4,3829.2
+WARREN,Warren Local Environmental Plan 2012,2012-678,LEP,RE1,Public Recreation,11,63.3
+WARREN,Warren Local Environmental Plan 2012,2012-678,LEP,RE2,Private Recreation,5,314.6
+WARREN,Warren Local Environmental Plan 2012,2012-678,LEP,RU1,Primary Production,7,994990.1
+WARREN,Warren Local Environmental Plan 2012,2012-678,LEP,RU5,Village,2,97.4
+WARREN,Warren Local Environmental Plan 2012,2012-678,LEP,RU6,Transition,6,56776.3
+WARRUMBUNGLE,Warrumbungle Local Environmental Plan 2013,2013-670,LEP,R1,General Residential,7,1264.4
+WARRUMBUNGLE,Warrumbungle Local Environmental Plan 2013,2013-670,LEP,R5,Large Lot Residential,14,3453.2
+WARRUMBUNGLE,Warrumbungle Local Environmental Plan 2013,2013-670,LEP,RE1,Public Recreation,25,154.7
+WARRUMBUNGLE,Warrumbungle Local Environmental Plan 2013,2013-670,LEP,RE2,Private Recreation,11,240.6
+WARRUMBUNGLE,Warrumbungle Local Environmental Plan 2013,2013-670,LEP,RU1,Primary Production,10,1045115.8
+WARRUMBUNGLE,Warrumbungle Local Environmental Plan 2013,2013-670,LEP,RU5,Village,20,1210.5
+WAVERLEY,Waverley Local Environmental Plan 2012,2012-540,LEP,R2,Low Density Residential,15,375.3
+WAVERLEY,Waverley Local Environmental Plan 2012,2012-540,LEP,R3,Medium Density Residential,14,273.7
+WAVERLEY,Waverley Local Environmental Plan 2012,2012-540,LEP,RE1,Public Recreation,50,109.5
+WAVERLEY,Waverley Local Environmental Plan 2012,2012-540,LEP,RE2,Private Recreation,3,1.6
+WEDDIN,Weddin Local Environmental Plan 2011,2011-622,LEP,C3,Environmental Management,1,45.9
+WEDDIN,Weddin Local Environmental Plan 2011,2011-622,LEP,R1,General Residential,9,401.7
+WEDDIN,Weddin Local Environmental Plan 2011,2011-622,LEP,R5,Large Lot Residential,8,1425.1
+WEDDIN,Weddin Local Environmental Plan 2011,2011-622,LEP,RE1,Public Recreation,5,30.0
+WEDDIN,Weddin Local Environmental Plan 2011,2011-622,LEP,RE2,Private Recreation,5,109.5
+WEDDIN,Weddin Local Environmental Plan 2011,2011-622,LEP,RU1,Primary Production,7,314586.1
+WEDDIN,Weddin Local Environmental Plan 2011,2011-622,LEP,RU5,Village,10,143.3
+WENTWORTH,Wentworth Local Environmental Plan 2011,2011-684,LEP,C3,Environmental Management,3,1604.1
+WENTWORTH,Wentworth Local Environmental Plan 2011,2011-684,LEP,C4,Environmental Living,2,493.6
+WENTWORTH,Wentworth Local Environmental Plan 2011,2011-684,LEP,R5,Large Lot Residential,13,521.8
+WENTWORTH,Wentworth Local Environmental Plan 2011,2011-684,LEP,RE1,Public Recreation,19,154.2
+WENTWORTH,Wentworth Local Environmental Plan 2011,2011-684,LEP,RE2,Private Recreation,5,214.0
+WENTWORTH,Wentworth Local Environmental Plan 2011,2011-684,LEP,RU1,Primary Production,48,2311761.2
+WENTWORTH,Wentworth Local Environmental Plan 2011,2011-684,LEP,RU4,Primary Production Small Lots,18,9111.0
+WENTWORTH,Wentworth Local Environmental Plan 2011,2011-684,LEP,RU5,Village,19,832.0
+WENTWORTH,Wentworth Local Environmental Plan 2011,2011-684,LEP,SP3,Tourist,1,0.5
+WILLOUGHBY,Willoughby Local Environmental Plan 2012,2012-679,LEP,C4,Environmental Living,25,315.2
+WILLOUGHBY,Willoughby Local Environmental Plan 2012,2012-679,LEP,R2,Low Density Residential,27,909.8
+WILLOUGHBY,Willoughby Local Environmental Plan 2012,2012-679,LEP,R3,Medium Density Residential,41,126.2
+WILLOUGHBY,Willoughby Local Environmental Plan 2012,2012-679,LEP,RE1,Public Recreation,201,159.6
+WILLOUGHBY,Willoughby Local Environmental Plan 2012,2012-679,LEP,RE2,Private Recreation,7,28.0
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,C3,Environmental Management,108,98507.4
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,C4,Environmental Living,9,183.4
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,R2,Low Density Residential,62,3007.4
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,R3,Medium Density Residential,30,304.9
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,R5,Large Lot Residential,55,2096.8
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,RE1,Public Recreation,203,548.9
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,RE2,Private Recreation,19,159.2
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,RU1,Primary Production,1,8338.4
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,RU2,Rural Landscape,33,23745.8
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,RU4,Primary Production Small Lots,31,4963.6
+WINGECARRIBEE,Wingecarribee Local Environmental Plan 2010,2010-245,LEP,SP3,Tourist,9,735.4
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,C3,Environmental Management,51,6518.1
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,C4,Environmental Living,9,5434.6
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,R2,Low Density Residential,55,1986.0
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,R3,Medium Density Residential,21,75.0
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,R5,Large Lot Residential,26,911.7
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,RE1,Public Recreation,116,338.9
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,RE2,Private Recreation,15,212.0
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,RU1,Primary Production,30,17615.0
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,RU2,Rural Landscape,64,31066.3
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,RU4,Primary Production Small Lots,27,2152.3
+WOLLONDILLY,Wollondilly Local Environmental Plan 2011,2011-85,LEP,RU5,Village,8,6.4
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,C3,Environmental Management,124,3813.7
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,C4,Environmental Living,98,739.5
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,R1,General Residential,11,130.8
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,R2,Low Density Residential,151,6746.4
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,R3,Medium Density Residential,38,351.1
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,R5,Large Lot Residential,5,48.4
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,RE1,Public Recreation,435,1546.8
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,RE2,Private Recreation,44,619.1
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,RU1,Primary Production,13,228.0
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,RU2,Rural Landscape,49,1458.4
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,RU4,Primary Production Small Lots,2,37.4
+WOLLONGONG,Wollongong Local Environmental Plan 2009,2010-76,LEP,SP3,Tourist,28,111.1
+WOOLLAHRA,Woollahra Local Environmental Plan 2014,2015-20,LEP,R2,Low Density Residential,17,548.5
+WOOLLAHRA,Woollahra Local Environmental Plan 2014,2015-20,LEP,R3,Medium Density Residential,34,309.8
+WOOLLAHRA,Woollahra Local Environmental Plan 2014,2015-20,LEP,RE1,Public Recreation,69,118.7
+WOOLLAHRA,Woollahra Local Environmental Plan 2014,2015-20,LEP,RE2,Private Recreation,6,65.5
+WOOLLAHRA,Woollahra Local Environmental Plan 2014,2015-20,LEP,SP3,Tourist,1,0.8
+YASS VALLEY,Yass Valley Local Environmental Plan (Parkwood) 2020,2020-422,LEP,C3,Environmental Management,1,22.4
+YASS VALLEY,Yass Valley Local Environmental Plan (Parkwood) 2020,2020-422,LEP,R1,General Residential,1,370.1
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,C3,Environmental Management,23,8054.2
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,C4,Environmental Living,14,3449.6
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,R1,General Residential,5,663.9
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,R2,Low Density Residential,8,290.5
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,R3,Medium Density Residential,3,3.6
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,R5,Large Lot Residential,29,7363.0
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,RE1,Public Recreation,52,737.2
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,RE2,Private Recreation,5,99.8
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,RU1,Primary Production,35,332745.0
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,RU2,Rural Landscape,4,392.6
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,RU4,Primary Production Small Lots,8,2839.2
+YASS VALLEY,Yass Valley Local Environmental Plan 2013,2013-391,LEP,RU5,Village,14,448.8
