@@ -49,9 +49,13 @@ def fetch(url: str, timeout: int = 60) -> tuple[int, dict, bytes, str]:
         return 0, {}, b"", f"{type(e).__name__}: {e}"
 
 
-def context_matches(text: str, pattern: str, limit: int = 40, pad: int = 160) -> list[str]:
-    out = []
+def context_matches(text: str, pattern: str, limit: int = 250, pad: int = 90) -> list[str]:
+    """Regex hits with a little context, one per distinct matched string."""
+    out, seen = [], set()
     for m in re.finditer(pattern, text, flags=re.I | re.S):
+        if m.group(0) in seen:
+            continue
+        seen.add(m.group(0))
         a, b = max(0, m.start() - pad), min(len(text), m.end() + pad)
         out.append(text[a:b].replace("\n", " "))
         if len(out) >= limit:
