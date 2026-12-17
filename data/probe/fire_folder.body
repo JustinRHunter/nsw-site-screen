@@ -1,0 +1,1 @@
+{"currentVersion":10.91,"folders":[],"services":[{"name":"Fire/BFPL","type":"MapServer"},{"name":"Fire/FESM","type":"MapServer"},{"name":"Fire/NPWS_Fire_History","type":"MapServer"},{"name":"Fire/NSW_Debris_flow_probability","type":"MapServer"}]}

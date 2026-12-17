@@ -1,198 +1,123 @@
 {
- "viewer_js_api": {
-  "url": "https://www.planningportal.nsw.gov.au/spatialviewer/main.ad0eebed37af9dc3fc79.js",
+ "viewer_app_config": {
+  "url": "https://www.planningportal.nsw.gov.au/spatialviewer/assets/app.config.json",
   "status": 200,
   "error": "",
-  "content_type": "application/javascript",
-  "bytes_read": 1513576,
-  "seconds": 2.51,
-  "matches": 2
+  "content_type": "application/json",
+  "bytes_read": 7307,
+  "seconds": 0.87
  },
- "viewer_js_landuse": {
-  "url": "https://www.planningportal.nsw.gov.au/spatialviewer/main.ad0eebed37af9dc3fc79.js",
-  "status": 200,
-  "error": "",
-  "content_type": "application/javascript",
-  "bytes_read": 1513576,
-  "seconds": 1.93,
-  "matches": 0
- },
- "viewer_js_hosts": {
-  "url": "https://www.planningportal.nsw.gov.au/spatialviewer/main.ad0eebed37af9dc3fc79.js",
-  "status": 200,
-  "error": "",
-  "content_type": "application/javascript",
-  "bytes_read": 1513576,
-  "seconds": 2.31,
-  "matches": 19
- },
- "viewer_js_json": {
-  "url": "https://www.planningportal.nsw.gov.au/spatialviewer/main.ad0eebed37af9dc3fc79.js",
-  "status": 200,
-  "error": "",
-  "content_type": "application/javascript",
-  "bytes_read": 1513576,
-  "seconds": 2.1,
-  "matches": 5
- },
- "viewer_config": {
-  "url": "https://www.planningportal.nsw.gov.au/spatialviewer/assets/config.json",
-  "status": 404,
-  "error": "HTTPError 404",
-  "content_type": "text/html",
-  "bytes_read": 321,
-  "seconds": 0.72
- },
- "zoning_layer_meta": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2?f=json",
+ "zoning_geom_sample": {
+  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2/query?where=SYM_CODE%3D%27SP3%27+AND+LGA_NAME%3D%27WINGECARRIBEE%27&outFields=OBJECTID%2CLGA_NAME%2CSYM_CODE&returnGeometry=true&outSR=4326&maxAllowableOffset=0.0001&geometryPrecision=5&resultRecordCount=3&f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 98897,
-  "seconds": 2.22
+  "bytes_read": 1883,
+  "seconds": 0.95
  },
- "zoning_counts": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2/query?where=1%3D1&groupByFieldsForStatistics=LGA_NAME%2CEPI_NAME%2CPCO_REF_KEY%2CEPI_TYPE%2CSYM_CODE%2CLAY_CLASS&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json",
+ "zoning_ids_count": {
+  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2/query?where=SYM_CODE+IN+%28%27SP3%27%2C%27RE2%27%2C%27RE1%27%2C%27RU5%27%2C%27R1%27%2C%27R2%27%2C%27R3%27%2C%27RU1%27%2C%27RU2%27%29&returnCountOnly=true&f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 497915,
-  "seconds": 4.13
+  "bytes_read": 15,
+  "seconds": 0.78
  },
- "zoning_area_try": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2/query?where=LGA_NAME%3D%27WINGECARRIBEE%27&groupByFieldsForStatistics=SYM_CODE&outStatistics=%5B%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22Shape.STArea%28%29%22%2C+%22outStatisticFieldName%22%3A+%22a%22%7D%5D&f=json",
+ "lot_count_all": {
+  "url": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=1%3D1&returnCountOnly=true&f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 77,
-  "seconds": 0.77
+  "bytes_read": 17,
+  "seconds": 0.37
  },
- "lot_layer_meta": {
+ "lot_count_1ha": {
+  "url": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=Shape__Area+%3E+14000&returnCountOnly=true&f=json",
+  "status": 200,
+  "error": "",
+  "content_type": "application/json;charset=UTF-8",
+  "bytes_read": 16,
+  "seconds": 8.9
+ },
+ "lot_count_1ha_urban": {
+  "url": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=Shape__Area+%3E+14000+AND+urbanity%3D%27U%27&returnCountOnly=true&f=json",
+  "status": 200,
+  "error": "",
+  "content_type": "application/json;charset=UTF-8",
+  "bytes_read": 15,
+  "seconds": 12.04
+ },
+ "lot_meta_sr": {
   "url": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8?f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
   "bytes_read": 16121,
-  "seconds": 0.46
+  "seconds": 0.33,
+  "matches": 4
  },
- "lot_sample": {
-  "url": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=1%3D1&outFields=%2A&resultRecordCount=2&returnGeometry=false&f=json",
+ "lot_envelope_sample": {
+  "url": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=Shape__Area+%3E+14000&geometry=150.36%2C-34.57%2C150.39%2C-34.55&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=cadid%2Clotidstring%2CShape__Area%2Curbanity%2Cclasssubtype&returnGeometry=false&resultRecordCount=50&f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 3821,
-  "seconds": 0.73
+  "bytes_read": 7005,
+  "seconds": 0.34
  },
- "property_sample": {
-  "url": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/12/query?where=1%3D1&outFields=%2A&resultRecordCount=2&returnGeometry=false&f=json",
+ "flood_layer_meta": {
+  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Hazard/MapServer/230?f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 3648,
-  "seconds": 0.91
+  "bytes_read": 50975,
+  "seconds": 1.01
  },
- "lga_sample": {
-  "url": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Administrative_Boundaries_Theme/FeatureServer/8/query?where=1%3D1&outFields=%2A&resultRecordCount=3&returnGeometry=false&f=json",
+ "bushfire_sample": {
+  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Hazard/MapServer/229/query?where=1%3D1&outFields=%2A&returnGeometry=false&resultRecordCount=2&f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 3252,
+  "bytes_read": 1132,
+  "seconds": 0.66
+ },
+ "dwc_sample": {
+  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Protection/MapServer/236/query?where=1%3D1&outFields=%2A&returnGeometry=false&resultRecordCount=2&f=json",
+  "status": 200,
+  "error": "",
+  "content_type": "application/json;charset=UTF-8",
+  "bytes_read": 1595,
   "seconds": 0.68
  },
- "svc_pp_hazard": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Hazard/MapServer?f=json",
+ "water_folder": {
+  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Water?f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 3409,
-  "seconds": 0.58
+  "bytes_read": 135,
+  "seconds": 0.62
  },
- "svc_hazard": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/Hazard/MapServer?f=json",
+ "flood_folder": {
+  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Flood?f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 1679,
-  "seconds": 0.7
+  "bytes_read": 51,
+  "seconds": 0.6
  },
- "svc_pp_principal": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Principal_Planning/MapServer?f=json",
+ "fire_folder": {
+  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Fire?f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 6497,
-  "seconds": 0.72
+  "bytes_read": 246,
+  "seconds": 0.59
  },
- "svc_pp_protection": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Protection/MapServer?f=json",
+ "utilities_folder": {
+  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Utilities?f=json",
   "status": 200,
   "error": "",
   "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 7545,
-  "seconds": 0.63
- },
- "svc_protection": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/Protection/MapServer?f=json",
-  "status": 200,
-  "error": "",
-  "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 3633,
-  "seconds": 0.72
- },
- "svc_sepp_housing": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/SEPP_Housing_2021/MapServer?f=json",
-  "status": 200,
-  "error": "",
-  "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 2634,
-  "seconds": 0.56
- },
- "svc_principal": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/Principal_Planning_Layers/MapServer?f=json",
-  "status": 200,
-  "error": "",
-  "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 4766,
-  "seconds": 0.55
- },
- "svc_pp_local": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Local_Provisions/MapServer?f=json",
-  "status": 200,
-  "error": "",
-  "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 49036,
-  "seconds": 1.07
- },
- "svc_dev_control": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/Development_Control/MapServer?f=json",
-  "status": 200,
-  "error": "",
-  "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 2660,
-  "seconds": 0.74
- },
- "svc_sepp_resilience": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/SEPP_Resilience_and_Hazards_2021/MapServer?f=json",
-  "status": 200,
-  "error": "",
-  "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 2764,
-  "seconds": 0.56
- },
- "svc_sepp_biodiv": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/SEPP_Biodiversity_and_Conservation_2021/MapServer?f=json",
-  "status": 200,
-  "error": "",
-  "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 4463,
-  "seconds": 0.76
- },
- "svc_biodiv_values": {
-  "url": "https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/BiodiversityValuesMap/MapServer?f=json",
-  "status": 200,
-  "error": "",
-  "content_type": "application/json;charset=UTF-8",
-  "bytes_read": 2395,
-  "seconds": 0.69
+  "bytes_read": 212,
+  "seconds": 0.64
  }
 }
