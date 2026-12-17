@@ -1,0 +1,13 @@
+{
+ "https://www.planningportal.nsw.gov.au/spatialviewer/runtime.a5dd35324ddfd942bef1.js": [
+  "status=200 bytes=1440"
+ ],
+ "https://www.planningportal.nsw.gov.au/spatialviewer/polyfills.7830d3c3e76503516eb8.js": [
+  "status=200 bytes=101358"
+ ],
+ "https://www.planningportal.nsw.gov.au/spatialviewer/main.ad0eebed37af9dc3fc79.js": [
+  "status=200 bytes=1513576",
+  "http://www.planning.nsw.gov.au/Privacy",
+  "https://www.planningportal.nsw.gov.au/"
+ ]
+}
