@@ -16,9 +16,23 @@ It works in two layers.
 
 ## Status
 
-Early build. The first step is `probe/`, which checks from GitHub's servers
-which NSW government data services respond and what they return. Results are
-saved in `data/probe/`.
+Early build.
+
+- **Working:** the connection to the state planning layers and title
+  boundaries, tested from GitHub's servers. See `docs/data-sources.md`.
+- **Working:** `screen/zone_inventory.py` measures the hectares of each
+  candidate zone in every council and writes `data/zone_inventory.csv`.
+- **Open:** each council's land use table (which zones permit caravan parks
+  and seniors housing). The legislation site blocks scripts, so these have to
+  be read one plan at a time.
+- **Not started:** the lot screen.
+
+## Running it
+
+Everything runs on GitHub's servers through the jobs in
+`.github/workflows/`. Each job saves its output back to this repository.
+To run one by hand, open the Actions tab, pick the job and press
+"Run workflow".
 
 ## What the screen cannot do
 
@@ -33,6 +47,9 @@ saved in `data/probe/`.
 
 | Path | What it holds |
 | --- | --- |
+| `screen/` | The screen itself |
+| `tests/` | Checks on the arithmetic |
+| `docs/` | Notes on data sources |
 | `probe/` | Connectivity and data-shape checks against the live services |
-| `data/probe/` | Saved probe responses (written by the workflow) |
+| `data/` | Outputs written by the jobs |
 | `.github/workflows/` | Jobs that run on GitHub's servers |

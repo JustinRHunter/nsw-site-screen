@@ -1,0 +1,41 @@
+name: zone-inventory
+
+# Measures the hectares of each candidate zone in every NSW council and
+# saves the table to data/zone_inventory.csv.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "screen/zone_inventory.py"
+      - "screen/arcgis.py"
+      - ".github/workflows/zone-inventory.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zone-inventory
+  cancel-in-progress: true
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the arithmetic
+        run: python -m unittest discover tests
+      - name: Build the inventory
+        run: python -m screen.zone_inventory
+      - name: Save results to the repository
+        run: |
+          git config user.name "site-screen-bot"
+          git config user.email "site-screen-bot@users.noreply.github.com"
+          git add -A data/zone_inventory.csv
+          git commit -m "Zone inventory [skip ci]" || echo "nothing to commit"
+          git pull --rebase
+          git push
