@@ -1,0 +1,57 @@
+# Land use tables as read from each plan's ORIGINAL ("as made") text.
+# One line per plan. Each zone entry is ZONE=abcde where
+#   a = item listing "Caravan parks" (2, 3, 4 or - for not named)
+#   b = item listing "Seniors housing"
+#   c = item listing "Residential accommodation"
+#   d = Y if item 3 has "any other development not specified in item 2 or 4"
+#   e = Y if item 4 has "any (other) development not specified in item 2 or 3"
+# Item 2 = permitted without consent, 3 = permitted with consent, 4 = prohibited.
+# C3 and C4 are the zones named Environmental Management and Environmental
+# Living (coded E3 and E4 in plans made before December 2021).
+# ref	council	plan	zones
+2010-245	WINGECARRIBEE	Wingecarribee Local Environmental Plan 2010	RU1=---NY RU2=---NY RU4=---NY R2=-3-NY R3=43-YN R5=4-4YN SP3=--4YN RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2014-179	SHOALHAVEN	Shoalhaven Local Environmental Plan 2014	RU1=---NY RU2=3--NY RU4=---NY RU5=3--NY R1=-3-NY R2=---NY R3=-3-NY R5=---NY SP3=3--NY RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2013-20	BALLINA	Ballina Local Environmental Plan 2012	RU1=---NY RU2=3--NY R2=-34YN R3=-3-YN RE1=3--NY RE2=3--NY
+2014-729	BATHURST REGIONAL	Bathurst Regional Local Environmental Plan 2014	RU1=--4YN RU2=--4YN RU4=4-4YN RU5=---YN R1=-3-YN R2=--4YN R5=--4YN SP3=--4YN RE1=3--NY RE2=--4YN C4=---NY
+2013-408	BEGA VALLEY	Bega Valley Local Environmental Plan 2013	RU1=---NY RU2=---NY RU4=---NY RU5=33-NY R2=-3-NY R3=43-YN R5=44-YN SP3=3--NY RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2010-418	BELLINGEN	Bellingen Local Environmental Plan 2010	RU1=4-4YN RU2=--4YN RU4=4-4YN R1=-3-YN R5=--4YN RE1=3--NY RE2=--4YN C3=-44NY C4=---NY
+2015-829	BLUE MOUNTAINS	Blue Mountains Local Environmental Plan 2015	RU2=---NY RU4=---NY R1=-3-NY R2=-3-NY R3=-3-NY RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2014-297	BYRON	Byron Local Environmental Plan 2014	RU1=---NY RU2=---NY RU5=3-3NY R2=434YN R3=-3-YN R5=4-4YN SP3=3--NY RE1=3--NY RE2=---NY
+2010-514	CAMDEN	Camden Local Environmental Plan 2010	RU1=--4YN RU2=4-4YN RU4=4-4YN R1=43-YN R2=434YN R3=43-YN R5=4-4YN RE1=3--NY RE2=3--NY C4=---NY
+2015-754	CAMPBELLTOWN	Campbelltown Local Environmental Plan 2015	RU2=---NY RU5=---NY R2=---NY R3=-3-NY R5=---NY RE1=---NY RE2=---NY C3=-4-NY C4=---NY
+2022-308	CENTRAL COAST	Central Coast Local Environmental Plan 2022	RU1=---NY RU2=---NY RU5=---NY RU6=---NY R1=33-NY R2=-3-NY R3=33-NY R5=---NY SP3=3--NY RE1=3--NY RE2=3--NY C3=---NY C4=---NY
+2011-701	CLARENCE VALLEY	Clarence Valley Local Environmental Plan 2011	RU1=---NY RU2=3--NY R1=33-NY R2=---NY R3=-3-NY R5=---NY SP3=343NY RE1=3--NY RE2=---NY C3=34-NY
+2013-564	COFFS HARBOUR	Coffs Harbour Local Environmental Plan 2013	RU2=---NY R1=3-3NY R2=33-NY R3=-33NY R5=---NY SP3=3--NY RE1=3--NY RE2=3--NY
+2014-301	DUNGOG	Dungog Local Environmental Plan 2014	RU1=3--NY RU5=---YN R1=-3-YN R5=---NY RE1=3--NY RE2=---NY C3=3--NY C4=3--NY
+2012-333	EUROBODALLA	Eurobodalla Local Environmental Plan 2012	RU1=---NY RU4=---NY RU5=---NY R2=-3-NY R3=-3-NY R5=---NY SP3=3--NY RE1=3--NY RE2=3--NY C4=---NY
+2009-56	GOULBURN MULWAREE	Goulburn Mulwaree Local Environmental Plan 2009	RU1=-4-YN RU2=44-YN RU5=---YN RU6=-4-YN R1=-3-YN R2=---YN R5=---YN RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2012-470	HAWKESBURY	Hawkesbury Local Environmental Plan 2012	RU1=3--NY RU2=---NY RU4=3--NY RU5=3--NY R1=333NY R2=3--NY R3=33-NY R5=3--NY RE1=---NY RE2=---NY C3=3--NY C4=3--NY
+2013-569	HORNSBY	Hornsby Local Environmental Plan 2013	RU1=---NY RU2=---NY RU4=---NY RU5=---NY R2=---NY R3=-3-NY SP3=3--NY RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2013-712	KEMPSEY	Kempsey Local Environmental Plan 2013	RU1=---NY RU2=3--NY RU4=---NY RU5=3-3NY R1=43-YN R3=43-YN R5=4-4YN SP3=3--NY RE1=3--NY RE2=3--NY C3=---NY C4=---NY
+2011-680	KIAMA	Kiama Local Environmental Plan 2011	RU1=---NY RU2=---NY R2=---NY R3=43-YN R5=4-4YN RE1=3--NY RE2=3--NY C3=-4-NY
+2014-605	LAKE MACQUARIE	Lake Macquarie Local Environmental Plan 2014	RU2=---NY RU4=---NY RU6=---NY R1=-3-NY R2=-3-NY R3=-3-NY SP3=3--NY RE1=3--NY RE2=3--NY C3=---NY C4=---NY
+2013-66	LISMORE	Lismore Local Environmental Plan 2012	RU1=3--NY RU2=---NY RU5=3-3NY R1=-3-YN R2=---NY R5=---NY RE1=3--NY RE2=3--NY
+2014-824	LITHGOW CITY	Lithgow Local Environmental Plan 2014	RU1=---NY RU2=---NY RU5=3--NY R1=33-NY R2=33-NY R5=3--NY RE1=3--NY RE2=33-NY C3=-4-NY C4=---NY
+2008-403	LIVERPOOL	Liverpool Local Environmental Plan 2008	RU1=---NY RU2=---NY RU4=---NY R1=-3-NY R2=---NY R3=-3-NY R5=---NY RE1=3--NY RE2=3--NY C3=-4-NY
+2011-681	MAITLAND	Maitland Local Environmental Plan 2011	RU1=---NY RU2=3--NY R1=43-YN R5=4-4YN SP3=3--NY RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2010-241	MID-COAST	Gloucester Local Environmental Plan 2010	RU1=3--NY RU5=-3-NY R2=-3-NY R3=-3-NY R5=---NY RE1=3--NY RE2=---NY C3=---NY
+2010-287	MID-COAST	Greater Taree Local Environmental Plan 2010	RU1=---NY RU4=---NY RU5=---NY R1=-3-YN R2=---NY R5=---NY SP3=3--NY RE1=3--NY RE2=3--NY C3=---NY
+2014-176	MID-COAST	Great Lakes Local Environmental Plan 2014	RU2=3--NY RU5=---YN R2=33-NY R3=333NY R5=---NY SP3=3--NY RE1=3--NY RE2=3--NY C3=34-NY C4=3--NY
+2009-129	MUSWELLBROOK	Muswellbrook Local Environmental Plan 2009	RU1=3--NY RU5=33-NY R1=-3-NY R5=---NY RE1=3--NY RE2=3--NY C3=-4-NY
+2010-401	NAMBUCCA VALLEY	Nambucca Local Environmental Plan 2010	RU1=4-4YN RU2=--4YN RU5=--4YN R1=43-YN R2=4--YN R3=43-YN R5=--4YN SP3=3--NY RE1=3--NY RE2=3--NY C3=-4-NY
+2012-255	NEWCASTLE	Newcastle Local Environmental Plan 2012	R2=--3NY R3=-33NY RE1=3--NY RE2=3--NY C3=34-NY C4=3--NY
+2011-649	NORTHERN BEACHES	Warringah Local Environmental Plan 2011	RU4=---NY R2=---NY R3=-3-NY RE1=---NY RE2=---NY C3=-4-NY C4=---NY
+2014-320	NORTHERN BEACHES	Pittwater Local Environmental Plan 2014	RU2=---NY R2=---NY R3=-3-NY R5=---NY SP3=3--NY RE1=---NY RE2=---NY C3=-4-NY C4=---NY
+2010-540	PENRITH	Penrith Local Environmental Plan 2010	RU1=---NY RU2=---NY RU4=---NY RU5=-3-NY R5=---NY RE1=---NY RE2=---NY C3=---NY C4=---NY
+2011-84	PORT MACQUARIE-HASTINGS	Port Macquarie-Hastings Local Environmental Plan 2011	RU1=---NY RU2=---NY RU5=3--NY RU6=---NY R1=-3-YN R2=---NY R3=-3-YN R5=-34YN SP3=3--NY RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2013-755	PORT STEPHENS	Port Stephens Local Environmental Plan 2013	RU1=---NY RU2=---NY RU5=---NY R1=-3-NY R2=-3-NY R3=-3-NY R5=---NY RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2022-600	QUEANBEYAN-PALERANG REGIONAL	Queanbeyan-Palerang Regional Local Environmental Plan 2022	RU1=3--NY RU2=---NY RU5=3--NY R1=-3-NY R2=-3-NY R3=33-NY R5=---NY RE1=3--NY RE2=3--NY C3=-4-NY C4=---NY
+2012-98	RICHMOND VALLEY	Richmond Valley Local Environmental Plan 2012	RU1=3--NY RU5=3-3NY R1=33-NY R5=---NY RE1=3--NY RE2=3--NY C3=---NY
+2013-524	SINGLETON	Singleton Local Environmental Plan 2013	RU1=3--NY RU2=---NY RU4=---NY RU5=---NY R1=43-YN R2=---NY R5=4-4YN RE1=---NY RE2=---NY C3=-4-NY C4=---NY
+2015-319	SUTHERLAND SHIRE	Sutherland Shire Local Environmental Plan 2015	R2=-3-NY R3=-3-NY SP3=-3-NY RE1=---NY RE2=---NY C3=-4-NY C4=---NY
+2019-596	THE HILLS SHIRE	The Hills Local Environmental Plan 2019	RU1=---NY RU2=3--NY RU6=---NY R1=434YN R2=4-4YN R3=434YN SP3=3--NY RE1=---NY RE2=---NY C3=-4-NY C4=---NY
+2014-177	TWEED	Tweed Local Environmental Plan 2014	RU1=---NY RU2=3--NY RU5=--3NY R1=43-YN R2=4--YN R3=43-YN R5=4-4YN SP3=3--NY RE1=3--NY RE2=3--NY
+2010-368	UPPER LACHLAN SHIRE	Upper Lachlan Local Environmental Plan 2010	RU1=4-4YN RU2=4-4YN RU4=4-4YN RU5=-34YN R2=-34YN R5=4-4YN RE1=---NY C3=-4-NY
+2011-85	WOLLONDILLY	Wollondilly Local Environmental Plan 2011	RU1=---NY RU2=---NY RU4=---NY R2=--3NY R3=-33NY R5=--3NY RE1=3--NY RE2=3--NY C3=---NY C4=---NY
+2010-76	WOLLONGONG	Wollongong Local Environmental Plan 2009	RU1=---NY RU2=---NY RU4=---NY R1=-3-NY R2=-3-NY R3=-3-NY R5=---NY SP3=3--NY RE1=3--NY RE2=3--NY C3=---NY C4=---NY
+2013-391	YASS VALLEY	Yass Valley Local Environmental Plan 2013	RU1=3--NY RU2=3--NY RU4=---NY RU5=3-3NY R1=-3-NY R2=---NY R3=-3-NY R5=3--NY RE1=3--NY RE2=3--NY C3=---NY C4=3--NY

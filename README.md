@@ -22,9 +22,10 @@ Early build.
   boundaries, tested from GitHub's servers. See `docs/data-sources.md`.
 - **Working:** `screen/zone_inventory.py` measures the hectares of each
   candidate zone in every council and writes `data/zone_inventory.csv`.
-- **Open:** each council's land use table (which zones permit caravan parks
-  and seniors housing). The legislation site blocks scripts, so these have to
-  be read one plan at a time.
+- **Working, first tranche:** `screen/rules.py` joins the inventory to the
+  land use readings in `rules/` and writes `data/rules_map.csv` (by zone) and
+  `data/rules_summary.csv` (by council) for 45 priority councils. The readings
+  come from each plan's original text, so see `rules/README.md` for limits.
 - **Not started:** the lot screen.
 
 ## Running it
@@ -48,6 +49,8 @@ To run one by hand, open the Actions tab, pick the job and press
 | Path | What it holds |
 | --- | --- |
 | `screen/` | The screen itself |
+| `rules/` | Land use readings for each council plan |
+| `config/` | Settings, including the priority council list |
 | `tests/` | Checks on the arithmetic |
 | `docs/` | Notes on data sources |
 | `probe/` | Connectivity and data-shape checks against the live services |
