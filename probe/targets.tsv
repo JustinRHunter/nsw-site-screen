@@ -1,0 +1,29 @@
+# name	url	max_bytes	regex
+eplanning_address	https://api.apps1.nsw.gov.au/planning/viewersf/V1/ePlanningApi/address?a=38%20ARTHUR%20STREET%20MOSS%20VALE	4000
+planning_root	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services?f=json	8000
+planning_folder	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning?f=json	12000
+eplanning_folder	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning?f=json	12000
+hazard_folder	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Hazard?f=json	8000
+epi_primary	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer?f=json	12000
+epi_primary_layers	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/layers?f=json	60000
+epi_layer0_sample	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&returnGeometry=false&f=json	6000
+epi_layer1_sample	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/1/query?where=1%3D1&outFields=*&resultRecordCount=2&returnGeometry=false&f=json	6000
+epi_layer2_sample	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2/query?where=1%3D1&outFields=*&resultRecordCount=2&returnGeometry=false&f=json	6000
+epi_layer3_sample	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/3/query?where=1%3D1&outFields=*&resultRecordCount=2&returnGeometry=false&f=json	6000
+epi_layer4_sample	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/4/query?where=1%3D1&outFields=*&resultRecordCount=2&returnGeometry=false&f=json	6000
+cadastre_six	https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Cadastre/MapServer?f=json	12000
+cadastre_six_lot_sample	https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Cadastre/MapServer/9/query?where=1%3D1&outFields=*&resultRecordCount=2&returnGeometry=false&f=json	6000
+spatial_portal_root	https://portal.spatial.nsw.gov.au/server/rest/services?f=json	20000
+spatial_parcel_theme	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer?f=json	12000
+spatial_admin_theme	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Administrative_Boundaries_Theme/FeatureServer?f=json	12000
+legis_whole_html	https://legislation.nsw.gov.au/view/whole/html/inforce/current/epi-2010-0245	6000	(caravan parks|seniors housing)
+legis_html	https://legislation.nsw.gov.au/view/html/inforce/current/epi-2010-0245	6000	(caravan parks|seniors housing)
+legis_whole_xml	https://legislation.nsw.gov.au/view/whole/xml/inforce/current/epi-2010-0245	6000	(caravan parks|seniors housing)
+legis_xml	https://legislation.nsw.gov.au/view/xml/inforce/current/epi-2010-0245	6000	(caravan parks|seniors housing)
+legis_export_xml	https://legislation.nsw.gov.au/export/xml/current/epi-2010-0245	6000	(caravan parks|seniors housing)
+legis_browse_epi	https://legislation.nsw.gov.au/browse/inforce	6000	(epi-20\d\d-\d+)
+spatial_viewer	https://www.planningportal.nsw.gov.au/spatialviewer/	6000	@scripts
+opendata_zoning	https://www.planningportal.nsw.gov.au/opendata/api/3/action/package_search?q=land+zoning&rows=8	20000
+opendata_landuse	https://www.planningportal.nsw.gov.au/opendata/api/3/action/package_search?q=land+use+permissibility&rows=8	20000
+vg_bulk_land_values	https://www.valuergeneral.nsw.gov.au/land_value_summaries/lv.php	6000	href="[^"]+\.zip"
+vg_portal	https://valuation.property.nsw.gov.au/embed/propertySalesInformation	6000	href="[^"]+\.zip"
