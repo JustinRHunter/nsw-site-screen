@@ -1,25 +1,16 @@
 # name	url	max_bytes	regex
-viewer_js_api	https://www.planningportal.nsw.gov.au/spatialviewer/main.ad0eebed37af9dc3fc79.js	2000	[A-Za-z]{2,30}Api/[A-Za-z0-9_/\-]{2,60}|/api/[A-Za-z0-9_/\-]{2,60}
-viewer_js_landuse	https://www.planningportal.nsw.gov.au/spatialviewer/main.ad0eebed37af9dc3fc79.js	2000	(land ?use|permissib)[^;{}]{0,100}
-viewer_js_hosts	https://www.planningportal.nsw.gov.au/spatialviewer/main.ad0eebed37af9dc3fc79.js	2000	https?://[a-z0-9.\-]+\.[a-z]{2,}[A-Za-z0-9_./\-]{0,100}
-viewer_js_json	https://www.planningportal.nsw.gov.au/spatialviewer/main.ad0eebed37af9dc3fc79.js	2000	[A-Za-z0-9_/.\-]+\.json
-viewer_config	https://www.planningportal.nsw.gov.au/spatialviewer/assets/config.json	30000	
-zoning_layer_meta	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2?f=json	20000	
-zoning_counts	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2/query?where=1%3D1&groupByFieldsForStatistics=LGA_NAME%2CEPI_NAME%2CPCO_REF_KEY%2CEPI_TYPE%2CSYM_CODE%2CLAY_CLASS&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&f=json	4000000	
-zoning_area_try	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2/query?where=LGA_NAME%3D%27WINGECARRIBEE%27&groupByFieldsForStatistics=SYM_CODE&outStatistics=%5B%7B%22statisticType%22%3A+%22sum%22%2C+%22onStatisticField%22%3A+%22Shape.STArea%28%29%22%2C+%22outStatisticFieldName%22%3A+%22a%22%7D%5D&f=json	20000	
-lot_layer_meta	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8?f=json	20000	
-lot_sample	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=1%3D1&outFields=%2A&resultRecordCount=2&returnGeometry=false&f=json	6000	
-property_sample	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/12/query?where=1%3D1&outFields=%2A&resultRecordCount=2&returnGeometry=false&f=json	6000	
-lga_sample	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Administrative_Boundaries_Theme/FeatureServer/8/query?where=1%3D1&outFields=%2A&resultRecordCount=3&returnGeometry=false&f=json	6000	
-svc_pp_hazard	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Hazard/MapServer?f=json	12000	
-svc_hazard	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/Hazard/MapServer?f=json	12000	
-svc_pp_principal	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Principal_Planning/MapServer?f=json	12000	
-svc_pp_protection	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Protection/MapServer?f=json	12000	
-svc_protection	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/Protection/MapServer?f=json	12000	
-svc_sepp_housing	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/SEPP_Housing_2021/MapServer?f=json	12000	
-svc_principal	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/Principal_Planning_Layers/MapServer?f=json	12000	
-svc_pp_local	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Local_Provisions/MapServer?f=json	12000	
-svc_dev_control	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/Development_Control/MapServer?f=json	12000	
-svc_sepp_resilience	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/SEPP_Resilience_and_Hazards_2021/MapServer?f=json	12000	
-svc_sepp_biodiv	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/SEPP_Biodiversity_and_Conservation_2021/MapServer?f=json	12000	
-svc_biodiv_values	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/BiodiversityValuesMap/MapServer?f=json	12000	
+viewer_app_config	https://www.planningportal.nsw.gov.au/spatialviewer/assets/app.config.json	200000	
+zoning_geom_sample	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2/query?where=SYM_CODE%3D%27SP3%27+AND+LGA_NAME%3D%27WINGECARRIBEE%27&outFields=OBJECTID%2CLGA_NAME%2CSYM_CODE&returnGeometry=true&outSR=4326&maxAllowableOffset=0.0001&geometryPrecision=5&resultRecordCount=3&f=json	8000	
+zoning_ids_count	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Planning/EPI_Primary_Planning_Layers/MapServer/2/query?where=SYM_CODE+IN+%28%27SP3%27%2C%27RE2%27%2C%27RE1%27%2C%27RU5%27%2C%27R1%27%2C%27R2%27%2C%27R3%27%2C%27RU1%27%2C%27RU2%27%29&returnCountOnly=true&f=json	500	
+lot_count_all	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=1%3D1&returnCountOnly=true&f=json	500	
+lot_count_1ha	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=Shape__Area+%3E+14000&returnCountOnly=true&f=json	500	
+lot_count_1ha_urban	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=Shape__Area+%3E+14000+AND+urbanity%3D%27U%27&returnCountOnly=true&f=json	500	
+lot_meta_sr	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8?f=json	200000	"(spatialReference|extent|geometryType|supportedQueryFormats|maxRecordCount)"[^}]{0,200}
+lot_envelope_sample	https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Land_Parcel_Property_Theme/FeatureServer/8/query?where=Shape__Area+%3E+14000&geometry=150.36%2C-34.57%2C150.39%2C-34.55&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=cadid%2Clotidstring%2CShape__Area%2Curbanity%2Cclasssubtype&returnGeometry=false&resultRecordCount=50&f=json	20000	
+flood_layer_meta	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Hazard/MapServer/230?f=json	3000	
+bushfire_sample	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Hazard/MapServer/229/query?where=1%3D1&outFields=%2A&returnGeometry=false&resultRecordCount=2&f=json	4000	
+dwc_sample	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/ePlanning/Planning_Portal_Protection/MapServer/236/query?where=1%3D1&outFields=%2A&returnGeometry=false&resultRecordCount=2&f=json	4000	
+water_folder	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Water?f=json	6000	
+flood_folder	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Flood?f=json	6000	
+fire_folder	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Fire?f=json	6000	
+utilities_folder	https://mapprod3.environment.nsw.gov.au/arcgis/rest/services/Utilities?f=json	6000	
