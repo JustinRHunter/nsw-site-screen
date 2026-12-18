@@ -24,7 +24,12 @@ from screen import arcgis
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "aerials"
-TILE = "https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Imagery/MapServer/tile/{z}/{y}/{x}"
+# Imagery sources in order of preference: the state's own, then Esri's world
+# imagery if the state server does not answer from where this runs.
+SOURCES = [
+    ("NSW Spatial Services", "https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Imagery/MapServer/tile/{z}/{y}/{x}"),
+    ("Esri World Imagery", "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"),
+]
 ADDRESSES = f"{arcgis.SPATIAL}/NSW_Geocoded_Addressing_Theme/FeatureServer"
 FEATURES = f"{arcgis.SPATIAL}/NSW_Features_of_Interest_Category/FeatureServer"
 
@@ -37,7 +42,7 @@ def tile_xy(lon: float, lat: float, z: int) -> tuple[float, float]:
     return x, y
 
 
-def fetch(url: str, tries: int = 3, timeout: int = 40) -> bytes | None:
+def fetch(url: str, tries: int = 2, timeout: int = 12) -> bytes | None:
     for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": arcgis.UA})
@@ -53,7 +58,17 @@ def get_json(url: str) -> dict:
     return json.loads(raw) if raw else {}
 
 
-def photo(rings, get=fetch) -> tuple[Image.Image | None, int]:
+def pick_source() -> tuple[str, str] | None:
+    """The first imagery source that returns a real tile for central Sydney."""
+    x, y = tile_xy(151.2093, -33.8688, 17)
+    for name, template in SOURCES:
+        raw = fetch(template.format(z=17, x=int(x), y=int(y)), tries=1, timeout=10)
+        if raw and len(raw) > 1500:
+            return name, template
+    return None
+
+
+def photo(rings, get=fetch, template: str = SOURCES[0][1]) -> tuple[Image.Image | None, int]:
     """Aerial image around the lot with its boundary drawn, and the zoom used."""
     lons = [p[0] for r in rings for p in r]
     lats = [p[1] for r in rings for p in r]
@@ -70,7 +85,7 @@ def photo(rings, get=fetch) -> tuple[Image.Image | None, int]:
             continue
         jobs = [(tx, ty) for tx in range(tx0, tx1 + 1) for ty in range(ty0, ty1 + 1)]
         with ThreadPoolExecutor(8) as pool:
-            got = list(pool.map(lambda t: get(TILE.format(z=z, x=t[0], y=t[1])), jobs))
+            got = list(pool.map(lambda t: get(template.format(z=z, x=t[0], y=t[1])), jobs))
         if sum(1 for g in got if g) < max(1, len(jobs) // 2):
             continue  # this zoom is not served here: try one level out
         canvas = Image.new("RGB", ((tx1 - tx0 + 1) * 256, (ty1 - ty0 + 1) * 256), (120, 120, 120))
@@ -109,7 +124,7 @@ def lot_info(rings, address_layers, feature_layers) -> dict:
         if "addresspoint" not in name.lower().replace(" ", ""):
             continue
         try:
-            out = arcgis.query(f"{ADDRESSES}/{lid}", {**inside, "returnCountOnly": "true"}, tries=2)
+            out = arcgis.query(f"{ADDRESSES}/{lid}", {**inside, "returnCountOnly": "true"}, tries=1, timeout=25)
             info["addresses"] = out.get("count")
             break
         except Exception:
@@ -117,7 +132,7 @@ def lot_info(rings, address_layers, feature_layers) -> dict:
     for lid, name in feature_layers:
         try:
             out = arcgis.query(f"{FEATURES}/{lid}", {**inside, "outFields": "*",
-                               "returnGeometry": "false", "resultRecordCount": 4}, tries=2)
+                               "returnGeometry": "false", "resultRecordCount": 4}, tries=1, timeout=20)
         except Exception:
             continue
         for f in out.get("features", []):
@@ -134,23 +149,31 @@ def main() -> int:
     address_layers, feature_layers = find_layers(ADDRESSES), find_layers(FEATURES)
     print("address layers:", address_layers)
     print("feature layers:", feature_layers, flush=True)
-    result = {}
-    for i, req in enumerate(requests, 1):
+    source = pick_source()
+    print("imagery source:", source[0] if source else "none reachable", flush=True)
+
+    def one(req):
         rings = req["outline"]
-        entry = {"id": req["id"], "council": req["council"], "photo": False, "zoom": 0}
-        try:
-            img, z = photo(rings)
-            if img is not None:
-                img.save(OUT / f"{req['cadid']}.jpg", "JPEG", quality=72)
-                entry.update(photo=True, zoom=z)
-        except Exception as e:
-            entry["photo_error"] = str(e)[:120]
+        entry = {"id": req["id"], "council": req["council"], "photo": False, "zoom": 0,
+                 "imagery": source[0] if source else ""}
+        if source:
+            try:
+                img, z = photo(rings, template=source[1])
+                if img is not None:
+                    img.save(OUT / f"{req['cadid']}.jpg", "JPEG", quality=72)
+                    entry.update(photo=True, zoom=z)
+            except Exception as e:
+                entry["photo_error"] = str(e)[:120]
         try:
             entry.update(lot_info(rings, address_layers, feature_layers))
         except Exception as e:
             entry["info_error"] = str(e)[:120]
-        result[str(req["cadid"])] = entry
-        print(i, req["id"], entry.get("photo"), entry.get("zoom"), entry.get("addresses"), entry.get("features"), flush=True)
+        print(req["id"], entry.get("photo"), entry.get("zoom"), entry.get("addresses"),
+              entry.get("features"), flush=True)
+        return str(req["cadid"]), entry
+
+    with ThreadPoolExecutor(6) as pool:
+        result = dict(pool.map(one, requests))
     (OUT / "info.json").write_text(json.dumps(result, indent=1))
     return 0
 
