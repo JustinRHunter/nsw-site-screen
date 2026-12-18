@@ -2972,8 +2972,8 @@
  "108045705": {
   "id": "2//DP775614",
   "council": "BALLINA",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -3007,8 +3007,8 @@
  "151415177": {
   "id": "221//DP1086198",
   "council": "SHOALHAVEN",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -3047,8 +3047,8 @@
  "104458557": {
   "id": "20//DP852168",
   "council": "BELLINGEN",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -3099,8 +3099,8 @@
  "108080252": {
   "id": "2//DP794330",
   "council": "KIAMA",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 2,
   "features": [
@@ -3119,8 +3119,8 @@
  "183221749": {
   "id": "1//DP1283639",
   "council": "PORT MACQUARIE-HASTINGS",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 2,
   "features": [
@@ -3138,8 +3138,8 @@
  "180783381": {
   "id": "3//DP1266055",
   "council": "MID-COAST",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 3,
   "features": [
@@ -3159,8 +3159,8 @@
  "173389309": {
   "id": "100//DP1198174",
   "council": "WOLLONGONG",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -3311,8 +3311,8 @@
  "100942938": {
   "id": "1//DP654479",
   "council": "MID-COAST",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -3413,8 +3413,8 @@
  "154024079": {
   "id": "2//DP1093756",
   "council": "WOLLONGONG",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -3626,8 +3626,8 @@
  "108140951": {
   "id": "2//DP807718",
   "council": "CLARENCE VALLEY",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 2,
   "features": [
@@ -3697,8 +3697,8 @@
  "186278501": {
   "id": "100//DP1316519",
   "council": "MAITLAND",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 3,
   "features": [
@@ -3723,8 +3723,8 @@
  "156816295": {
   "id": "12//DP1062928",
   "council": "SHOALHAVEN",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 17,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -3814,8 +3814,8 @@
  "176102829": {
   "id": "4//DP271115",
   "council": "MID-COAST",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 15,
   "imagery": "NSW Spatial Services",
   "addresses": 2,
   "features": [
@@ -3866,8 +3866,8 @@
  "163010029": {
   "id": "7305//DP1142909",
   "council": "MID-COAST",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 2,
   "features": [
@@ -3933,8 +3933,8 @@
  "161597724": {
   "id": "1//DP1129891",
   "council": "SHOALHAVEN",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -4053,8 +4053,8 @@
  "100018958": {
   "id": "100//DP789467",
   "council": "LAKE MACQUARIE",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 15,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -4107,8 +4107,8 @@
  "103813173": {
   "id": "6//DP866255",
   "council": "TWEED",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -4129,8 +4129,8 @@
  "100007702": {
   "id": "294//DP43110",
   "council": "MID-COAST",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -4147,8 +4147,8 @@
  "104662062": {
   "id": "2//DP1040576",
   "council": "TWEED",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 16,
   "imagery": "NSW Spatial Services",
   "addresses": 2,
   "features": [
@@ -4188,8 +4188,8 @@
  "184459597": {
   "id": "102//DP1293007",
   "council": "MID-COAST",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 15,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -4209,8 +4209,8 @@
  "186256922": {
   "id": "101//DP1311313",
   "council": "CAMDEN",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 15,
   "imagery": "NSW Spatial Services",
   "addresses": 2,
   "features": [
@@ -4229,8 +4229,8 @@
  "183140456": {
   "id": "12//DP1287387",
   "council": "EUROBODALLA",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 15,
   "imagery": "NSW Spatial Services",
   "addresses": 2,
   "features": [
@@ -4250,8 +4250,8 @@
  "175485796": {
   "id": "114//DP1228280",
   "council": "SHOALHAVEN",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 15,
   "imagery": "NSW Spatial Services",
   "addresses": 1,
   "features": [
@@ -4272,8 +4272,8 @@
  "104711529": {
   "id": "5//DP859872",
   "council": "CAMDEN",
-  "photo": false,
-  "zoom": 0,
+  "photo": true,
+  "zoom": 15,
   "imagery": "NSW Spatial Services",
   "addresses": 2,
   "features": [
