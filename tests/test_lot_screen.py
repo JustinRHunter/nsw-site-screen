@@ -94,3 +94,48 @@ class LotScreenTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ScaleModeTest(unittest.TestCase):
+    """Large holdings: rural land counts only where it adjoins a town."""
+
+    def setUp(self):
+        zones = [
+            {"attributes": {"SYM_CODE": "RU2", "PCO_REF_KEY": "2014-179"},   # caravan parks permitted
+             "geometry": {"rings": [rect(0, 0, 4000, 1000)]}},
+            {"attributes": {"SYM_CODE": "R1", "PCO_REF_KEY": "2014-179"},    # the town
+             "geometry": {"rings": [rect(-600, 0, 0, 1000)]}},
+            {"attributes": {"SYM_CODE": "E1", "PCO_REF_KEY": "2014-179"},    # the shops
+             "geometry": {"rings": [rect(-600, 400, -500, 500)]}},
+        ]
+        lots = [
+            {"attributes": {"objectid": 1, "cadid": 21, "lotidstring": "A//DP9", "urbanity": "R", "classsubtype": 1},
+             "geometry": {"rings": [rect(20, 100, 420, 400)]}},      # 12 ha, 20 m from town
+            {"attributes": {"objectid": 2, "cadid": 22, "lotidstring": "B//DP9", "urbanity": "R", "classsubtype": 1},
+             "geometry": {"rings": [rect(2000, 100, 2400, 400)]}},   # 12 ha, 2 km from town
+            {"attributes": {"objectid": 3, "cadid": 23, "lotidstring": "C//DP9", "urbanity": "R", "classsubtype": 1},
+             "geometry": {"rings": [rect(20, 850, 420, 1150)]}},     # 12 ha, only half in the zone
+        ]
+
+        def fake(layer, params, **_):
+            if layer == arcgis.LAND_ZONING:
+                return {"features": zones}
+            if layer == arcgis.LOTS:
+                return {"features": lots if params.get("resultOffset", 0) == 0 else []}
+            return {"objectIds": []} if params.get("returnIdsOnly") else {"features": []}
+
+        self._q, self._ids = arcgis.query, arcgis.object_ids
+        arcgis.query = fake
+        arcgis.object_ids = lambda layer, where: [1]
+
+    def tearDown(self):
+        arcgis.query, arcgis.object_ids = self._q, self._ids
+
+    def test_scale(self):
+        res = lot_screen.screen("SHOALHAVEN", "scale")
+        self.assertEqual([s["id"] for s in res["sites"]], ["A//DP9"])
+        a = res["sites"][0]
+        self.assertAlmostEqual(a["ll_ha"], 12.0, delta=0.1)
+        self.assertAlmostEqual(a["town_m"], 20, delta=3)
+        self.assertAlmostEqual(a["centre_km"], 0.5, delta=0.1)
+        self.assertEqual(res["mode"], "scale")

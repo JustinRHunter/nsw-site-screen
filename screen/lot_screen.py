@@ -40,6 +40,24 @@ HAZARD_LAYERS = {
 # Town and private zones only. Public recreation land cannot be bought, and
 # rural zones are mostly shut to land lease by state policy.
 CANDIDATE_ZONES = ["R1", "R2", "R3", "R5", "RU5", "SP3", "RE2"]
+RURAL_ZONES = ["RU1", "RU2", "RU4", "RU6"]
+URBAN_ZONES = ["R1", "R2", "R3", "R4", "RU5"]          # what counts as town
+CENTRE_ZONES = ["E1", "E2", "MU1", "B1", "B2", "B4"]   # shops and town centres
+
+# Two screens. "town" looks for 1 ha or more inside town zones, for either
+# product. "scale" looks for 10 ha or more where caravan parks are permitted,
+# including rural zones, but only on land that adjoins a town: state policy
+# shuts land lease out of rural land that does not adjoin urban land.
+MODES = {
+    "town": {"zones": CANDIDATE_ZONES, "lot_filter": "Shape__Area > 13000",
+             "min_m2": 9500, "out": "sites", "seniors": True, "context": False,
+             "tolerance": 0.00002, "chunk": 100},
+    "scale": {"zones": CANDIDATE_ZONES + RURAL_ZONES,
+              "lot_filter": "Shape__Area > 130000 AND Shape__Area < 1100000",
+              "min_m2": 100000, "out": "scale", "seniors": False, "context": True,
+              "tolerance": 0.00005, "chunk": 25},
+}
+ADJOINS_M = 150          # a lot this close to a town zone is treated as adjoining it
 CELL_M = 4000            # the council is searched in 4 km squares
 MIN_ELIGIBLE_M2 = 9500   # one hectare, less a margin for simplified shapes
 LOT_FILTER = "Shape__Area > 13000"  # projected m2: at least ~0.9 ha anywhere in NSW
@@ -128,11 +146,11 @@ def fetch_by_ids(layer: str, ids: list[int], fields: str, tol: float, size: int)
     return feats
 
 
-def fetch_lots(env: str) -> list[dict]:
+def fetch_lots(env: str, lot_filter: str = LOT_FILTER) -> list[dict]:
     feats, offset, page = [], 0, 1000
     while True:
         out = arcgis.query(arcgis.LOTS, {
-            **spatial(env), "where": LOT_FILTER,
+            **spatial(env), "where": lot_filter,
             "outFields": "objectid,cadid,lotidstring,urbanity,classsubtype",
             "returnGeometry": "true", "outSR": 4326,
             "maxAllowableOffset": 0.00002, "geometryPrecision": 6,
@@ -147,9 +165,10 @@ def fetch_lots(env: str) -> list[dict]:
         offset += len(got)
 
 
-def cells_for(geoms, tree: STRtree, bounds) -> list[tuple]:
-    """4 km squares covering the bounds that touch any of the geometries."""
+def cells_for(geoms, tree: STRtree, bounds, pad: float = 0.0) -> list[tuple]:
+    """4 km squares covering the bounds that come within pad metres of any geometry."""
     x0, y0, x1, y1 = bounds
+    x0, y0, x1, y1 = x0 - pad, y0 - pad, x1 + pad, y1 + pad
     out = []
     nx = int(math.ceil((x1 - x0) / CELL_M)) or 1
     ny = int(math.ceil((y1 - y0) / CELL_M)) or 1
@@ -157,7 +176,7 @@ def cells_for(geoms, tree: STRtree, bounds) -> list[tuple]:
         for j in range(ny):
             env = (x0 + i * CELL_M, y0 + j * CELL_M,
                    x0 + (i + 1) * CELL_M, y0 + (j + 1) * CELL_M)
-            b = box(*env)
+            b = box(env[0] - pad, env[1] - pad, env[2] + pad, env[3] + pad)
             if any(geoms[k].intersects(b) for k in tree.query(b)):
                 out.append(env)
     return out
@@ -180,16 +199,25 @@ def outline(geom, proj: Projection) -> list[list[list[float]]]:
     return rings
 
 
-def screen(council: str) -> dict:
+def nearest_m(geom, geoms, tree) -> float | None:
+    """Distance in metres from a geometry to the nearest of a set."""
+    if tree is None:
+        return None
+    return float(geom.distance(geoms[int(tree.nearest(geom))]))
+
+
+def screen(council: str, mode: str = "town") -> dict:
     t0 = time.time()
+    m = MODES[mode]
     readings = rules.load_readings()
-    zones_sql = ",".join(f"'{z}'" for z in CANDIDATE_ZONES)
+    fetch = sorted(set(m["zones"] + (URBAN_ZONES + CENTRE_ZONES if m["context"] else [])))
+    zones_sql = ",".join(f"'{z}'" for z in fetch)
     where = (f"LGA_NAME='{council}' AND EPI_TYPE='LEP' "
              f"AND SYM_CODE IN ({zones_sql})")
     ids = arcgis.object_ids(arcgis.LAND_ZONING, where)
-    print(f"{council}: {len(ids)} zone areas in candidate zones", flush=True)
+    print(f"{council} [{mode}]: {len(ids)} zone areas to read", flush=True)
     raw = fetch_by_ids(arcgis.LAND_ZONING, ids,
-                       "SYM_CODE,PCO_REF_KEY", 0.00002, 100)
+                       "SYM_CODE,PCO_REF_KEY", m["tolerance"], m["chunk"])
 
     lats = [pt[1] for f in raw for r in (f.get("geometry") or {}).get("rings", [])[:1]
             for pt in r[:1]]
@@ -198,36 +226,50 @@ def screen(council: str) -> dict:
     proj = Projection(sum(lats) / len(lats))
 
     zgeoms, zmeta, unread = [], [], 0
+    urban, centres = [], []
     for f in raw:
         a = f["attributes"]
-        flags = readings.get(a["PCO_REF_KEY"], {}).get(a["SYM_CODE"])
+        zone = a["SYM_CODE"]
+        g = rings_to_geom((f.get("geometry") or {}).get("rings"), proj)
+        if g is None:
+            continue
+        if zone in URBAN_ZONES:
+            urban.append(g)
+        if zone in CENTRE_ZONES:
+            centres.append(g)
+        if zone not in m["zones"]:
+            continue
+        flags = readings.get(a["PCO_REF_KEY"], {}).get(zone)
         if not flags:
             unread += 1
             continue
         cp = rules.caravan_parks(flags) == rules.YES
-        sh = rules.seniors_housing(flags) == rules.YES
+        sh = m["seniors"] and rules.seniors_housing(flags) == rules.YES
         if not (cp or sh):
             continue
-        g = rings_to_geom((f.get("geometry") or {}).get("rings"), proj)
-        if g is None:
-            continue
         zgeoms.append(g)
-        zmeta.append((a["SYM_CODE"], a["PCO_REF_KEY"], cp, sh))
+        zmeta.append((zone, a["PCO_REF_KEY"], cp, sh))
     if not zgeoms:
         raise SystemExit(f"no permitted zones found for {council}")
     ztree = STRtree(zgeoms)
-    bounds = unary_union([g.envelope for g in zgeoms]).bounds
-    cells = cells_for(zgeoms, ztree, bounds)
+    utree = STRtree(urban) if urban else None
+    ctree = STRtree(centres) if centres else None
+    if m["context"] and urban:
+        bounds = unary_union([g.envelope for g in urban]).bounds
+        cells = cells_for(urban, utree, bounds, pad=600)
+    else:
+        bounds = unary_union([g.envelope for g in zgeoms]).bounds
+        cells = cells_for(zgeoms, ztree, bounds)
     print(f"{len(zgeoms)} permitted zone areas, {unread} unread, "
           f"{len(cells)} search squares", flush=True)
 
     with ThreadPoolExecutor(WORKERS) as pool:
-        pages = list(pool.map(lambda c: fetch_lots(envelope_param(c, proj)), cells))
+        pages = list(pool.map(lambda c: fetch_lots(envelope_param(c, proj), m["lot_filter"]), cells))
     lots = {}
     for page in pages:
         for f in page:
             lots[f["attributes"]["objectid"]] = f
-    print(f"{len(lots)} lots of about 1 ha or more in those squares", flush=True)
+    print(f"{len(lots)} lots of the right size in those squares", flush=True)
 
     kept = []
     for f in lots.values():
@@ -250,12 +292,19 @@ def screen(council: str) -> dict:
         shg = unary_union(sh_parts) if sh_parts else None
         ll_area = ll.area if ll is not None else 0.0
         sh_area = shg.area if shg is not None else 0.0
-        if max(ll_area, sh_area) < MIN_ELIGIBLE_M2:
+        if max(ll_area, sh_area) < m["min_m2"]:
             continue
         elig = unary_union([x for x in (ll, shg) if x is not None])
+        town_m = centre_m = None
+        if m["context"]:
+            town_m = nearest_m(g, urban, utree)
+            if town_m is None or town_m > ADJOINS_M:
+                continue  # rural land that does not adjoin a town is shut out
+            centre_m = nearest_m(g, centres, ctree)
         kept.append({"f": f, "geom": g, "elig": elig, "ll": ll_area,
-                     "sh": sh_area, "zones": by_zone, "plans": plans})
-    print(f"{len(kept)} lots have 1 ha or more in a permitted zone", flush=True)
+                     "sh": sh_area, "zones": by_zone, "plans": plans,
+                     "town_m": town_m, "centre_m": centre_m})
+    print(f"{len(kept)} lots pass the zone and size test", flush=True)
 
     # Hazard layers, fetched once for the squares that hold kept lots.
     hazard_cells = set()
@@ -331,12 +380,16 @@ def screen(council: str) -> dict:
             "bio_pct": pct(bio.area, ea) if bio is not None else 0,
             "heritage": bool(her is not None and her.area > 0.01 * ea),
             "urbanity": a.get("urbanity"),
+            **({"town_m": int(round(k["town_m"])),
+                "centre_km": None if k["centre_m"] is None else round(k["centre_m"] / 1000, 1)}
+               if k["town_m"] is not None else {}),
             "lon": round(lon, 6), "lat": round(lat, 6),
             "outline": outline(k["geom"], proj),
         })
     sites.sort(key=lambda s: (-s["clear_ha"], s["id"] or ""))
     return {
         "council": council,
+        "mode": mode,
         "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "counts": {"zone_areas": len(zgeoms), "zone_areas_unread": unread,
                    "search_squares": len(cells), "lots_checked": len(lots),
@@ -352,11 +405,14 @@ def slug(council: str) -> str:
 
 
 def write(result: dict) -> None:
+    OUT_DIR = ROOT / "data" / MODES[result["mode"]]["out"]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     name = slug(result["council"])
     cols = ["id", "cadid", "council", "lot_ha", "ll_ha", "sh_ha", "clear_ha",
             "zones", "flood_pct", "bush_veg_pct", "bush_buf_pct", "bio_pct",
             "heritage", "urbanity", "lat", "lon"]
+    if result["mode"] == "scale":
+        cols += ["town_m", "centre_km"]
     with (OUT_DIR / f"{name}.csv").open("w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(cols)
@@ -365,15 +421,16 @@ def write(result: dict) -> None:
                         if c == "zones" else s[c] for c in cols])
     app = dict(result, sites=result["sites"][:MAX_SITES_IN_APP])
     (OUT_DIR / f"{name}.json").write_text(json.dumps(app, separators=(",", ":")))
-    print(f"wrote data/sites/{name}.json and .csv: {len(result['sites'])} sites "
+    print(f"wrote {OUT_DIR.relative_to(ROOT)}/{name}.json and .csv: {len(result['sites'])} sites "
           f"in {result['seconds']}s")
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("council", help="council name as spelled in the zoning data")
+    ap.add_argument("--mode", choices=sorted(MODES), default="town")
     args = ap.parse_args()
-    write(screen(args.council.upper()))
+    write(screen(args.council.upper(), args.mode))
     return 0
 
 
