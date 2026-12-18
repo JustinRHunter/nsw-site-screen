@@ -9,22 +9,59 @@ import csv
 import datetime
 import json
 import pathlib
+import shutil
 import zoneinfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, OUT = ROOT / "data", ROOT / "app" / "data"
 
 
+def in_use(info: dict) -> str:
+    """Why a lot is plainly in use already, from its address count and named buildings."""
+    n = info.get("addresses") or 0
+    named = [f.split(" / ")[-1].title() for f in info.get("features", [])
+             if f.startswith("BuildingComplexPoint") and " / " in f]
+    if n > 2:
+        return f"{n} street addresses" + (f", {named[0]}" if named else "")
+    return named[0] if named else ""
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
+    reviews = json.loads((ROOT / "config" / "reviews.json").read_text())
+    info_path = DATA / "aerials" / "info.json"
+    info = json.loads(info_path.read_text()) if info_path.exists() else {}
+    shutil.rmtree(OUT / "aerials", ignore_errors=True)
+    (OUT / "aerials").mkdir()
     index = []
     for path in sorted((DATA / "sites").glob("*.json")):
         d = json.loads(path.read_text())
+        picks = 0
+        for s in d["sites"]:
+            i, r = info.get(str(s["cadid"]), {}), reviews.get(s["id"], {})
+            if i.get("suburb"):
+                s["suburb"] = i["suburb"]
+            if i.get("address"):
+                s["address"] = i["address"]
+            use = r.get("unsuitable") or in_use(i)
+            if use:
+                s["use"] = use
+            if r.get("rank"):
+                s["pick"] = r["rank"]
+                picks += 1
+            if r.get("possible"):
+                s["possible"] = True
+            if r.get("note"):
+                s["review"] = r["note"]
+            photo = DATA / "aerials" / f"{s['cadid']}.jpg"
+            if photo.exists() and not use:  # photos of lots in use are not shipped
+                shutil.copyfile(photo, OUT / "aerials" / photo.name)
+                s["photo"] = True
         (OUT / path.name).write_text(json.dumps(d, separators=(",", ":")))
         when = datetime.datetime.strptime(d["generated"], "%Y-%m-%d %H:%M UTC").replace(
             tzinfo=datetime.timezone.utc).astimezone(zoneinfo.ZoneInfo("Australia/Sydney"))
         index.append({"council": d["council"], "file": f"data/{path.name}",
-                      "sites": len(d["sites"]), "generated": f"{when.day} {when:%b %Y}",
+                      "sites": len(d["sites"]), "picks": picks, "generated": f"{when.day} {when:%b %Y}",
                       "layers": d["layers"], "counts": d["counts"]})
     # Nearest to Sydney first.
     order = ["CENTRAL COAST", "MID-COAST", "PORT MACQUARIE-HASTINGS", "COFFS HARBOUR"]

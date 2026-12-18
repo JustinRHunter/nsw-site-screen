@@ -88,6 +88,7 @@ main{padding:16px 0 56px}
       <option value="clean">Least flood and bushfire</option></select></label>
     <div class="checks">
       <label for="f-flood"><input type="checkbox" id="f-flood"> Hide lots more than 10% flood</label>
+      <label for="f-inuse"><input type="checkbox" id="f-inuse" checked> Hide lots already in use</label>
       <label for="f-rejected"><input type="checkbox" id="f-rejected" checked> Hide rejected</label>
       <label for="f-short"><input type="checkbox" id="f-short"> Shortlist only</label>
     </div>
@@ -100,6 +101,7 @@ main{padding:16px 0 56px}
       <li><strong>Each council shows its 500 lots with the most clear land.</strong> Tourist and private recreation zones are mostly golf courses and resorts, so the list opens on residential and village zones.</li>
       <li><strong>Not checked:</strong> who owns it, what is on it now, sewer capacity and price. Open the satellite view before taking any lot seriously.</li>
       <li><strong>Rules come from each plan's original text.</strong> Later amendments are not included, so confirm the current plan for anything you shortlist.</li>
+      <li><strong>Aerial review.</strong> For 194 lots that met the size and hazard criteria, the screen counted street addresses and named buildings, and an AI model viewed the state's aerial photo of each lot not plainly in use. The photos can be a few years old.</li>
       <li id="layer-note"></li>
     </ul>
   </details>
@@ -131,6 +133,11 @@ main{padding:16px 0 56px}
 .acts a{background:var(--accent);border-color:var(--accent);color:var(--surface)}
 .acts button[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .acts input{flex:1 1 160px;min-width:0;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:13px}
+.site.has-photo{grid-template-columns:120px 1fr}
+.photo{width:120px;height:120px;object-fit:cover;border-radius:6px;border:1px solid var(--line);cursor:zoom-in;display:block}
+.site.is-big{grid-template-columns:1fr}
+.site.is-big .photo{width:100%;height:auto;max-height:80vh;object-fit:contain;cursor:zoom-out;background:var(--bg)}
+.review{font-size:13.5px;margin:8px 0 0;max-width:65ch}
 .more{margin:14px auto 0;display:block;padding:9px 18px;border-radius:6px;border:1px solid var(--line);background:var(--surface);font-weight:600;cursor:pointer}
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0}
 .toolbar button{padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--surface);font-weight:600;cursor:pointer}
@@ -213,13 +220,13 @@ const norm = s => String(s || "").toUpperCase().replace(/[^A-Z]/g, "");
 
 /* ---------- state ---------- */
 const DEFAULTS = {tab: "sites", council: "", product: "either", zone: "town", min: "1", max: "0",
-                  sort: "clear", flood: false, rejected: true, short: false};
+                  sort: "clear", flood: false, inuse: true, rejected: true, short: false};
 let state = Object.assign({}, DEFAULTS);
 let index = [], sitesByCouncil = {}, marks = {}, shown = 30, picked = null;
 let db = null, councils = [], summary = [], rulesMap = [];
-try { Object.assign(state, JSON.parse(localStorage.getItem("nss-filters") || "{}")); } catch (e) {}
+try { Object.assign(state, JSON.parse(localStorage.getItem("nss-filters-2") || "{}")); } catch (e) {}
 try { marks = JSON.parse(localStorage.getItem("nss-marks") || "{}"); } catch (e) {}
-function saveFilters() { try { localStorage.setItem("nss-filters", JSON.stringify(state)); } catch (e) {} }
+function saveFilters() { try { localStorage.setItem("nss-filters-2", JSON.stringify(state)); } catch (e) {} }
 function saveMarksLocal() { try { localStorage.setItem("nss-marks", JSON.stringify(marks)); } catch (e) {} }
 
 /* ---------- marks: saved to the artifact's database when available ---------- */
@@ -254,10 +261,16 @@ async function connectDb() {
 /* ---------- sites ---------- */
 const ZONE_GROUP = {R1: "town", R2: "town", R3: "town", RU5: "town", R5: "r5", SP3: "private", RE2: "private"};
 function mainZone(s) { let best = "", top = -1; for (const z in s.zones) if (s.zones[z] > top) { top = s.zones[z]; best = z; } return best; }
-function noFloodMap() { const m = index.find(i => i.council === state.council) || {}; return /\(0 mapped/.test(String((m.layers || {}).flood || "")); }
+const TOP = "__top";
+const placeName = () => state.council === TOP ? "the top 10" : titleCase(state.council);
+function noFloodMap() { if (state.council === TOP) return true; const m = index.find(i => i.council === state.council) || {}; return /\(0 mapped/.test(String((m.layers || {}).flood || "")); }
 function eligible(s) { return state.product === "ll" ? s.ll_ha : state.product === "sh" ? s.sh_ha : Math.max(s.ll_ha, s.sh_ha); }
 function filtered() {
   const all = sitesByCouncil[state.council] || [];
+  if (state.council === TOP) return all.filter(s => {
+    const m = marks[String(s.cadid)] || {};
+    return !(state.rejected && m.status === "reject") && !(state.short && m.status !== "short");
+  }).sort((a, b) => a.pick - b.pick);
   const min = +state.min, max = +state.max;
   let out = all.filter(s => {
     const m = marks[String(s.cadid)] || {};
@@ -266,6 +279,7 @@ function filtered() {
     if (min > 0 && s.clear_ha < min) return false;
     if (max > 0 && s.lot_ha > max) return false;
     if (state.flood && !noFloodMap() && s.flood_pct > 10) return false;
+    if (state.inuse && s.use) return false;
     if (state.rejected && m.status === "reject") return false;
     if (state.short && m.status !== "short") return false;
     return true;
@@ -294,18 +308,30 @@ function pill(text, cls) { return el("span", {class: "pill " + cls, text}); }
 function grade(p) { return p <= 5 ? "ok" : p <= 30 ? "part" : "no"; }
 function card(s) {
   const key = String(s.cadid), m = marks[key] || {};
-  const c = el("article", {class: "site" + (m.status === "short" ? " is-short" : m.status === "reject" ? " is-reject" : "") + (picked === key ? " is-picked" : ""), id: "site-" + key});
+  const c = el("article", {class: "site" + (s.photo ? " has-photo" : "") + (m.status === "short" ? " is-short" : m.status === "reject" ? " is-reject" : "") + (picked === key ? " is-picked" : ""), id: "site-" + key});
   const head = el("div", null,
     el("h3", {text: "Lot " + (s.id || key).replace("//", " ").replace(/\//g, " ")}),
-    el("div", {class: "where", text: titleCase(s.council) + " · " + s.lat.toFixed(4) + ", " + s.lon.toFixed(4)}));
+    el("div", {class: "where", text: (s.address ? titleCase(s.address) : s.lat.toFixed(4) + ", " + s.lon.toFixed(4)) + " · " + titleCase(s.council)}));
   const figs = el("div", {class: "figs"});
   const fig = (v, label, lead) => el("div", {class: "fig" + (lead ? " lead" : "")}, el("b", {class: "num", text: ha(v) + " ha"}), el("span", {text: label}));
   figs.append(fig(s.clear_ha, "Clear land", true), fig(s.lot_ha, "Whole lot"));
   if (s.ll_ha >= 0.95) figs.append(fig(s.ll_ha, "Land lease zone"));
   if (s.sh_ha >= 0.95 && Math.abs(s.sh_ha - s.ll_ha) > 0.05) figs.append(fig(s.sh_ha, "Seniors zone"));
   head.append(figs);
-  c.append(shapeSvg(s), head);
+  if (s.review) head.append(el("p", {class: "review", text: s.review}));
+  let pic = shapeSvg(s);
+  if (s.photo) {
+    pic = el("img", {class: "photo", src: "data/aerials/" + s.cadid + ".jpg", loading: "lazy", width: "120", height: "120",
+                     alt: "Aerial photo of the lot with its boundary in red. Tap to enlarge.", tabindex: "0", role: "button"});
+    const toggle = () => c.classList.toggle("is-big");
+    pic.addEventListener("click", toggle);
+    pic.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+  }
+  c.append(pic, head);
   const pills = el("div", {class: "pills"});
+  if (s.pick) pills.append(pill("Pick " + s.pick + " of 10", "ok"));
+  else if (s.possible) pills.append(pill("Possible", "part"));
+  if (s.use) pills.append(pill("In use: " + s.use, "no"));
   for (const z in s.zones) pills.append(pill(z + " " + ha(s.zones[z]) + " ha", "zone"));
   pills.append(pill(s.ll_ha >= 0.95 && s.sh_ha >= 0.95 ? "Both products permitted" : s.ll_ha >= 0.95 ? "Land lease permitted" : "Seniors housing permitted", "ok"));
   pills.append(pill(s.clear_ha >= 1 ? "Size: 1 ha clear" : "Size: under 1 ha clear", s.clear_ha >= 1 ? "ok" : "no"));
@@ -382,7 +408,7 @@ function renderSites(keepCount) {
   const nShort = all.filter(s => (marks[String(s.cadid)] || {}).status === "short").length;
   $("status").replaceChildren(
     el("strong", {text: list.length + " of " + all.length + " lots"}),
-    document.createTextNode(" shown in " + titleCase(state.council) + " · " + nShort + " shortlisted · screened " + (meta.generated || "")));
+    document.createTextNode(" shown in " + placeName() + " · " + nShort + " shortlisted" + (meta.generated ? " · screened " + meta.generated : "")));
   const ln = meta.layers || {};
   const bad = Object.keys(ln).filter(k => !String(ln[k]).startsWith("assessed"));
   const empty = Object.keys(ln).filter(k => /\(0 mapped/.test(String(ln[k])));
@@ -497,7 +523,7 @@ function bindControls() {
       picked = null; renderSites();
     });
   }
-  const checks = {"f-flood": "flood", "f-rejected": "rejected", "f-short": "short"};
+  const checks = {"f-flood": "flood", "f-inuse": "inuse", "f-rejected": "rejected", "f-short": "short"};
   for (const id in checks) {
     $(id).checked = !!state[checks[id]];
     $(id).addEventListener("change", () => { state[checks[id]] = $(id).checked; saveFilters(); renderSites(); });
@@ -507,7 +533,7 @@ function bindControls() {
     const lines = [];
     for (const c in sitesByCouncil) for (const s of sitesByCouncil[c]) {
       const m = marks[String(s.cadid)] || {};
-      if (m.status === "short") lines.push(["Lot " + s.id, titleCase(s.council), ha(s.clear_ha) + " ha clear", m.note || "", "https://maps.google.com/?q=" + s.lat + "," + s.lon + "&t=k&z=18"].filter(Boolean).join(" | "));
+      if (m.status === "short" && c !== TOP) lines.push(["Lot " + s.id, s.address ? titleCase(s.address) : titleCase(s.council), ha(s.clear_ha) + " ha clear", m.note || "", "https://maps.google.com/?q=" + s.lat + "," + s.lon + "&t=k&z=18"].filter(Boolean).join(" | "));
     }
     if (!lines.length) { $("copy-msg").textContent = "Nothing shortlisted in the councils you have opened."; return; }
     try { await navigator.clipboard.writeText(lines.join("\n")); $("copy-msg").textContent = "Copied " + lines.length + " lots."; }
@@ -519,7 +545,7 @@ function bindControls() {
   addEventListener("hashchange", showTab);
   addEventListener("claude:export", e => e.detail.setRows("#list", filtered().map(s => {
     const m = marks[String(s.cadid)] || {};
-    return {Lot: s.id, Council: titleCase(s.council), "Clear ha": s.clear_ha, "Lot ha": s.lot_ha, "Land lease ha": s.ll_ha, "Seniors ha": s.sh_ha,
+    return {Lot: s.id, Address: s.address ? titleCase(s.address) : "", Review: s.review || "", "In use": s.use || "", Council: titleCase(s.council), "Clear ha": s.clear_ha, "Lot ha": s.lot_ha, "Land lease ha": s.ll_ha, "Seniors ha": s.sh_ha,
             Zones: Object.keys(s.zones).join(" "), "Flood %": s.flood_pct, "Bushfire vegetation %": s.bush_veg_pct, "Biodiversity %": s.bio_pct,
             Heritage: s.heritage ? "yes" : "no", Status: m.status === "short" ? "Shortlisted" : m.status === "reject" ? "Rejected" : "", Note: m.note || "",
             Satellite: "https://maps.google.com/?q=" + s.lat + "," + s.lon + "&t=k&z=18"};
@@ -528,6 +554,11 @@ function bindControls() {
 async function getJson(path) { const r = await fetch(path); if (!r.ok) throw new Error(path + " " + r.status); return r.json(); }
 async function loadCouncil(name) {
   if (sitesByCouncil[name]) return;
+  if (name === TOP) {
+    await Promise.all(index.map(i => loadCouncil(i.council)));
+    sitesByCouncil[TOP] = index.flatMap(i => sitesByCouncil[i.council] || []).filter(s => s.pick);
+    return;
+  }
   const meta = index.find(i => i.council === name);
   if (!meta) return;
   $("status").textContent = "Loading " + titleCase(name) + "…";
@@ -540,8 +571,10 @@ async function start(saved) {
     index = await getJson("data/index.json");
   } catch (e) { $("status").textContent = "Could not load the site data. Reload the page to try again."; return; }
   const sel = $("f-council");
+  const hasTop = index.some(i => i.picks);
+  if (hasTop) sel.append(el("option", {value: TOP, text: "Top 10 picks (all councils)"}));
   for (const i of index) sel.append(el("option", {value: i.council, text: titleCase(i.council) + " (" + i.sites + ")"}));
-  if (!index.some(i => i.council === state.council)) state.council = index.length ? index[0].council : "";
+  if (!(state.council === TOP && hasTop) && !index.some(i => i.council === state.council)) state.council = hasTop ? TOP : index.length ? index[0].council : "";
   bindControls();
   showTab();
   await loadCouncil(state.council);

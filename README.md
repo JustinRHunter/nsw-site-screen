@@ -33,6 +33,11 @@ Early build.
 - **Working:** the app in `app/`, a web page with a Sites view (filter,
   shortlist, satellite links) and a Councils view (map and table of the rules).
   `python app/build.py` assembles its data from `data/`.
+- **Working:** `screen/aerials.py` fetches the state aerial photo of each
+  candidate lot with its boundary drawn on, counts the street addresses inside
+  and looks up named buildings, so lots already in use can be set aside.
+  Verdicts from viewing the photos are in `config/reviews.json`, and the top
+  ten are shown first in the app.
 - **Known gap:** the state flood layer holds nothing for these four councils,
   so flood is not assessed. Each council's own flood map is needed.
 
