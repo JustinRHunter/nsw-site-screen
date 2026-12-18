@@ -1,0 +1,626 @@
+{
+ "172242522": {
+  "id": "201//DP1206043",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 94,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 2 / 106186 / BIG4 LAKE MACQUARIE MONTEREY TOURIST PARK",
+   "GeneralCulturalLine: 3",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100193582": {
+  "id": "1//DP852827",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 77,
+  "features": [
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100850760": {
+  "id": "466//DP44382",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "BuildingComplexPoint: 1 / 25934 / BROOKE AVENUE PUBLIC SCHOOL",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5"
+  ]
+ },
+ "100869571": {
+  "id": "373//DP755227",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 112,
+  "features": [
+   "BuildingComplexPoint: 2 / 108758 / EVERGREEN LIFE CARE YALLAMBEE VILLAGE",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100719393": {
+  "id": "101//DP838668",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "BuildingComplexPoint: 1 / 14568 / GOROKAN PUBLIC SCHOOL",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "104383261": {
+  "id": "72//DP565112",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 116,
+  "features": [
+   "BuildingComplexPoint: 2 / 85467 / KARALTA COURT",
+   "GeneralCulturalLine: 3",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100840246": {
+  "id": "71//DP565112",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 109,
+  "features": [
+   "BuildingComplexPoint: 2 / 103361 / GREEN LIFE",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "104383260": {
+  "id": "1//DP1030621",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 251,
+  "features": [
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100027658": {
+  "id": "99//DP802888",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 99,
+  "features": [
+   "BuildingComplexPoint: 2 / 85499 / LAKE HAVEN MASONIC VILLAGE",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100848111": {
+  "id": "524//DP823143",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 115,
+  "features": [
+   "BuildingComplexPoint: 2 / 108678 / UNITING NAREEN GARDENS INDEPENDENT LIVING VILLAGE",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100850914": {
+  "id": "379//DP755263",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 19,
+  "features": [
+   "BuildingComplexPoint: 2 / 109384 / SOUTHERN CROSS CARE REYNOLDS COURT RESIDENTIAL AGED CARE",
+   "BuildingComplexPoint: 2 / 85551 / REYNOLDS COURT",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100830461": {
+  "id": "117//DP833624",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 1 / 14266 / GOSFORD EAST PUBLIC SCHOOL",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "103482314": {
+  "id": "339//DP821943",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 1 / 11225 / ST FRANCIS XAVIER PRIMARY SCHOOL",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "174780305": {
+  "id": "102//DP1223708",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5"
+  ]
+ },
+ "100415075": {
+  "id": "21//DP576768",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 196,
+  "features": [
+   "BuildingComplexPoint: 2 / 86513 / LIME TREE VILLAGE",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "104712885": {
+  "id": "232//DP865993",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "104321498": {
+  "id": "//SP61419",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 144,
+  "features": [
+   "PlacePoint: 1 / 49589 / SAPPHIRE GARDENS",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100419811": {
+  "id": "349//DP755536",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "104479006": {
+  "id": "503//DP826028",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 1 / 81207 / NARRANGA PUBLIC SCHOOL",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5"
+  ]
+ },
+ "174780304": {
+  "id": "101//DP1223708",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": []
+ },
+ "178724474": {
+  "id": "220//DP1252897",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 6",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "182595739": {
+  "id": "302//DP1272182",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "104720226": {
+  "id": "1//DP1063505",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 6",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100399853": {
+  "id": "1//DP550722",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100913644": {
+  "id": "1//DP739271",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5"
+  ]
+ },
+ "100913655": {
+  "id": "244//DP753149",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5"
+  ]
+ },
+ "185391244": {
+  "id": "1//DP271329",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 142,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "184984367": {
+  "id": "2//DP1285672",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": []
+ },
+ "178128615": {
+  "id": "2//DP1249575",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 61,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "175726466": {
+  "id": "12//DP1233599",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "BuildingComplexPoint: 2 / 15683 / GREAT LAKES CARAVAN PARK",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "103987916": {
+  "id": "65//DP879845",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "150676212": {
+  "id": "601//DP1076070",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "BuildingComplexPoint: 2 / 107805 / ESTIA HEALTH FORSTER",
+   "GeneralCulturalArea: 5"
+  ]
+ },
+ "164803847": {
+  "id": "100//DP1156549",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "155845776": {
+  "id": "1//DP1105708",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "BuildingComplexPoint: 2 / 106599 / BAPTISTCARE KULAROO CENTRE",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "186969184": {
+  "id": "103//DP1316546",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5"
+  ]
+ },
+ "183862047": {
+  "id": "177//DP1293278",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "167898654": {
+  "id": "1//DP1175205",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5"
+  ]
+ },
+ "181332574": {
+  "id": "111//DP1270315",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 1 / 107921 / HASTINGS SECONDARY COLLEGE PORT MACQUARIE CAMPUS",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5"
+  ]
+ },
+ "170518180": {
+  "id": "1//DP1191077",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 204,
+  "features": [
+   "BuildingComplexPoint: 2 / 91436 / GARDEN VILLAGE",
+   "BuildingComplexPoint: 2 / 91436 / GARDEN VILLAGE",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100922720": {
+  "id": "2//DP817927",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 1 / 13997 / TACKING POINT PUBLIC SCHOOL",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100930408": {
+  "id": "3//DP792855",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 144,
+  "features": [
+   "BuildingComplexPoint: 2 / 26462 / PARKLANDS RETIREMENT VILLAGE",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "104735041": {
+  "id": "32//DP833585",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100920693": {
+  "id": "84//DP263363",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "181251953": {
+  "id": "1//DP1269419",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "BuildingComplexPoint: 1 / 107566 / LAKE CATHIE PUBLIC SCHOOL",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "185753092": {
+  "id": "200//DP1308324",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "100920801": {
+  "id": "180//DP709409",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "101903498": {
+  "id": "307//DP40498",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 18,
+  "imagery": "NSW Spatial Services",
+  "addresses": 48,
+  "features": [
+   "BuildingComplexPoint: 2 / 92975 / THE WHIDDON GROUP LAURIETON",
+   "GeneralCulturalArea: 7"
+  ]
+ },
+ "151660984": {
+  "id": "62//DP1077386",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ]
+ }
+}
