@@ -115,6 +115,32 @@ def find_layers(service: str) -> list[tuple[int, str]]:
     return [(l["id"], l["name"]) for l in meta.get("layers", [])]
 
 
+SUBURBS = f"{arcgis.SPATIAL}/NSW_Administrative_Boundaries_Theme/FeatureServer/2"
+PROPERTIES = f"{arcgis.SPATIAL}/NSW_Land_Parcel_Property_Theme/FeatureServer/12"
+
+
+def locate(lon: float, lat: float) -> dict:
+    """Suburb and street address at a point inside the lot."""
+    at = {"geometry": f"{lon},{lat}", "geometryType": "esriGeometryPoint", "inSR": 4326,
+          "spatialRel": "esriSpatialRelIntersects", "where": "1=1",
+          "outFields": "*", "returnGeometry": "false", "resultRecordCount": 1}
+    out = {}
+    try:
+        f = arcgis.query(SUBURBS, at, tries=1, timeout=25).get("features") or []
+        if f:
+            a = f[0]["attributes"]
+            out["suburb"] = next((str(v) for k, v in a.items() if "suburbname" in k.lower() and v), "")
+    except Exception:
+        pass
+    try:
+        f = arcgis.query(PROPERTIES, at, tries=1, timeout=25).get("features") or []
+        if f:
+            out["address"] = f[0]["attributes"].get("address") or ""
+    except Exception:
+        pass
+    return out
+
+
 def lot_info(rings, address_layers, feature_layers) -> dict:
     info = {"addresses": None, "features": []}
     geom = json.dumps({"rings": rings, "spatialReference": {"wkid": 4326}})
@@ -156,20 +182,28 @@ def main() -> int:
         rings = req["outline"]
         entry = {"id": req["id"], "council": req["council"], "photo": False, "zoom": 0,
                  "imagery": source[0] if source else ""}
-        if source:
+        try:
+            entry.update(lot_info(rings, address_layers, feature_layers))
+            entry.update(locate(req["lon"], req["lat"]))
+        except Exception as e:
+            entry["info_error"] = str(e)[:120]
+        target = OUT / f"{req['cadid']}.jpg"
+        # A photo is only worth fetching where the lot is not plainly in use:
+        # few street addresses and no named building complex on it.
+        busy = (entry.get("addresses") or 0) > 2 or any(
+            f.startswith("BuildingComplexPoint") for f in entry.get("features", []))
+        if target.exists():
+            entry.update(photo=True)
+        elif source and not busy:
             try:
                 img, z = photo(rings, template=source[1])
                 if img is not None:
-                    img.save(OUT / f"{req['cadid']}.jpg", "JPEG", quality=72)
+                    img.save(target, "JPEG", quality=72)
                     entry.update(photo=True, zoom=z)
             except Exception as e:
                 entry["photo_error"] = str(e)[:120]
-        try:
-            entry.update(lot_info(rings, address_layers, feature_layers))
-        except Exception as e:
-            entry["info_error"] = str(e)[:120]
-        print(req["id"], entry.get("photo"), entry.get("zoom"), entry.get("addresses"),
-              entry.get("features"), flush=True)
+        print(req["id"], entry.get("photo"), entry.get("addresses"), entry.get("suburb"),
+              entry.get("address"), flush=True)
         return str(req["cadid"]), entry
 
     with ThreadPoolExecutor(6) as pool:
