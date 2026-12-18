@@ -194,7 +194,7 @@ def main() -> int:
             f.startswith("BuildingComplexPoint") for f in entry.get("features", []))
         if target.exists():
             entry.update(photo=True)
-        elif source and not busy:
+        elif source and (req.get("force") or not busy):
             try:
                 img, z = photo(rings, template=source[1])
                 if img is not None:
