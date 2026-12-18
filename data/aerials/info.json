@@ -2968,5 +2968,1386 @@
   ],
   "suburb": "PORT MACQUARIE",
   "address": "14 FLYNN STREET PORT MACQUARIE"
+ },
+ "108045705": {
+  "id": "2//DP775614",
+  "council": "BALLINA",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 16227 / BALLINA GOLF COURSE",
+   "BuildingComplexPoint: 6 / 99014 / BALLINA GOLF AND SPORTS CLUB",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "EAST BALLINA",
+  "address": "JAMESON AVENUE EAST BALLINA"
+ },
+ "101152229": {
+  "id": "307//DP735144",
+  "council": "BEGA VALLEY",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalPoint: 1 / 26606 / BERMAGUI COUNTRY CLUB GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "BERMAGUI",
+  "address": "25 NUTLEYS CREEK ROAD BERMAGUI"
+ },
+ "151415177": {
+  "id": "221//DP1086198",
+  "council": "SHOALHAVEN",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 60972 / ST GEORGES BASIN GOLF COURSE",
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 99342 / ST GEORGE'S BASIN COUNTRY CLUB",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "SANCTUARY POINT",
+  "address": "11 PARADISE BEACH ROAD SANCTUARY POINT"
+ },
+ "103771355": {
+  "id": "173//DP44946",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 28544 / HAWKS NEST GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5"
+  ],
+  "suburb": "HAWKS NEST",
+  "address": "SANDERLING AVENUE HAWKS NEST"
+ },
+ "104458557": {
+  "id": "20//DP852168",
+  "council": "BELLINGEN",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 39628 / BELLINGEN RSL COUNTRY CLUB GOLF COURSE",
+   "BuildingComplexPoint: 6 / 99441 / BELLINGEN RSL COUNTRY CLUB T/A BELLINGEN GOLF CLUB",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "BELLINGEN",
+  "address": "1172 WATERFALL WAY BELLINGEN"
+ },
+ "174718652": {
+  "id": "13//DP1204397",
+  "council": "CENTRAL COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 4,
+  "features": [
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalPoint: 1 / 96680 / MINGARA SPORTSGROUND",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 14399 / MINGARA RECREATION CLUB",
+   "BuildingComplexPoint: 2 / 14400 / TUMBI UMBI POST OFFICE",
+   "GeneralCulturalLine: 3",
+   "ElectricityTransmissionLine: 1",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "TUMBI UMBI",
+  "address": "14 MINGARA DRIVE TUMBI UMBI"
+ },
+ "184216835": {
+  "id": "685//DP1291797",
+  "council": "BALLINA",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 14,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "CUMBALUM",
+  "address": "52 BALLINA HEIGHTS DRIVE CUMBALUM"
+ },
+ "108080252": {
+  "id": "2//DP794330",
+  "council": "KIAMA",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 1 / 11696 / KIAMA GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 11697 / KIAMA GOLF CLUB",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "KIAMA DOWNS",
+  "address": "81 OXLEY AVENUE KIAMA DOWNS"
+ },
+ "183221749": {
+  "id": "1//DP1283639",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 1 / 9050 / CAMDEN HAVEN GOLF COURSE",
+   "GeneralCulturalPoint: 1",
+   "BuildingComplexPoint: 6 / 99665 / KEW COUNTRY CLUB",
+   "ElectricityTransmissionLine: 1",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "KEW",
+  "address": "185 KENDALL ROAD KEW"
+ },
+ "180783381": {
+  "id": "3//DP1266055",
+  "council": "MID-COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 3,
+  "features": [
+   "GeneralCulturalPoint: 1 / 8694 / WINGHAM GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 15751 / WINGHAM GOLF CLUB",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "WINGHAM",
+  "address": "44 COUNTRY CLUB DRIVE WINGHAM"
+ },
+ "173389309": {
+  "id": "100//DP1198174",
+  "council": "WOLLONGONG",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 7772 / THE GRANGE GOLF COURSE",
+   "BuildingComplexPoint: 6 / 18760 / THE GRANGE GOLF CLUB",
+   "GeneralCulturalLine: 3",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "KEMBLA GRANGE",
+  "address": "10 KEMBLA GRANGE PLACE KEMBLA GRANGE"
+ },
+ "171437013": {
+  "id": "2//DP1199142",
+  "council": "CLARENCE VALLEY",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [],
+  "suburb": "GULMARRAD",
+  "address": "BROOMS HEAD ROAD GULMARRAD"
+ },
+ "100004139": {
+  "id": "386//DP755684",
+  "council": "BALLINA",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 4 / 36562 / BALLINA WASTE MANAGEMENT DEPOT",
+   "GeneralCulturalPoint: 9",
+   "GeneralCulturalPoint: 5",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 9",
+   "GeneralCulturalArea: 9"
+  ],
+  "suburb": "BALLINA",
+  "address": "167 SOUTHERN CROSS DRIVE CUMBALUM"
+ },
+ "100043818": {
+  "id": "1862//DP31816",
+  "council": "SHOALHAVEN",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 60972 / ST GEORGES BASIN GOLF COURSE",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "SANCTUARY POINT",
+  "address": "WARATAH CRESCENT SANCTUARY POINT"
+ },
+ "150987474": {
+  "id": "3//DP1084221",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "ElectricityTransmissionLine: 1",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST"
+  ],
+  "suburb": "TUGGERAH",
+  "address": "60 WYONG ROAD TUGGERAH"
+ },
+ "108075895": {
+  "id": "11//DP866036",
+  "council": "WINGECARRIBEE",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3"
+  ],
+  "suburb": "MOSS VALE",
+  "address": "38-48 ARTHUR STREET MOSS VALE"
+ },
+ "160709865": {
+  "id": "2//DP1045104",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "TankPoint: 1",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3"
+  ],
+  "suburb": "KEW",
+  "address": "185 KENDALL ROAD KEW"
+ },
+ "103771356": {
+  "id": "172//DP44946",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalLine: 3"
+  ],
+  "suburb": "HAWKS NEST",
+  "address": "SANDERLING AVENUE HAWKS NEST"
+ },
+ "159439371": {
+  "id": "1//DP1077341",
+  "council": "LIVERPOOL",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 29704 / LIVERPOOL CATHOLIC CLUB",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "PRESTONS",
+  "address": "424-458 HOXTON PARK ROAD PRESTONS"
+ },
+ "100294964": {
+  "id": "3//DP528058",
+  "council": "BALLINA",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "EAST BALLINA",
+  "address": "JAMESON AVENUE EAST BALLINA"
+ },
+ "100942938": {
+  "id": "1//DP654479",
+  "council": "MID-COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "BuildingComplexPoint: 6 / 99355 / CLUB TAREE",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "TAREE",
+  "address": "121 WINGHAM ROAD TAREE"
+ },
+ "104302025": {
+  "id": "193//DP1014329",
+  "council": "TWEED",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 255,
+  "features": [
+   "BuildingComplexPoint: 2 / 103251 / NOBLE LAKESIDE PARK",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "KINGSCLIFF",
+  "address": "34 MONARCH DRIVE KINGSCLIFF"
+ },
+ "152958770": {
+  "id": "11//DP1073816",
+  "council": "HAWKESBURY",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 9",
+   "GeneralCulturalArea: 9"
+  ],
+  "suburb": "MULGRAVE",
+  "address": "10 MULGRAVE ROAD MULGRAVE"
+ },
+ "104468344": {
+  "id": "512//DP876539",
+  "council": "EUROBODALLA",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 25746 / TUROSS HEAD COUNTRY CLUB GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "TUROSS HEAD",
+  "address": "44 MONASH AVENUE TUROSS HEAD"
+ },
+ "176674235": {
+  "id": "101//DP1240330",
+  "council": "BEGA VALLEY",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "BERMAGUI",
+  "address": "25 NUTLEYS CREEK ROAD BERMAGUI"
+ },
+ "100931611": {
+  "id": "6//DP790668",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 6 / 81122 / PORT MACQUARIE RACECOURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "PORT MACQUARIE",
+  "address": "283 OXLEY HIGHWAY PORT MACQUARIE"
+ },
+ "154024079": {
+  "id": "2//DP1093756",
+  "council": "WOLLONGONG",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 99270 / PORT KEMBLA GOLF CLUB",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "PRIMBEE",
+  "address": "30 GOLF PLACE PRIMBEE"
+ },
+ "187610849": {
+  "id": "23//DP1324506",
+  "council": "BALLINA",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5"
+  ],
+  "suburb": "LENNOX HEAD",
+  "address": "78 HUTLEY DRIVE LENNOX HEAD"
+ },
+ "165626225": {
+  "id": "3//DP1154074",
+  "council": "WOLLONGONG",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 4182 / KULLY BAY PARK",
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalLine: 3"
+  ],
+  "suburb": "WARRAWONG",
+  "address": "NORTHCLIFFE DRIVE WARRAWONG"
+ },
+ "104750590": {
+  "id": "12//DP827115",
+  "council": "CAMDEN",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [],
+  "suburb": "ELDERSLIE",
+  "address": "25 CAMDEN VALLEY WAY ELDERSLIE"
+ },
+ "100913921": {
+  "id": "96//DP753149",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5"
+  ],
+  "suburb": "OLD BAR",
+  "address": "60 HARROGATE LANE OLD BAR"
+ },
+ "104555798": {
+  "id": "190//DP1013735",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 15568 / TAREE GOLF COURSE",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "TAREE",
+  "address": "121 WINGHAM ROAD TAREE"
+ },
+ "154458849": {
+  "id": "405//DP1093720",
+  "council": "MID-COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 194,
+  "features": [
+   "BuildingComplexPoint: 2 / 92417 / TEA GARDENS GRANGE LIFESTYLE RESORT",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "TEA GARDENS",
+  "address": "33-93 SPINIFEX AVENUE TEA GARDENS"
+ },
+ "100591389": {
+  "id": "1//DP119879",
+  "council": "LAKE MACQUARIE",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 179,
+  "features": [
+   "GeneralCulturalPoint: 1 / 7491 / SUGAR VALLEY GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 2 / 13894 / SUGAR VALLEY GOLF CLUB",
+   "BuildingComplexPoint: 2 / 100501 / SUGAR VALLEY LIFESTYLE ESTATE",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "WEST WALLSEND",
+  "address": "30 TERALBA ROAD WEST WALLSEND"
+ },
+ "177614989": {
+  "id": "11//DP1238617",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 267,
+  "features": [
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6",
+   "BuildingComplexPoint: 2 / 103093 / OCEAN CLUB RESORT",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "LAKE CATHIE",
+  "address": "1 ARAFURA STREET LAKE CATHIE"
+ },
+ "152958771": {
+  "id": "12//DP1073816",
+  "council": "HAWKESBURY",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalLine: 3"
+  ],
+  "suburb": "MULGRAVE",
+  "address": "10 MULGRAVE ROAD MULGRAVE"
+ },
+ "183386831": {
+  "id": "101//DP1288830",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 256,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "KENDALL",
+  "address": "85 MANNING WAY KENDALL"
+ },
+ "101151239": {
+  "id": "8//DP250333",
+  "council": "BEGA VALLEY",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "BERMAGUI",
+  "address": "25 NUTLEYS CREEK ROAD BERMAGUI"
+ },
+ "104751043": {
+  "id": "3//DP877971",
+  "council": "CAMDEN",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5"
+  ],
+  "suburb": "ELDERSLIE",
+  "address": "136 MACARTHUR ROAD ELDERSLIE"
+ },
+ "101502693": {
+  "id": "1//DP119005",
+  "council": "WINGECARRIBEE",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "BOWRAL",
+  "address": "25-43 KANGALOON ROAD BOWRAL"
+ },
+ "108140951": {
+  "id": "2//DP807718",
+  "council": "CLARENCE VALLEY",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 1 / 107131 / COUTTS CROSSING GOLF COURSE",
+   "GeneralCulturalPoint: 9",
+   "BuildingComplexPoint: 5 / 41481 / NYMBOIDA TREATMENT PLANT",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 9"
+  ],
+  "suburb": "COUTTS CROSSING",
+  "address": "GEREGAROW ROAD COUTTS CROSSING"
+ },
+ "104426319": {
+  "id": "137//DP246284",
+  "council": "PORT MACQUARIE-HASTINGS",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "PORT MACQUARIE",
+  "address": "NEWPORT ISLAND ROAD PORT MACQUARIE"
+ },
+ "104494467": {
+  "id": "7//DP1041103",
+  "council": "EUROBODALLA",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 121,
+  "features": [
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalPoint: 1 / 23445 / CORRIGANS BEACH RESERVE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 2 / 103438 / BIG4 BATEMANS BAY BEACH RESORT",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "BATEHAVEN",
+  "address": "59 BEACH ROAD BATEHAVEN"
+ },
+ "101216362": {
+  "id": "32//DP635271",
+  "council": "CAMDEN",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5"
+  ],
+  "suburb": "SPRING FARM",
+  "address": "172 MACARTHUR ROAD SPRING FARM"
+ },
+ "186278501": {
+  "id": "100//DP1316519",
+  "council": "MAITLAND",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 3,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "TENAMBIT",
+  "address": "35 METFORD ROAD TENAMBIT"
+ },
+ "150969353": {
+  "id": "93//DP1083070",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "PlaceArea: 1 / 61400 / CENTRAL COAST"
+  ],
+  "suburb": "WOY WOY",
+  "address": "1-9 DUNBAN ROAD WOY WOY"
+ },
+ "156816295": {
+  "id": "12//DP1062928",
+  "council": "SHOALHAVEN",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 16666 / MOLLYMOOK BEACHSIDE GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 99216 / MOLLYMOOK GOLF CLUB (BEACHSIDE)",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "MOLLYMOOK",
+  "address": "72 GOLF AVENUE MOLLYMOOK"
+ },
+ "100254886": {
+  "id": "A//DP405998",
+  "council": "RICHMOND VALLEY",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 34206 / CASINO GOLF COURSE",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "CASINO",
+  "address": "QUEENSLAND ROAD CASINO"
+ },
+ "182998483": {
+  "id": "310//DP1273854",
+  "council": "MID-COAST",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "FORSTER",
+  "address": "THE SOUTHERN PARKWAY FORSTER"
+ },
+ "103955108": {
+  "id": "2//DP881206",
+  "council": "PORT STEPHENS",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 408,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 2 / 12647 / BAYWAY VILLAGE",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "FERN BAY",
+  "address": "293/1126 NELSON BAY ROAD FERN BAY"
+ },
+ "101067687": {
+  "id": "1//DP1041770",
+  "council": "SHOALHAVEN",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "BuildingComplexPoint: 2 / 86603 / CONJOLA LAKESIDE VAN PARK",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "LAKE CONJOLA",
+  "address": "1 NORMAN STREET LAKE CONJOLA"
+ },
+ "104263142": {
+  "id": "2//DP1015623",
+  "council": "WINGECARRIBEE",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 0,
+  "features": [
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "BOWRAL",
+  "address": "25-43 KANGALOON ROAD BOWRAL"
+ },
+ "176102829": {
+  "id": "4//DP271115",
+  "council": "MID-COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 1 / 57718 / HARRINGTON WATERS GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 57707 / HARRINGTON WATERS GOLF CLUB",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "HARRINGTON",
+  "address": "45 JOSEPHINE BOULEVARD HARRINGTON"
+ },
+ "100020435": {
+  "id": "102//DP603250",
+  "council": "NAMBUCCA VALLEY",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 6"
+  ],
+  "suburb": "VALLA",
+  "address": "177 BOGGY CREEK ROAD VALLA"
+ },
+ "186443315": {
+  "id": "2//DP271589",
+  "council": "NEWCASTLE",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 4930 / MEREWETHER GOLF COURSE",
+   "GeneralCulturalLine: 3",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "ADAMSTOWN",
+  "address": "40A KING STREET ADAMSTOWN"
+ },
+ "163010029": {
+  "id": "7305//DP1142909",
+  "council": "MID-COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 6 / 15571 / TAREE RACECOURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 2 / 15599 / TAREE RACE CLUB",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "TAREE",
+  "address": "16 LAWSON CRESCENT TAREE"
+ },
+ "104456157": {
+  "id": "1//DP860569",
+  "council": "TWEED",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 345,
+  "features": [
+   "BuildingComplexPoint: 2 / 16264 / COBAKI BROADWATER VILLAGE",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "TWEED HEADS WEST",
+  "address": "267/192 PIGGABEEN ROAD TWEED HEADS WEST"
+ },
+ "173646138": {
+  "id": "10//DP1215760",
+  "council": "CENTRAL COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 6 / 8851 / WYONG RACECOURSE",
+   "GeneralCulturalPoint: 1 / 8852 / WYONG SHOWGROUND",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 2 / 14430 / WYONG RACE CLUB",
+   "BuildingComplexPoint: 2 / 32504 / CENTRAL COAST RESCUE SQUAD",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "WYONG",
+  "address": "71-75 HOWARTH STREET WYONG"
+ },
+ "161597724": {
+  "id": "1//DP1129891",
+  "council": "SHOALHAVEN",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 54296 / WORRIGEE LINKS GOLF COURSE",
+   "GeneralCulturalPoint: 1 / 49403 / HAYDEN DREXEL OVAL",
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalPoint: 1",
+   "BuildingComplexPoint: 6 / 99324 / SHOALHAVEN EX SERVICEMENS SPORTS CLUB",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "WORRIGEE",
+  "address": "131 GREENWELL POINT ROAD WORRIGEE"
+ },
+ "104102130": {
+  "id": "2//DP542259",
+  "council": "LISMORE",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalArea: 6",
+   "GeneralCulturalArea: 6"
+  ],
+  "suburb": "GOONELLABAH",
+  "address": "1111 BRUXNER HIGHWAY GOONELLABAH"
+ },
+ "101839807": {
+  "id": "1010//DP831702",
+  "council": "HAWKESBURY",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "FREEMANS REACH",
+  "address": "720 KURMOND ROAD FREEMANS REACH"
+ },
+ "100020411": {
+  "id": "103//DP603250",
+  "council": "NAMBUCCA VALLEY",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalArea: 6"
+  ],
+  "suburb": "VALLA",
+  "address": "179 BOGGY CREEK ROAD VALLA"
+ },
+ "101839799": {
+  "id": "100//DP633202",
+  "council": "HAWKESBURY",
+  "photo": true,
+  "zoom": 17,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "FREEMANS REACH",
+  "address": "736 KURMOND ROAD FREEMANS REACH"
+ },
+ "103984752": {
+  "id": "214//DP729204",
+  "council": "BEGA VALLEY",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 27194 / EDEN COUNTRY CLUB GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3"
+  ],
+  "suburb": "EDEN",
+  "address": "81 PRINCES HIGHWAY EDEN"
+ },
+ "169528380": {
+  "id": "1//DP1182686",
+  "council": "CENTRAL COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 426,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 2 / 80827 / VALHALLA VILLAGE",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "CHAIN VALLEY BAY",
+  "address": "25 MULLOWAY ROAD CHAIN VALLEY BAY"
+ },
+ "100018958": {
+  "id": "100//DP789467",
+  "council": "LAKE MACQUARIE",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 8357 / WARATAH GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 13852 / WARATAH GOLF CLUB",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "ARGENTON",
+  "address": "456 LAKE ROAD ARGENTON"
+ },
+ "104373438": {
+  "id": "155//DP752439",
+  "council": "KEMPSEY",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 6 / 8418 / WARWICK PARK RACECOURSE",
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 2 / 92042 / MACLEAY VALLEY EQUESTRIAN CLUB",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "GeneralCulturalLine: 6",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "WEST KEMPSEY",
+  "address": "26 NORTH STREET WEST KEMPSEY"
+ },
+ "187800253": {
+  "id": "27//DP1328727",
+  "council": "COFFS HARBOUR",
+  "photo": true,
+  "zoom": 16,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "BONVILLE"
+ },
+ "103813173": {
+  "id": "6//DP866255",
+  "council": "TWEED",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 16379 / MURWILLUMBAH GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 16388 / MURWILLUMBAH GOLF CLUB",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "MURWILLUMBAH",
+  "address": "233 BYANGUM ROAD MURWILLUMBAH"
+ },
+ "100007702": {
+  "id": "294//DP43110",
+  "council": "MID-COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 16098 / FORSTER TUNCURRY GOLF CLUB",
+   "GeneralCulturalLine: 3"
+  ],
+  "suburb": "TUNCURRY",
+  "address": "346 THE LAKES WAY TUNCURRY"
+ },
+ "104662062": {
+  "id": "2//DP1040576",
+  "council": "TWEED",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 1 / 16443 / TWIN TOWNS GOLF COURSE",
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalPoint: 1",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6",
+   "BuildingComplexPoint: 6 / 99390 / CLUB BANORA",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "BANORA POINT",
+  "address": "LEISURE DRIVE BANORA POINT"
+ },
+ "100017006": {
+  "id": "227//DP755237",
+  "council": "MAITLAND",
+  "photo": true,
+  "zoom": 15,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 12425 / MAITLAND GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "EAST MAITLAND",
+  "address": "2 TENAMBIT STREET EAST MAITLAND"
+ },
+ "184459597": {
+  "id": "102//DP1293007",
+  "council": "MID-COAST",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 102121 / TALLWOODS GOLF COURSE",
+   "GeneralCulturalPoint: 1 / 102121 / TALLWOODS GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 2 / 99484 / TALLWOODS VILLAGE GOLF CENTRE",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "TALLWOODS VILLAGE",
+  "address": "61 THE BOULEVARD TALLWOODS VILLAGE"
+ },
+ "186256922": {
+  "id": "101//DP1311313",
+  "council": "CAMDEN",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 1 / 1261 / CAMDEN LAKESIDE GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 20399 / CAMDEN LAKESIDE COUNTRY CLUB",
+   "ElectricityTransmissionLine: 1",
+   "ElectricityTransmissionLine: 1",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "GLEDSWOOD HILLS",
+  "address": "50 BALLANDEAN BOULEVARD GLEDSWOOD HILLS"
+ },
+ "183140456": {
+  "id": "12//DP1287387",
+  "council": "EUROBODALLA",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 1 / 16474 / CATALINA COUNTRY CLUB GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 16482 / CATALINA COUNTRY CLUB",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "CATALINA",
+  "address": "154 BEACH ROAD CATALINA"
+ },
+ "175485796": {
+  "id": "114//DP1228280",
+  "council": "SHOALHAVEN",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 16693 / MOLLYMOOK HILLTOP GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 99217 / MOLLYMOOK GOLF CLUB (HILL TOP)",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 5"
+  ],
+  "suburb": "MOLLYMOOK BEACH",
+  "address": "2 CLIFFORD CLOSE MOLLYMOOK BEACH"
+ },
+ "104711529": {
+  "id": "5//DP859872",
+  "council": "CAMDEN",
+  "photo": false,
+  "zoom": 0,
+  "imagery": "NSW Spatial Services",
+  "addresses": 2,
+  "features": [
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "BuildingComplexPoint: 6 / 17872 / CAMDEN GOLF CLUB",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "ElectricityTransmissionLine: 1",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 5",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "NARELLAN",
+  "address": "50 LODGES ROAD NARELLAN"
+ },
+ "161795058": {
+  "id": "171//DP270434",
+  "council": "CENTRAL COAST",
+  "photo": true,
+  "zoom": 15,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 84902 / KOOINDAH WATERS GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "PlaceArea: 1 / 61400 / CENTRAL COAST",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "WYONG",
+  "address": "50 KOOINDAH BOULEVARD WYONG"
+ },
+ "100210769": {
+  "id": "2069//DP48501",
+  "council": "LAKE MACQUARIE",
+  "photo": true,
+  "zoom": 15,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 28139 / CHARLESTOWN GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3"
+  ],
+  "suburb": "HILLSBOROUGH",
+  "address": "10 BARKER AVENUE HILLSBOROUGH"
+ },
+ "108138020": {
+  "id": "22//DP270021",
+  "council": "PORT STEPHENS",
+  "photo": true,
+  "zoom": 15,
+  "imagery": "NSW Spatial Services",
+  "addresses": 1,
+  "features": [
+   "GeneralCulturalPoint: 1 / 28556 / HORIZONS GOLF COURSE",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalPoint: 5",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalLine: 3",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7",
+   "GeneralCulturalArea: 7"
+  ],
+  "suburb": "SALAMANDER BAY",
+  "address": "3 HORIZONS DRIVE SALAMANDER BAY"
  }
 }
