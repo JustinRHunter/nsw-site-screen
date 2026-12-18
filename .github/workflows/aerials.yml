@@ -1,0 +1,38 @@
+name: aerials
+
+# Fetches an aerial photo and address count for each lot listed in
+# config/aerial_requests.json, so current use can be judged.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "config/aerial_requests.json"
+      - "screen/aerials.py"
+      - ".github/workflows/aerials.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aerials
+  cancel-in-progress: true
+
+jobs:
+  aerials:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python -m screen.aerials
+      - name: Save results to the repository
+        run: |
+          git config user.name "site-screen-bot"
+          git config user.email "site-screen-bot@users.noreply.github.com"
+          git add -A data/aerials
+          git commit -m "Aerial photos [skip ci]" || echo "nothing to commit"
+          for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((RANDOM % 8 + 3)); done

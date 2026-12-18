@@ -1,0 +1,159 @@
+"""Aerial photo, address count and nearby named features for a list of lots.
+
+The lot screen cannot see what is on a lot. This fetches the state's aerial
+imagery for each requested lot, draws the lot boundary on it, and counts the
+street addresses inside, so a person (or a model) can judge current use.
+
+Reads config/aerial_requests.json. Writes data/aerials/<cadid>.jpg and
+data/aerials/info.json.
+"""
+from __future__ import annotations
+
+import io
+import json
+import math
+import pathlib
+import sys
+import time
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+from PIL import Image, ImageDraw
+
+from screen import arcgis
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "data" / "aerials"
+TILE = "https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Imagery/MapServer/tile/{z}/{y}/{x}"
+ADDRESSES = f"{arcgis.SPATIAL}/NSW_Geocoded_Addressing_Theme/FeatureServer"
+FEATURES = f"{arcgis.SPATIAL}/NSW_Features_of_Interest_Category/FeatureServer"
+
+
+def tile_xy(lon: float, lat: float, z: int) -> tuple[float, float]:
+    """Fractional tile coordinates in the standard web map scheme."""
+    n = 2 ** z
+    x = (lon + 180.0) / 360.0 * n
+    y = (1.0 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2.0 * n
+    return x, y
+
+
+def fetch(url: str, tries: int = 3, timeout: int = 40) -> bytes | None:
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": arcgis.UA})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except Exception:
+            time.sleep(1.5 * (attempt + 1))
+    return None
+
+
+def get_json(url: str) -> dict:
+    raw = fetch(url)
+    return json.loads(raw) if raw else {}
+
+
+def photo(rings, get=fetch) -> tuple[Image.Image | None, int]:
+    """Aerial image around the lot with its boundary drawn, and the zoom used."""
+    lons = [p[0] for r in rings for p in r]
+    lats = [p[1] for r in rings for p in r]
+    lat0 = sum(lats) / len(lats)
+    pad_lon = max((max(lons) - min(lons)) * 0.35, 60 / (111320 * math.cos(math.radians(lat0))))
+    pad_lat = max((max(lats) - min(lats)) * 0.35, 60 / 110574)
+    west, east = min(lons) - pad_lon, max(lons) + pad_lon
+    south, north = min(lats) - pad_lat, max(lats) + pad_lat
+    for z in range(19, 13, -1):
+        x0, y0 = tile_xy(west, north, z)
+        x1, y1 = tile_xy(east, south, z)
+        tx0, ty0, tx1, ty1 = int(x0), int(y0), int(x1), int(y1)
+        if (tx1 - tx0 + 1) * (ty1 - ty0 + 1) > 16:
+            continue
+        jobs = [(tx, ty) for tx in range(tx0, tx1 + 1) for ty in range(ty0, ty1 + 1)]
+        with ThreadPoolExecutor(8) as pool:
+            got = list(pool.map(lambda t: get(TILE.format(z=z, x=t[0], y=t[1])), jobs))
+        if sum(1 for g in got if g) < max(1, len(jobs) // 2):
+            continue  # this zoom is not served here: try one level out
+        canvas = Image.new("RGB", ((tx1 - tx0 + 1) * 256, (ty1 - ty0 + 1) * 256), (120, 120, 120))
+        for (tx, ty), raw in zip(jobs, got):
+            if not raw:
+                continue
+            try:
+                canvas.paste(Image.open(io.BytesIO(raw)).convert("RGB"),
+                             ((tx - tx0) * 256, (ty - ty0) * 256))
+            except Exception:
+                pass
+        draw = ImageDraw.Draw(canvas)
+        for ring in rings:
+            pts = [((tile_xy(lon, lat, z)[0] - tx0) * 256, (tile_xy(lon, lat, z)[1] - ty0) * 256)
+                   for lon, lat in ring]
+            draw.line(pts + pts[:1], fill=(255, 40, 40), width=4)
+        box = (int((x0 - tx0) * 256), int((y0 - ty0) * 256),
+               int((x1 - tx0) * 256), int((y1 - ty0) * 256))
+        img = canvas.crop(box)
+        img.thumbnail((512, 512))
+        return img, z
+    return None, 0
+
+
+def find_layers(service: str) -> list[tuple[int, str]]:
+    meta = get_json(service + "?f=json")
+    return [(l["id"], l["name"]) for l in meta.get("layers", [])]
+
+
+def lot_info(rings, address_layers, feature_layers) -> dict:
+    info = {"addresses": None, "features": []}
+    geom = json.dumps({"rings": rings, "spatialReference": {"wkid": 4326}})
+    inside = {"geometry": geom, "geometryType": "esriGeometryPolygon", "inSR": 4326,
+              "spatialRel": "esriSpatialRelIntersects", "where": "1=1"}
+    for lid, name in address_layers:
+        if "addresspoint" not in name.lower().replace(" ", ""):
+            continue
+        try:
+            out = arcgis.query(f"{ADDRESSES}/{lid}", {**inside, "returnCountOnly": "true"}, tries=2)
+            info["addresses"] = out.get("count")
+            break
+        except Exception:
+            pass
+    for lid, name in feature_layers:
+        try:
+            out = arcgis.query(f"{FEATURES}/{lid}", {**inside, "outFields": "*",
+                               "returnGeometry": "false", "resultRecordCount": 4}, tries=2)
+        except Exception:
+            continue
+        for f in out.get("features", []):
+            a = f.get("attributes") or {}
+            label = " / ".join(str(v) for k, v in a.items()
+                               if v not in (None, "") and any(w in k.lower() for w in ("generalname", "name", "classsubtype", "foitype")))
+            info["features"].append(f"{name}: {label}"[:140])
+    return info
+
+
+def main() -> int:
+    requests = json.loads((ROOT / "config" / "aerial_requests.json").read_text())
+    OUT.mkdir(parents=True, exist_ok=True)
+    address_layers, feature_layers = find_layers(ADDRESSES), find_layers(FEATURES)
+    print("address layers:", address_layers)
+    print("feature layers:", feature_layers, flush=True)
+    result = {}
+    for i, req in enumerate(requests, 1):
+        rings = req["outline"]
+        entry = {"id": req["id"], "council": req["council"], "photo": False, "zoom": 0}
+        try:
+            img, z = photo(rings)
+            if img is not None:
+                img.save(OUT / f"{req['cadid']}.jpg", "JPEG", quality=72)
+                entry.update(photo=True, zoom=z)
+        except Exception as e:
+            entry["photo_error"] = str(e)[:120]
+        try:
+            entry.update(lot_info(rings, address_layers, feature_layers))
+        except Exception as e:
+            entry["info_error"] = str(e)[:120]
+        result[str(req["cadid"])] = entry
+        print(i, req["id"], entry.get("photo"), entry.get("zoom"), entry.get("addresses"), entry.get("features"), flush=True)
+    (OUT / "info.json").write_text(json.dumps(result, indent=1))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
