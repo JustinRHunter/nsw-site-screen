@@ -208,7 +208,10 @@ def main() -> int:
 
     with ThreadPoolExecutor(6) as pool:
         result = dict(pool.map(one, requests))
-    (OUT / "info.json").write_text(json.dumps(result, indent=1))
+    info_path = OUT / "info.json"
+    merged = json.loads(info_path.read_text()) if info_path.exists() else {}
+    merged.update(result)  # keep earlier lots, refresh the ones just requested
+    info_path.write_text(json.dumps(merged, indent=1))
     return 0
 
 
