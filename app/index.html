@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NSW site screen</title>
+<meta name="claude:search" content="A screening tool for land in New South Wales that could take a small seniors community. It lists lots of a hectare or more in zones where a council plan permits caravan parks or seniors housing, with mapped flood, bushfire and biodiversity overlap, and lets you shortlist or reject each one. A second view shows which councils permit the use in which zones. Also known as a site finder or property screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: one column of tools then a list; survey-plan greys with a teal accent. */
+:root{--bg:#f2f5f4;--surface:#fff;--ink:#15201e;--muted:#566663;--line:#d3dbd9;--accent:#0a6b6b;--accent-soft:#d9ecea;--good:#1c7439;--warn:#9a5b00;--bad:#b3261e;--display:"Archivo","Helvetica Neue",Arial,sans-serif;--body:"IBM Plex Sans","Segoe UI",Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1514;--surface:#18211f;--ink:#e5ecea;--muted:#93a39f;--line:#2b3735;--accent:#52bbb5;--accent-soft:#17322f;--good:#62c481;--warn:#e2a548;--bad:#f1786e}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1514;--surface:#18211f;--ink:#e5ecea;--muted:#93a39f;--line:#2b3735;--accent:#52bbb5;--accent-soft:#17322f;--good:#62c481;--warn:#e2a548;--bad:#f1786e}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+.num{font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line);background:var(--surface)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 20px;padding-top:14px}
+header h1{font-size:20px;font-weight:700;letter-spacing:-.01em;padding-bottom:10px}
+.tabs{display:flex;gap:4px;margin-left:auto}
+.tabs a{display:block;padding:8px 14px 10px;text-decoration:none;color:var(--muted);font-weight:600;border-bottom:3px solid transparent}
+.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+</style>
+<header>
+  <div class="wrap">
+    <h1>NSW site screen</h1>
+    <nav class="tabs" aria-label="Views">
+      <a href="#sites" id="tab-sites">Sites</a>
+      <a href="#councils" id="tab-councils">Councils</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+main{padding:16px 0 56px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px}
+.controls label{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:600;color:var(--muted);min-width:0}
+.controls select{padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);min-width:0;width:100%}
+.checks{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 18px}
+.checks label{flex-direction:row;align-items:center;gap:7px;font-size:14px;font-weight:400;color:var(--ink)}
+.checks input{width:17px;height:17px;accent-color:var(--accent)}
+.status{margin:12px 0 4px;color:var(--muted);font-size:14px}
+.status strong{color:var(--ink)}
+.note{font-size:13px;color:var(--muted);margin:2px 0 12px}
+.note summary{cursor:pointer;color:var(--accent);font-weight:600}
+.note ul{margin:6px 0 0;padding-left:18px}
+#overview{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:12px;overflow:hidden}
+#overview svg{display:block;width:100%;height:auto}
+#overview .cap{font-size:12px;color:var(--muted);padding:6px 10px;border-top:1px solid var(--line)}
+.dot{cursor:pointer}
+</style>
+<main class="wrap">
+<section id="view-sites">
+  <div class="controls">
+    <label for="f-council">Council<select id="f-council"></select></label>
+    <label for="f-product">Product<select id="f-product">
+      <option value="either">Either product</option>
+      <option value="ll">Land lease</option>
+      <option value="sh">Seniors housing</option></select></label>
+    <label for="f-zone">Zone type<select id="f-zone">
+      <option value="town">Residential and village</option>
+      <option value="private">Tourist and private recreation</option>
+      <option value="r5">Large lot residential</option>
+      <option value="all">All zones</option></select></label>
+    <label for="f-min">Clear land of at least<select id="f-min">
+      <option value="1">1 hectare</option><option value="2">2 hectares</option>
+      <option value="3">3 hectares</option><option value="5">5 hectares</option>
+      <option value="0">Any (show failed too)</option></select></label>
+    <label for="f-max">Lot no larger than<select id="f-max">
+      <option value="0">No limit</option><option value="5">5 hectares</option>
+      <option value="10">10 hectares</option><option value="25">25 hectares</option></select></label>
+    <label for="f-sort">Sort by<select id="f-sort">
+      <option value="clear">Most clear land</option>
+      <option value="small">Smallest lot first</option>
+      <option value="clean">Least flood and bushfire</option></select></label>
+    <div class="checks">
+      <label for="f-flood"><input type="checkbox" id="f-flood"> Hide lots more than 10% flood</label>
+      <label for="f-rejected"><input type="checkbox" id="f-rejected" checked> Hide rejected</label>
+      <label for="f-short"><input type="checkbox" id="f-short"> Shortlist only</label>
+    </div>
+  </div>
+  <p class="status" id="status" aria-live="polite">Loading sites…</p>
+  <details class="note">
+    <summary>What this does and does not check</summary>
+    <ul>
+      <li><strong>Checked:</strong> the lot has a hectare or more in a zone where the council plan permits the use, and how much of that land is mapped bushfire vegetation, high biodiversity value or, where the state holds a map, flood. Clear land is what is left.</li>
+      <li><strong>Each council shows its 500 lots with the most clear land.</strong> Tourist and private recreation zones are mostly golf courses and resorts, so the list opens on residential and village zones.</li>
+      <li><strong>Not checked:</strong> who owns it, what is on it now, sewer capacity and price. Open the satellite view before taking any lot seriously.</li>
+      <li><strong>Rules come from each plan's original text.</strong> Later amendments are not included, so confirm the current plan for anything you shortlist.</li>
+      <li id="layer-note"></li>
+    </ul>
+  </details>
+  <div id="overview" hidden></div>
+
+<style>
+#list{display:flex;flex-direction:column;gap:10px}
+.site{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:12px;display:grid;grid-template-columns:72px 1fr;gap:10px 12px;scroll-margin-top:12px}
+.site.is-short{border-left-color:var(--good)}
+.site.is-reject{border-left-color:var(--bad);opacity:.72}
+.site.is-picked{box-shadow:0 0 0 2px var(--accent)}
+.shape{width:72px;height:72px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.shape path{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.site h3{font:500 14px/1.3 var(--mono);overflow-wrap:anywhere}
+.site .where{font-size:12px;color:var(--muted)}
+.figs{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:6px}
+.fig{display:flex;flex-direction:column}
+.fig b{font:600 19px/1.2 var(--display)}
+.fig span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.fig.lead b{color:var(--accent)}
+.pills{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:12px;font-weight:600;padding:3px 8px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.pill.ok{color:var(--good);border-color:currentColor}
+.pill.part{color:var(--warn);border-color:currentColor}
+.pill.no{color:var(--bad);border-color:currentColor}
+.pill.zone{font-family:var(--mono);font-weight:500;background:var(--bg)}
+.acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.acts a,.acts button{padding:7px 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);font-weight:600;font-size:13px;text-decoration:none;color:var(--ink);cursor:pointer}
+.acts a{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.acts button[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.acts input{flex:1 1 160px;min-width:0;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:13px}
+.more{margin:14px auto 0;display:block;padding:9px 18px;border-radius:6px;border:1px solid var(--line);background:var(--surface);font-weight:600;cursor:pointer}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0}
+.toolbar button{padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--surface);font-weight:600;cursor:pointer}
+.toolbar span{font-size:13px;color:var(--muted)}
+</style>
+  <div id="list"></div>
+  <button class="more" id="more" hidden>Show 30 more</button>
+  <div class="toolbar">
+    <button id="copy">Copy shortlist</button><span id="copy-msg" aria-live="polite"></span>
+  </div>
+</section>
+
+<style>
+#cmap{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+#cmap svg{display:block;width:100%;height:auto}
+#cmap path{stroke:var(--bg);stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer}
+#cmap path.sel{stroke:var(--ink);stroke-width:2}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted);padding:8px 10px;border-top:1px solid var(--line)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+#cdetail{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;margin:12px 0}
+#cdetail h2{font-size:17px;margin-bottom:2px}
+#cdetail p{margin:2px 0 8px;color:var(--muted);font-size:13px}
+.tscroll{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--bg)}
+th button{all:unset;cursor:pointer;font:inherit;color:inherit}
+th button:focus-visible{outline:2px solid var(--accent)}
+td.r,th.r{text-align:right}
+tbody tr{cursor:pointer}
+tbody tr.sel{background:var(--accent-soft)}
+.yes{color:var(--good);font-weight:600}.nope{color:var(--muted)}
+</style>
+<section id="view-councils" hidden>
+  <p class="status">Where each council's plan permits caravan parks, the approval route for a land lease community. <strong id="ccount"></strong></p>
+  <div id="cmap"></div>
+  <div id="cdetail" hidden></div>
+  <div class="tscroll"><table id="ctable">
+    <thead><tr>
+      <th><button data-k="council">Council</button></th>
+      <th><button data-k="ll_zones">Land lease in town zones</button></th>
+      <th class="r"><button data-k="ll_ha">Hectares</button></th>
+      <th class="r"><button data-k="private_ha">Tourist and private recreation ha</button></th>
+      <th><button data-k="sh_zones">Seniors housing zones</button></th>
+    </tr></thead><tbody></tbody></table></div>
+  <details class="note" style="margin-top:12px" open>
+    <summary>How to read this</summary>
+    <ul>
+      <li>Hectares are whole zones, most of it already built on. They show where the rule allows the use, not where vacant land is.</li>
+      <li>Read from each plan's original text by an AI model, one pass per plan, with eight plans double-checked. Later amendments are not included.</li>
+      <li>State policy excludes some land from land lease even where the zone permits it, including flood land.</li>
+      <li>Councils shown in outline only have not been read yet.</li>
+    </ul>
+  </details>
+</section>
+</main>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const SVGNS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const k in attrs || {}) {
+    if (k === "class") e.className = attrs[k];
+    else if (k === "text") e.textContent = attrs[k];
+    else e.setAttribute(k, attrs[k]);
+  }
+  for (const kid of kids) if (kid != null) e.append(kid);
+  return e;
+}
+function svg(tag, attrs) {
+  const e = document.createElementNS(SVGNS, tag);
+  for (const k in attrs || {}) e.setAttribute(k, attrs[k]);
+  return e;
+}
+const ha = v => (v >= 10 ? v.toFixed(0) : v.toFixed(1));
+const titleCase = s => s.toLowerCase().replace(/(^|[\s-])([a-z])/g, (m, a, b) => a + b.toUpperCase());
+const norm = s => String(s || "").toUpperCase().replace(/[^A-Z]/g, "");
+
+/* ---------- state ---------- */
+const DEFAULTS = {tab: "sites", council: "", product: "either", zone: "town", min: "1", max: "0",
+                  sort: "clear", flood: false, rejected: true, short: false};
+let state = Object.assign({}, DEFAULTS);
+let index = [], sitesByCouncil = {}, marks = {}, shown = 30, picked = null;
+let db = null, councils = [], summary = [], rulesMap = [];
+try { Object.assign(state, JSON.parse(localStorage.getItem("nss-filters") || "{}")); } catch (e) {}
+try { marks = JSON.parse(localStorage.getItem("nss-marks") || "{}"); } catch (e) {}
+function saveFilters() { try { localStorage.setItem("nss-filters", JSON.stringify(state)); } catch (e) {} }
+function saveMarksLocal() { try { localStorage.setItem("nss-marks", JSON.stringify(marks)); } catch (e) {} }
+
+/* ---------- marks: saved to the artifact's database when available ---------- */
+function setMark(site, patch) {
+  const key = String(site.cadid);
+  const next = Object.assign({status: "", note: ""}, marks[key], patch,
+                             {id: key, lot: site.id, council: site.council, at: Date.now()});
+  marks[key] = next;
+  saveMarksLocal();
+  if (db) db.doc("marks/" + key).set(next).catch(() => {});
+}
+async function connectDb() {
+  try {
+    const got = await (window.claude && window.claude.use ? window.claude.use("db") : null);
+    if (!got) return;
+    db = got;
+    const snap = await db.collection("marks").get();
+    const remote = {};
+    for (const d of snap.docs) { const v = d.data(); if (v && v.id) remote[v.id] = v; }
+    // Keep whichever copy of each mark is newer, then push local-only ones up.
+    for (const k in marks) {
+      if (!remote[k] || (marks[k].at || 0) > (remote[k].at || 0)) {
+        if (marks[k].status || marks[k].note) db.doc("marks/" + k).set(marks[k]).catch(() => {});
+      }
+    }
+    for (const k in remote) if (!marks[k] || (remote[k].at || 0) >= (marks[k].at || 0)) marks[k] = remote[k];
+    saveMarksLocal();
+    renderSites();
+  } catch (e) { /* the page works without it */ }
+}
+
+/* ---------- sites ---------- */
+const ZONE_GROUP = {R1: "town", R2: "town", R3: "town", RU5: "town", R5: "r5", SP3: "private", RE2: "private"};
+function mainZone(s) { let best = "", top = -1; for (const z in s.zones) if (s.zones[z] > top) { top = s.zones[z]; best = z; } return best; }
+function noFloodMap() { const m = index.find(i => i.council === state.council) || {}; return /\(0 mapped/.test(String((m.layers || {}).flood || "")); }
+function eligible(s) { return state.product === "ll" ? s.ll_ha : state.product === "sh" ? s.sh_ha : Math.max(s.ll_ha, s.sh_ha); }
+function filtered() {
+  const all = sitesByCouncil[state.council] || [];
+  const min = +state.min, max = +state.max;
+  let out = all.filter(s => {
+    const m = marks[String(s.cadid)] || {};
+    if (eligible(s) < 0.95) return false;
+    if (state.zone !== "all" && ZONE_GROUP[mainZone(s)] !== state.zone) return false;
+    if (min > 0 && s.clear_ha < min) return false;
+    if (max > 0 && s.lot_ha > max) return false;
+    if (state.flood && !noFloodMap() && s.flood_pct > 10) return false;
+    if (state.rejected && m.status === "reject") return false;
+    if (state.short && m.status !== "short") return false;
+    return true;
+  });
+  const dirty = s => s.flood_pct + s.bush_veg_pct + s.bio_pct;
+  if (state.sort === "small") out.sort((a, b) => a.lot_ha - b.lot_ha);
+  else if (state.sort === "clean") out.sort((a, b) => dirty(a) - dirty(b) || b.clear_ha - a.clear_ha);
+  else out.sort((a, b) => b.clear_ha - a.clear_ha);
+  return out;
+}
+function shapeSvg(s) {
+  const g = svg("svg", {class: "shape", viewBox: "0 0 72 72", role: "img", "aria-label": "Outline of the lot"});
+  const rings = s.outline || [];
+  if (!rings.length) return g;
+  const kx = Math.cos(s.lat * Math.PI / 180);
+  let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+  for (const r of rings) for (const p of r) { const x = p[0] * kx, y = -p[1]; x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  const span = Math.max(x1 - x0, y1 - y0) || 1e-6, k = 60 / span;
+  const ox = 6 + (60 - (x1 - x0) * k) / 2, oy = 6 + (60 - (y1 - y0) * k) / 2;
+  let d = "";
+  for (const r of rings) d += "M" + r.map(p => ((p[0] * kx - x0) * k + ox).toFixed(1) + " " + ((-p[1] - y0) * k + oy).toFixed(1)).join("L") + "Z";
+  g.append(svg("path", {d}));
+  return g;
+}
+function pill(text, cls) { return el("span", {class: "pill " + cls, text}); }
+function grade(p) { return p <= 5 ? "ok" : p <= 30 ? "part" : "no"; }
+function card(s) {
+  const key = String(s.cadid), m = marks[key] || {};
+  const c = el("article", {class: "site" + (m.status === "short" ? " is-short" : m.status === "reject" ? " is-reject" : "") + (picked === key ? " is-picked" : ""), id: "site-" + key});
+  const head = el("div", null,
+    el("h3", {text: "Lot " + (s.id || key).replace("//", " ").replace(/\//g, " ")}),
+    el("div", {class: "where", text: titleCase(s.council) + " · " + s.lat.toFixed(4) + ", " + s.lon.toFixed(4)}));
+  const figs = el("div", {class: "figs"});
+  const fig = (v, label, lead) => el("div", {class: "fig" + (lead ? " lead" : "")}, el("b", {class: "num", text: ha(v) + " ha"}), el("span", {text: label}));
+  figs.append(fig(s.clear_ha, "Clear land", true), fig(s.lot_ha, "Whole lot"));
+  if (s.ll_ha >= 0.95) figs.append(fig(s.ll_ha, "Land lease zone"));
+  if (s.sh_ha >= 0.95 && Math.abs(s.sh_ha - s.ll_ha) > 0.05) figs.append(fig(s.sh_ha, "Seniors zone"));
+  head.append(figs);
+  c.append(shapeSvg(s), head);
+  const pills = el("div", {class: "pills"});
+  for (const z in s.zones) pills.append(pill(z + " " + ha(s.zones[z]) + " ha", "zone"));
+  pills.append(pill(s.ll_ha >= 0.95 && s.sh_ha >= 0.95 ? "Both products permitted" : s.ll_ha >= 0.95 ? "Land lease permitted" : "Seniors housing permitted", "ok"));
+  pills.append(pill(s.clear_ha >= 1 ? "Size: 1 ha clear" : "Size: under 1 ha clear", s.clear_ha >= 1 ? "ok" : "no"));
+  pills.append(noFloodMap() ? pill("Flood: no state map, ask council", "part") : pill("Flood " + s.flood_pct + "%", grade(s.flood_pct)));
+  pills.append(pill("Bushfire vegetation " + s.bush_veg_pct + "%", grade(s.bush_veg_pct)));
+  if (s.bush_buf_pct > 5) pills.append(pill("Bushfire buffer " + s.bush_buf_pct + "%", "part"));
+  if (s.bio_pct > 0) pills.append(pill("Biodiversity " + s.bio_pct + "%", grade(s.bio_pct)));
+  if (s.heritage) pills.append(pill("Heritage mapped", "part"));
+  c.append(pills);
+  const acts = el("div", {class: "acts"});
+  acts.append(el("a", {href: "https://maps.google.com/?q=" + s.lat + "," + s.lon + "&t=k&z=18", target: "_blank", rel: "noopener", text: "Satellite view"}));
+  const mk = (label, val) => {
+    const b = el("button", {type: "button", "aria-pressed": String(m.status === val), text: label});
+    b.addEventListener("click", () => { setMark(s, {status: m.status === val ? "" : val}); renderSites(true); });
+    return b;
+  };
+  acts.append(mk("Shortlist", "short"), mk("Reject", "reject"));
+  const note = el("input", {type: "text", id: "note-" + key, placeholder: "Note, e.g. what is on it", "aria-label": "Note for this lot", value: m.note || ""});
+  note.addEventListener("change", () => setMark(s, {note: note.value.trim()}));
+  acts.append(note);
+  c.append(acts);
+  return c;
+}
+function renderOverview(list) {
+  const box = $("overview");
+  box.replaceChildren();
+  if (list.length < 2) { box.hidden = true; return; }
+  box.hidden = false;
+  const lat0 = list[0].lat, kx = Math.cos(lat0 * Math.PI / 180);
+  let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+  for (const s of list) { x0 = Math.min(x0, s.lon * kx); x1 = Math.max(x1, s.lon * kx); y0 = Math.min(y0, -s.lat); y1 = Math.max(y1, -s.lat); }
+  const padX = (x1 - x0) * 0.06 + 0.01, padY = (y1 - y0) * 0.06 + 0.01;
+  x0 -= padX; x1 += padX; y0 -= padY; y1 += padY;
+  const W = 800, H = Math.max(180, Math.min(520, Math.round(W * (y1 - y0) / (x1 - x0))));
+  const k = Math.min(W / (x1 - x0), H / (y1 - y0));
+  const px = lon => ((lon * kx - x0) * k + (W - (x1 - x0) * k) / 2).toFixed(1);
+  const py = lat => ((-lat - y0) * k + (H - (y1 - y0) * k) / 2).toFixed(1);
+  const g = svg("svg", {viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": "Where the listed lots are. North is up."});
+  const cs = getComputedStyle(document.documentElement);
+  const want = norm(state.council);
+  for (const c of councils) {
+    if (norm(c.name) !== want) continue;
+    let d = "";
+    for (const r of c.rings) d += "M" + r.map(p => px(p[0]) + " " + py(p[1])).join("L") + "Z";
+    g.append(svg("path", {d, fill: cs.getPropertyValue("--bg"), stroke: cs.getPropertyValue("--line"), "stroke-width": "1.5"}));
+  }
+  for (const s of list) {
+    const m = marks[String(s.cadid)] || {};
+    const dot = svg("circle", {class: "dot", cx: px(s.lon), cy: py(s.lat), r: m.status === "short" ? 7 : 5,
+      fill: cs.getPropertyValue(m.status === "short" ? "--good" : m.status === "reject" ? "--bad" : "--accent"), "fill-opacity": ".75", stroke: cs.getPropertyValue("--surface"), "stroke-width": "1"});
+    const t = svg("title"); t.textContent = "Lot " + s.id + ", " + ha(s.clear_ha) + " ha clear";
+    dot.append(t);
+    dot.addEventListener("click", () => pick(s, list));
+    g.append(dot);
+  }
+  box.append(g, el("div", {class: "cap", text: "Each dot is a listed lot. North is up. Tap a dot to jump to it."}));
+}
+function pick(s, list) {
+  picked = String(s.cadid);
+  const i = list.indexOf(s);
+  if (i >= shown) shown = i + 1;
+  renderSites(true);
+  const node = $("site-" + picked);
+  if (node) node.scrollIntoView({block: "center", behavior: "smooth"});
+}
+function renderSites(keepCount) {
+  if (!keepCount) shown = 30;
+  const all = sitesByCouncil[state.council];
+  if (!all) return;
+  const list = filtered();
+  const meta = index.find(i => i.council === state.council) || {};
+  const nShort = all.filter(s => (marks[String(s.cadid)] || {}).status === "short").length;
+  $("status").replaceChildren(
+    el("strong", {text: list.length + " of " + all.length + " lots"}),
+    document.createTextNode(" shown in " + titleCase(state.council) + " · " + nShort + " shortlisted · screened " + (meta.generated || "")));
+  const ln = meta.layers || {};
+  const bad = Object.keys(ln).filter(k => !String(ln[k]).startsWith("assessed"));
+  const empty = Object.keys(ln).filter(k => /\(0 mapped/.test(String(ln[k])));
+  $("layer-note").textContent = (empty.length ? "The state has no " + empty.join(" or ") + " map for this council, so that is not assessed here. Ask the council for its flood map. " : "") +
+    (bad.length ? "Could not be downloaded for this council: " + bad.join(", ") + "." : "") + (!empty.length && !bad.length ? "All four hazard layers were assessed for this council." : "");
+  $("f-flood").disabled = noFloodMap();
+  renderOverview(list);
+  const box = $("list");
+  box.replaceChildren(...list.slice(0, shown).map(card));
+  if (!list.length) box.append(el("p", {class: "status", text: "No lots match these filters. Loosen one, or pick another council."}));
+  $("more").hidden = list.length <= shown;
+  $("more").textContent = "Show " + Math.min(30, list.length - shown) + " more";
+}
+
+/* ---------- councils ---------- */
+let csort = {k: "ll_ha", dir: -1}, csel = null;
+function councilClass(r) { return !r ? "none" : r.unread_all ? "unread" : r.ll_ha > 0 ? "town" : "private"; }
+function councilFill(r, cs) {
+  const kind = councilClass(r);
+  if (kind === "none") return "transparent";
+  if (kind === "unread") return cs.getPropertyValue("--line");
+  if (kind === "private") return cs.getPropertyValue("--warn");
+  return cs.getPropertyValue("--accent");
+}
+function renderCouncils() {
+  const cs = getComputedStyle(document.documentElement);
+  const by = {}; for (const r of summary) by[norm(r.council)] = r;
+  $("ccount").textContent = summary.filter(r => r.ll_ha > 0).length + " of " + summary.length + " councils read permit it in a residential or village zone.";
+  // map
+  const box = $("cmap"); box.replaceChildren();
+  if (councils.length) {
+    const lat0 = -33, kx = Math.cos(lat0 * Math.PI / 180);
+    let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+    const inView = councils.filter(c => by[norm(c.name)]);
+    for (const c of inView) for (const r of c.rings) for (const p of r) { x0 = Math.min(x0, p[0] * kx); x1 = Math.max(x1, p[0] * kx); y0 = Math.min(y0, -p[1]); y1 = Math.max(y1, -p[1]); }
+    const pad = 0.15; x0 -= pad; x1 += pad; y0 -= pad; y1 += pad;
+    const W = 520, H = Math.round(W * (y1 - y0) / (x1 - x0)), k = W / (x1 - x0);
+    const g = svg("svg", {viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": "Map of the councils read so far, coloured by where land lease is permitted. North is up."});
+    for (const c of councils) {
+      const r = by[norm(c.name)];
+      let d = "";
+      for (const ring of c.rings) d += "M" + ring.map(p => ((p[0] * kx - x0) * k).toFixed(1) + " " + ((-p[1] - y0) * k).toFixed(1)).join("L") + "Z";
+      const path = svg("path", {d, fill: councilFill(r, cs), "fill-opacity": r && r.ll_ha > 0 ? String(Math.min(1, 0.45 + r.ll_ha / 6000)) : r ? ".55" : "0"});
+      if (!r) { path.setAttribute("stroke", cs.getPropertyValue("--line")); path.style.cursor = "default"; }
+      else { if (csel === r.council) path.setAttribute("class", "sel"); path.addEventListener("click", () => { csel = r.council; renderCouncils(); }); }
+      const t = svg("title"); t.textContent = titleCase(c.name); path.append(t);
+      g.append(path);
+    }
+    const lg = el("div", {class: "legend"});
+    const item = (color, text, op) => { const i = el("i"); i.style.background = color; if (op) i.style.opacity = op; return el("span", null, i, document.createTextNode(text)); };
+    lg.append(item(cs.getPropertyValue("--accent"), "Permitted in a residential or village zone (darker is more hectares)"),
+              item(cs.getPropertyValue("--warn"), "Tourist and recreation zones only", ".55"),
+              item(cs.getPropertyValue("--line"), "Plan could not be opened"));
+    box.append(g, lg);
+  }
+  // detail
+  const det = $("cdetail");
+  if (csel) {
+    const r = summary.find(x => x.council === csel);
+    const rows = rulesMap.filter(x => x.council === csel).sort((a, b) => a.zone.localeCompare(b.zone));
+    const tb = el("tbody");
+    for (const z of rows) {
+      const yn = v => el("td", {class: v === "yes" ? "yes" : "nope", text: v === "yes" ? "Permitted" : v === "no" ? "Prohibited" : "Not read"});
+      tb.append(el("tr", {style: "cursor:default"}, el("td", {text: z.zone + " " + z.zone_name}), el("td", {class: "r num", text: Math.round(z.hectares).toLocaleString()}), yn(z.caravan_parks), yn(z.seniors_housing)));
+    }
+    const hasSites = index.some(i => i.council === csel);
+    const go = hasSites ? el("button", {type: "button", class: "more", style: "margin:10px 0 0", text: "See screened lots in " + titleCase(csel)}) : null;
+    if (go) go.addEventListener("click", () => { state.council = csel; saveFilters(); location.hash = "sites"; $("f-council").value = csel; renderSites(); });
+    det.replaceChildren(el("h2", {text: titleCase(csel)}),
+      el("p", {text: (r && r.ll_ha > 0 ? "Land lease is permitted in " + r.ll_zones + "." : "Land lease is not permitted in any residential or village zone.") + " Plans: " + [...new Set(rows.map(x => x.plan))].join("; ")}),
+      el("div", {class: "tscroll"}, el("table", null, el("thead", null, el("tr", null, el("th", {text: "Zone"}), el("th", {class: "r", text: "Hectares"}), el("th", {text: "Land lease"}), el("th", {text: "Seniors housing"}))), tb)), go);
+    det.hidden = false;
+  } else det.hidden = true;
+  // table
+  const rows = summary.slice().sort((a, b) => {
+    const x = a[csort.k], y = b[csort.k];
+    return (typeof x === "number" ? x - y : String(x).localeCompare(String(y))) * csort.dir;
+  });
+  const body = $("ctable").tBodies[0];
+  body.replaceChildren(...rows.map(r => {
+    const tr = el("tr", {class: r.council === csel ? "sel" : "", tabindex: "0"},
+      el("td", {text: titleCase(r.council)}),
+      el("td", {class: r.ll_zones ? "yes" : "nope", text: r.unread_all ? "Plan not read" : r.ll_zones || "None"}),
+      el("td", {class: "r num", text: r.ll_ha ? r.ll_ha.toLocaleString() : ""}),
+      el("td", {class: "r num", text: r.private_ha ? r.private_ha.toLocaleString() : ""}),
+      el("td", {text: r.sh_zones || ""}));
+    const open = () => { csel = r.council; renderCouncils(); $("cdetail").scrollIntoView({block: "nearest", behavior: "smooth"}); };
+    tr.addEventListener("click", open);
+    tr.addEventListener("keydown", e => { if (e.key === "Enter") open(); });
+    return tr;
+  }));
+}
+
+/* ---------- wiring ---------- */
+function showTab() {
+  const h = (location.hash || "").replace("#", "");
+  state.tab = h === "councils" ? "councils" : "sites";
+  $("view-sites").hidden = state.tab !== "sites";
+  $("view-councils").hidden = state.tab !== "councils";
+  $("tab-sites").toggleAttribute("aria-current", state.tab === "sites");
+  $("tab-councils").toggleAttribute("aria-current", state.tab === "councils");
+  if (state.tab === "sites") $("tab-sites").setAttribute("aria-current", "page"); else $("tab-councils").setAttribute("aria-current", "page");
+  if (state.tab === "councils") renderCouncils();
+}
+function bindControls() {
+  const map = {"f-council": "council", "f-product": "product", "f-zone": "zone", "f-min": "min", "f-max": "max", "f-sort": "sort"};
+  for (const id in map) {
+    $(id).value = state[map[id]];
+    $(id).addEventListener("change", async () => {
+      state[map[id]] = $(id).value; saveFilters();
+      if (id === "f-council") await loadCouncil(state.council);
+      picked = null; renderSites();
+    });
+  }
+  const checks = {"f-flood": "flood", "f-rejected": "rejected", "f-short": "short"};
+  for (const id in checks) {
+    $(id).checked = !!state[checks[id]];
+    $(id).addEventListener("change", () => { state[checks[id]] = $(id).checked; saveFilters(); renderSites(); });
+  }
+  $("more").addEventListener("click", () => { shown += 30; renderSites(true); });
+  $("copy").addEventListener("click", async () => {
+    const lines = [];
+    for (const c in sitesByCouncil) for (const s of sitesByCouncil[c]) {
+      const m = marks[String(s.cadid)] || {};
+      if (m.status === "short") lines.push(["Lot " + s.id, titleCase(s.council), ha(s.clear_ha) + " ha clear", m.note || "", "https://maps.google.com/?q=" + s.lat + "," + s.lon + "&t=k&z=18"].filter(Boolean).join(" | "));
+    }
+    if (!lines.length) { $("copy-msg").textContent = "Nothing shortlisted in the councils you have opened."; return; }
+    try { await navigator.clipboard.writeText(lines.join("\n")); $("copy-msg").textContent = "Copied " + lines.length + " lots."; }
+    catch (e) { $("copy-msg").textContent = "Copy was blocked. Select the list instead."; }
+  });
+  for (const b of document.querySelectorAll("#ctable th button")) b.addEventListener("click", () => {
+    const k = b.dataset.k; csort = {k, dir: csort.k === k ? -csort.dir : (k === "council" || k.endsWith("zones") ? 1 : -1)}; renderCouncils();
+  });
+  addEventListener("hashchange", showTab);
+  addEventListener("claude:export", e => e.detail.setRows("#list", filtered().map(s => {
+    const m = marks[String(s.cadid)] || {};
+    return {Lot: s.id, Council: titleCase(s.council), "Clear ha": s.clear_ha, "Lot ha": s.lot_ha, "Land lease ha": s.ll_ha, "Seniors ha": s.sh_ha,
+            Zones: Object.keys(s.zones).join(" "), "Flood %": s.flood_pct, "Bushfire vegetation %": s.bush_veg_pct, "Biodiversity %": s.bio_pct,
+            Heritage: s.heritage ? "yes" : "no", Status: m.status === "short" ? "Shortlisted" : m.status === "reject" ? "Rejected" : "", Note: m.note || "",
+            Satellite: "https://maps.google.com/?q=" + s.lat + "," + s.lon + "&t=k&z=18"};
+  })));
+}
+async function getJson(path) { const r = await fetch(path); if (!r.ok) throw new Error(path + " " + r.status); return r.json(); }
+async function loadCouncil(name) {
+  if (sitesByCouncil[name]) return;
+  const meta = index.find(i => i.council === name);
+  if (!meta) return;
+  $("status").textContent = "Loading " + titleCase(name) + "…";
+  try { sitesByCouncil[name] = (await getJson(meta.file)).sites; }
+  catch (e) { sitesByCouncil[name] = []; $("status").textContent = "Could not load the lots for " + titleCase(name) + ". Reload the page to try again."; }
+}
+async function start(saved) {
+  if (saved && typeof saved === "object") Object.assign(state, saved);
+  try {
+    index = await getJson("data/index.json");
+  } catch (e) { $("status").textContent = "Could not load the site data. Reload the page to try again."; return; }
+  const sel = $("f-council");
+  for (const i of index) sel.append(el("option", {value: i.council, text: titleCase(i.council) + " (" + i.sites + ")"}));
+  if (!index.some(i => i.council === state.council)) state.council = index.length ? index[0].council : "";
+  bindControls();
+  showTab();
+  await loadCouncil(state.council);
+  renderSites();
+  Promise.all([getJson("data/councils.json").catch(() => []), getJson("data/rules_summary.json").catch(() => []), getJson("data/rules_map.json").catch(() => [])])
+    .then(([a, b, c]) => { councils = a; summary = b; rulesMap = c; renderSites(true); if (state.tab === "councils") renderCouncils(); });
+  connectDb();
+}
+const hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) hot.snapshot(() => state);
+if (hot && hot.ready) hot.ready(d => start(d)); else start(hot && hot.data);
+</script>
+</body>
+</html>

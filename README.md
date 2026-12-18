@@ -26,7 +26,15 @@ Early build.
   land use readings in `rules/` and writes `data/rules_map.csv` (by zone) and
   `data/rules_summary.csv` (by council) for 45 priority councils. The readings
   come from each plan's original text, so see `rules/README.md` for limits.
-- **Not started:** the lot screen.
+- **Working, four councils:** `screen/lot_screen.py` finds lots with a hectare
+  or more in a permitted zone and measures mapped bushfire, biodiversity and
+  heritage land on each. Results are in `data/sites/` for Central Coast,
+  Mid-Coast, Port Macquarie-Hastings and Coffs Harbour.
+- **Working:** the app in `app/`, a web page with a Sites view (filter,
+  shortlist, satellite links) and a Councils view (map and table of the rules).
+  `python app/build.py` assembles its data from `data/`.
+- **Known gap:** the state flood layer holds nothing for these four councils,
+  so flood is not assessed. Each council's own flood map is needed.
 
 ## Running it
 
@@ -53,6 +61,7 @@ To run one by hand, open the Actions tab, pick the job and press
 | `config/` | Settings, including the priority council list |
 | `tests/` | Checks on the arithmetic |
 | `docs/` | Notes on data sources |
+| `app/` | The web app and the script that assembles its data |
 | `probe/` | Connectivity and data-shape checks against the live services |
 | `data/` | Outputs written by the jobs |
 | `.github/workflows/` | Jobs that run on GitHub's servers |
