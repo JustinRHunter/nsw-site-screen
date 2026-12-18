@@ -339,7 +339,9 @@ function renderOverview(list) {
   for (const s of list) { x0 = Math.min(x0, s.lon * kx); x1 = Math.max(x1, s.lon * kx); y0 = Math.min(y0, -s.lat); y1 = Math.max(y1, -s.lat); }
   const padX = (x1 - x0) * 0.06 + 0.01, padY = (y1 - y0) * 0.06 + 0.01;
   x0 -= padX; x1 += padX; y0 -= padY; y1 += padY;
-  const W = 800, H = Math.max(180, Math.min(520, Math.round(W * (y1 - y0) / (x1 - x0))));
+  // Drawn at the box's own width so dots stay finger-sized on a phone.
+  const W = Math.max(320, box.clientWidth || 800);
+  const H = Math.max(160, Math.min(340, Math.round(W * 0.7), Math.round(W * (y1 - y0) / (x1 - x0))));
   const k = Math.min(W / (x1 - x0), H / (y1 - y0));
   const px = lon => ((lon * kx - x0) * k + (W - (x1 - x0) * k) / 2).toFixed(1);
   const py = lat => ((-lat - y0) * k + (H - (y1 - y0) * k) / 2).toFixed(1);
